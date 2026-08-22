@@ -1,0 +1,83 @@
+.why-card h3 {
+  margin: 0.9rem 0 0.45rem;
+}
+
+.why-card p {
+  color: var(--text-muted);
+}
+
+.industry-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 1.35rem;
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease),
+    box-shadow 0.4s var(--ease);
+}
+
+.industry-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, rgba(31, 92, 197, 0.18), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+
+.industry-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--border-strong);
+  box-shadow: 0 0 40px var(--glow);
+}
+
+.industry-card:hover::before {
+  opacity: 1;
+}
+
+.industry-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: var(--bright);
+  background: rgba(47, 111, 214, 0.12);
+  border: 1px solid rgba(47, 111, 214, 0.25);
+  transition: transform 0.35s var(--ease);
+  position: relative;
+  z-index: 1;
+}
+
+.industry-card:hover .industry-icon {
+  transform: scale(1.08) rotate(-4deg);
+  color: #fff;
+  background: linear-gradient(135deg, #1f5cc5, #2f6fd6);
+}
+
+.industry-card h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0.95rem 0 0.75rem;
+  font-size: 1.05rem;
+}
+
+.industry-arrow {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--bright);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.industry-card:hover .industry-arrow {
+  transform: translateX(6px);
+}
+
+.industry-arrow {
+  transition: transform 0.3s var(--ease);
+}

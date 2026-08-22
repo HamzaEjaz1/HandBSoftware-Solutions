@@ -1,0 +1,350 @@
+.global-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.globe-map {
+  position: relative;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  overflow: hidden;
+  background: #050b1a;
+  box-shadow: var(--shadow);
+}
+
+.earth-stage {
+  isolation: isolate;
+}
+
+.earth-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.earth-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.95;
+}
+
+.earth-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 55%, rgba(7, 29, 73, 0.15), rgba(5, 5, 5, 0.72) 70%),
+    linear-gradient(180deg, rgba(5, 11, 26, 0.35), rgba(5, 11, 26, 0.55));
+}
+
+.globe-map-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  padding: 1rem 1.15rem 0.25rem;
+}
+
+.globe-map-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(135deg, #1f5cc5, #2f6fd6);
+}
+
+.globe-map-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.earth-svg,
+.globe-map svg {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.globe-arc {
+  stroke-dasharray: 6 8;
+  animation: dashMove 10s linear infinite;
+  transition: opacity 0.35s var(--ease);
+}
+
+.globe-arc.is-dim {
+  opacity: 0.12;
+}
+
+.globe-arc.is-visible {
+  opacity: 0.95;
+}
+
+.globe-pin {
+  transition: opacity 0.35s var(--ease);
+}
+
+.globe-pin.is-dim {
+  opacity: 0.28;
+}
+
+.globe-pin.is-visible {
+  opacity: 1;
+}
+
+.globe-pin.is-active .pin-pulse {
+  animation: pulseNode 1.5s ease-in-out infinite;
+}
+
+.pin-pulse {
+  animation: pulseNode 2.6s ease-in-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.pin-label,
+.earth-pin-label {
+  fill: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-body);
+  pointer-events: none;
+}
+
+@keyframes pulseNode {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.country-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.country-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 1rem 0.75rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  font-weight: 700;
+  transition:
+    transform 0.35s var(--ease),
+    border-color 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
+  cursor: pointer;
+  position: relative;
+}
+
+.country-card:hover,
+.country-card:focus-visible,
+.country-card.is-active {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: 0 0 28px var(--glow);
+  outline: none;
+}
+
+.country-flag {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.country-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2f6fd6;
+  box-shadow: 0 0 10px rgba(47, 111, 214, 0.8);
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+}
+
+.country-card:hover .country-dot,
+.country-card.is-active .country-dot {
+  opacity: 1;
+}
+
+@media (min-width: 960px) {
+  .global-layout {
+    grid-template-columns: 1.55fr 0.75fr;
+    align-items: center;
+  }
+
+  .country-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .country-card {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 1rem 1.15rem;
+  }
+
+  .country-dot {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .country-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pin-label {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-arc,
+  .pin-pulse,
+  .globe-packet {
+    animation: none !important;
+  }
+}
+
+.about-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .about-grid {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}
+
+.about-logo-wrap {
+  display: grid;
+  place-items: center;
+}
+
+.about-logo {
+  width: min(280px, 70vw);
+  height: auto;
+  filter: drop-shadow(0 12px 28px rgba(31, 92, 197, 0.28));
+}
+
+.about-badge {
+  display: inline-flex;
+  margin-top: 1.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  color: var(--bright);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.service-card {
+  position: relative;
+  overflow: hidden;
+  --mx: 50%;
+  --my: 50%;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    220px circle at var(--mx) var(--my),
+    rgba(47, 111, 214, 0.18),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.35s var(--ease);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.service-card h3 {
+  margin: 0.9rem 0 0.55rem;
+  font-size: 1.1rem;
+}
+
+.service-card p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  margin-bottom: 1rem;
+}
+
+.service-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--royal), var(--bright));
+  transition: transform 0.35s var(--ease);
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.08);
+}
+
+.learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 700;
+  color: var(--bright);
+  font-size: 0.9rem;
+}
+
+.service-card:hover .arrow {
+  transform: translateX(5px);
+}
+
+.arrow {
+  transition: transform 0.3s var(--ease);
+}
+
+@keyframes dashMove {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-arc,
+  .pin-pulse,
+  .map-path,
+  .map-pulse {
+    animation: none !important;
+  }
+}

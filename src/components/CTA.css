@@ -1,0 +1,57 @@
+.cta-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 40%, rgba(47, 111, 214, 0.35), transparent 40%),
+    radial-gradient(circle at 80% 60%, rgba(31, 92, 197, 0.25), transparent 45%),
+    #071d49;
+  color: #fff;
+}
+
+.cta-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.cta-inner h2 {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  margin-bottom: 1rem;
+}
+
+.cta-inner p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 1.05rem;
+}
+
+.cta-inner .btn-row {
+  justify-content: center;
+}
+
+.cta-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.cta-particles span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 1px;
+  background: #bfc3c8;
+  left: calc(5% + var(--i) * 6.5%);
+  top: 110%;
+  opacity: 0.45;
+  animation: rise 9s linear infinite;
+  animation-delay: calc(var(--i) * -0.45s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-particles span {
+    animation: none !important;
+    display: none;
+  }
+}

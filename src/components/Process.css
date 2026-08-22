@@ -1,0 +1,58 @@
+.process-wrap {
+  position: relative;
+}
+
+.process-line {
+  display: none;
+  height: 3px;
+  background: var(--border);
+  border-radius: 999px;
+  margin: 0 1rem 2rem;
+  overflow: hidden;
+}
+
+.process-line-fill {
+  height: 100%;
+  width: 100%;
+  transform-origin: left;
+  background: linear-gradient(90deg, #1f5cc5, #2f6fd6, #bfc3c8);
+  border-radius: inherit;
+}
+
+.process-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.process-step {
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 1.25rem;
+}
+
+.process-num {
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--bright);
+  margin-bottom: 0.55rem;
+}
+
+.process-step h3 {
+  margin-bottom: 0.4rem;
+}
+
+.process-step p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+@media (min-width: 960px) {
+  .process-line {
+    display: block;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
