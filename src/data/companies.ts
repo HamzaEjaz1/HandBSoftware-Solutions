@@ -21,7 +21,7 @@ export const DAUGHTER_COMPANIES: DaughterCompany[] = [
     tagline: 'Software & digital products',
     description:
       'Product engineering, web platforms, and digital solutions for growing businesses.',
-    href: 'https://wrapifysolutions.com',
+    href: 'https://www.wrapifysolutions.com/',
     logo: '/companies/wrapify-solutions.png',
     logoAlt: 'Wrapify Solutions logo',
   },
@@ -31,7 +31,7 @@ export const DAUGHTER_COMPANIES: DaughterCompany[] = [
     tagline: 'Construction estimation',
     description:
       'Quantity takeoff and estimation expertise for construction projects across Australia.',
-    href: 'https://aussietakeoff.com',
+    href: 'https://www.aussietakeoff.com/',
     logo: '/companies/aussie-takeoff.png',
     logoAlt: 'Aussie Takeoff logo',
   },
@@ -41,7 +41,7 @@ export const DAUGHTER_COMPANIES: DaughterCompany[] = [
     tagline: 'Tech academy & training',
     description:
       'Mentor-led IT courses, portfolio projects, and career-ready training for modern tech skills.',
-    href: 'https://wrapifylabs.com',
+    href: 'https://www.wrapifylabs.com/',
     logo: '/companies/wrapify-labs.png',
     logoAlt: 'Wrapify Labs logo',
   },
