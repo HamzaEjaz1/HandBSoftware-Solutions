@@ -1,0 +1,40 @@
+import { useCallback, useRef, type MouseEvent, type ReactNode } from 'react'
+import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
+
+type Props = {
+  children: ReactNode
+  className?: string
+  intensity?: number
+}
+
+export function TiltCard({ children, className = '', intensity = 12 }: Props) {
+  const ref = useRef<HTMLDivElement>(null)
+  const reduced = usePrefersReducedMotion()
+
+  const onMove = useCallback(
+    (e: MouseEvent<HTMLDivElement>) => {
+      if (reduced || !ref.current) return
+      const rect = ref.current.getBoundingClientRect()
+      const x = (e.clientX - rect.left) / rect.width - 0.5
+      const y = (e.clientY - rect.top) / rect.height - 0.5
+      ref.current.style.transform = `perspective(900px) rotateX(${-y * intensity}deg) rotateY(${x * intensity}deg) translateY(-4px)`
+    },
+    [intensity, reduced],
+  )
+
+  const onLeave = useCallback(() => {
+    if (!ref.current) return
+    ref.current.style.transform = ''
+  }, [])
+
+  return (
+    <div
+      ref={ref}
+      className={`tilt-card ${className}`}
+      onMouseMove={onMove}
+      onMouseLeave={onLeave}
+    >
+      {children}
+    </div>
+  )
+}

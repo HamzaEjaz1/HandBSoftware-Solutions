@@ -3,6 +3,8 @@ import { CheckCircle2, Loader2, Mail, MapPin, Phone } from 'lucide-react'
 import { Reveal } from './Reveal'
 import './Contact.css'
 
+const WHATSAPP_NUMBER = '923439024736'
+
 const services = [
   'Web Development',
   'App Development',
@@ -19,11 +21,45 @@ const services = [
 
 export function Contact() {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success'>('idle')
+  const [whatsappUrl, setWhatsappUrl] = useState('')
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setStatus('loading')
-    window.setTimeout(() => setStatus('success'), 1200)
+
+    const form = e.currentTarget
+    const data = new FormData(form)
+    const name = String(data.get('name') ?? '')
+    const email = String(data.get('email') ?? '')
+    const phone = String(data.get('phone') ?? '')
+    const company = String(data.get('company') ?? '')
+    const service = String(data.get('service') ?? '')
+    const details = String(data.get('details') ?? '')
+
+    const message = [
+      'Hello H&B Software Solutions,',
+      '',
+      'I would like to discuss a project:',
+      '',
+      `Name: ${name}`,
+      `Email: ${email}`,
+      phone ? `Phone: ${phone}` : null,
+      company ? `Company: ${company}` : null,
+      `Service: ${service}`,
+      '',
+      'Project Details:',
+      details,
+    ]
+      .filter(Boolean)
+      .join('\n')
+
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+    setWhatsappUrl(url)
+
+    window.setTimeout(() => {
+      window.open(url, '_blank', 'noopener,noreferrer')
+      setStatus('success')
+    }, 500)
   }
 
   return (
@@ -33,7 +69,7 @@ export function Contact() {
           <p className="eyebrow">Contact</p>
           <h2 className="section-title">Let&apos;s Talk About Your Project</h2>
           <p className="section-lead">
-            Tell us what you want to build, automate, or estimate — we&apos;ll respond
+            Tell us what you want to build, automate, or estimate. We&apos;ll respond
             with next steps.
           </p>
 
@@ -70,8 +106,20 @@ export function Contact() {
           {status === 'success' ? (
             <div className="form-success" role="status">
               <CheckCircle2 size={42} />
-              <h3>Message sent</h3>
-              <p>Thanks for reaching out. Our team will get back to you shortly.</p>
+              <h3>Opening WhatsApp</h3>
+              <p>
+                Your message is ready to send. If WhatsApp didn&apos;t open, tap the
+                button below.
+              </p>
+              <a
+                href={whatsappUrl || `https://wa.me/${WHATSAPP_NUMBER}`}
+                className="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ marginTop: '1rem' }}
+              >
+                Open WhatsApp
+              </a>
             </div>
           ) : (
             <form className="contact-form" onSubmit={onSubmit} noValidate>
@@ -119,10 +167,10 @@ export function Contact() {
               <button type="submit" className="btn btn-primary" disabled={status === 'loading'}>
                 {status === 'loading' ? (
                   <>
-                    <Loader2 className="spin" size={18} /> Sending...
+                    <Loader2 className="spin" size={18} /> Opening WhatsApp...
                   </>
                 ) : (
-                  'Send Message →'
+                  'Continue on WhatsApp →'
                 )}
               </button>
             </form>

@@ -1,5 +1,4 @@
-import type { CSSProperties } from 'react'
-import { ArrowRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { Reveal } from './Reveal'
 import { MagneticButton } from './MagneticButton'
 import './CTA.css'
@@ -7,26 +6,24 @@ import './CTA.css'
 export function CTA() {
   return (
     <section className="section cta-section">
-      <div className="cta-particles" aria-hidden="true">
-        {Array.from({ length: 14 }).map((_, i) => (
-          <span key={i} style={{ '--i': i } as CSSProperties} />
-        ))}
-      </div>
+      <div className="cta-glow" aria-hidden="true" />
       <div className="container cta-inner">
         <Reveal>
-          <h2>Ready to Build, Automate & Scale?</h2>
-          <p>
-            Whether you&apos;re starting a new software project, modernizing an existing
-            system, automating operations, building a remote technology team, or looking
-            for professional construction estimation services, H&B Software Solutions is
-            ready to help.
+          <p className="eyebrow">Ready to build?</p>
+          <h2 className="cta-title">
+            Let&apos;s turn your vision into a{' '}
+            <span className="gradient-text">high-performance</span> product.
+          </h2>
+          <p className="cta-lead">
+            Book a free strategy call. We&apos;ll map your goals, recommend the right
+            tech stack, and show you what&apos;s possible. No commitment required.
           </p>
-          <div className="btn-row">
-            <MagneticButton as="a" href="#contact" className="btn btn-primary">
-              Start Your Project <ArrowRight size={18} />
+          <div className="btn-row cta-actions">
+            <MagneticButton as="a" href="#contact" className="btn btn-primary glow-btn">
+              Book a Call <ArrowUpRight size={18} />
             </MagneticButton>
-            <MagneticButton as="a" href="#contact" className="btn btn-secondary">
-              Contact Us
+            <MagneticButton as="a" href="mailto:handbsoftwaresolutions@gmail.com" className="btn btn-ghost">
+              handbsoftwaresolutions@gmail.com
             </MagneticButton>
           </div>
         </Reveal>

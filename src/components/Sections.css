@@ -212,8 +212,29 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .pin-label {
+  .country-cards .country-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .pin-label,
+  .earth-pin-label {
     font-size: 11px;
+  }
+
+  .earth-svg {
+    min-height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pin-label,
+  .earth-pin-label {
+    font-size: 9px;
+  }
+
+  .globe-map-header {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 

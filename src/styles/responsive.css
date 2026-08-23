@@ -1,0 +1,66 @@
+/* Apex theme overrides for legacy sections */
+
+.global-section {
+  border-top: 1px solid var(--glass-border);
+}
+
+.section-soft {
+  background: rgba(10, 10, 10, 0.45);
+}
+
+.construction {
+  background:
+    radial-gradient(ellipse 60% 40% at 80% 20%, rgba(59, 130, 246, 0.12), transparent),
+    rgba(10, 10, 10, 0.6);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.construction .section-title,
+.construction .section-lead {
+  color: var(--text);
+}
+
+.construction .section-lead {
+  color: var(--text-muted);
+}
+
+.construction-card {
+  background: var(--glass) !important;
+  backdrop-filter: blur(12px);
+  border-color: var(--glass-border) !important;
+}
+
+.globe-map {
+  border-color: var(--glass-border);
+  background: #0a0a0a;
+}
+
+.country-card {
+  background: var(--glass);
+  backdrop-filter: blur(8px);
+  border-color: var(--glass-border);
+}
+
+.country-card:hover,
+.country-card.is-active {
+  border-color: rgba(59, 130, 246, 0.45);
+  box-shadow: 0 0 32px rgba(59, 130, 246, 0.15);
+}
+
+.country-dot {
+  background: var(--electric);
+}
+
+@media (max-width: 720px) {
+  .btn-row .btn {
+    width: 100%;
+  }
+}
+
+@supports (padding: max(0px)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}

@@ -1,0 +1,355 @@
+.global-section {
+  position: relative;
+  border-top: 1px solid var(--glass-border);
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 0%, rgba(59, 130, 246, 0.08), transparent),
+    rgba(10, 10, 10, 0.35);
+}
+
+.global-head {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+@media (min-width: 900px) {
+  .global-head {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: end;
+  }
+}
+
+.global-head-copy .section-lead {
+  margin-top: 1rem;
+}
+
+.global-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.global-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem;
+}
+
+.global-stat svg {
+  color: var(--electric);
+  flex-shrink: 0;
+}
+
+.global-stat strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.global-stat span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.global-layout {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 960px) {
+  .global-layout {
+    grid-template-columns: 1.35fr 0.85fr;
+    align-items: stretch;
+  }
+}
+
+.globe-map {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  min-height: 320px;
+}
+
+.globe-live {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(3, 3, 5, 0.65);
+  border: 1px solid var(--glass-border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  backdrop-filter: blur(8px);
+}
+
+.globe-live svg {
+  color: #84cc16;
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.earth-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.globe-arc {
+  stroke-dasharray: 6 8;
+  opacity: 0.2;
+  animation: arcDash 12s linear infinite;
+  transition: opacity 0.35s var(--ease), stroke-width 0.35s var(--ease);
+}
+
+.globe-arc.is-lit {
+  opacity: 0.85;
+  stroke-width: 2.2;
+}
+
+@keyframes arcDash {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+.globe-pin {
+  transition: opacity 0.3s var(--ease);
+}
+
+.globe-pin:not(.is-active) {
+  opacity: 0.55;
+}
+
+.globe-pin.is-active {
+  opacity: 1;
+}
+
+.pin-pulse {
+  opacity: 0.25;
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: pinPulse 2.4s ease-in-out infinite;
+}
+
+.globe-pin.is-active .pin-pulse {
+  animation-duration: 1.4s;
+  opacity: 0.4;
+}
+
+.pin-ring {
+  animation: ringExpand 2s ease-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+@keyframes pinPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.2;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 0.45;
+  }
+}
+
+@keyframes ringExpand {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.global-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.region-spotlight {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.25rem;
+  border-color: rgba(59, 130, 246, 0.35);
+  background:
+    linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.06)),
+    var(--glass);
+}
+
+.region-spotlight-flag {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.region-spotlight-tag {
+  font-size: 0.72rem;
+  color: var(--electric);
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.region-spotlight h3 {
+  font-size: 1.5rem;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.45rem;
+}
+
+.region-spotlight p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.region-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.region-card {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  transition:
+    border-color 0.3s var(--ease),
+    background 0.3s var(--ease),
+    transform 0.3s var(--ease);
+  outline: none;
+}
+
+.region-card:hover,
+.region-card:focus-visible {
+  border-color: rgba(59, 130, 246, 0.35);
+  transform: translateX(4px);
+}
+
+.region-card.is-active {
+  border-color: rgba(59, 130, 246, 0.5);
+  background:
+    linear-gradient(90deg, rgba(59, 130, 246, 0.12), transparent),
+    var(--glass);
+}
+
+.region-flag {
+  font-size: 1.45rem;
+  line-height: 1;
+}
+
+.region-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.region-info strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+}
+
+.region-info span {
+  font-size: 0.72rem;
+  color: var(--text-soft);
+}
+
+.region-hq-badge {
+  padding: 0.2rem 0.45rem;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #84cc16;
+  background: rgba(132, 204, 22, 0.12);
+  border: 1px solid rgba(132, 204, 22, 0.35);
+}
+
+.region-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--electric);
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.6);
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+}
+
+.region-card.is-active .region-indicator {
+  opacity: 1;
+}
+
+@media (max-width: 959px) {
+  .global-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .global-stat {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 700px) {
+  .global-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .global-stat {
+    flex-direction: column;
+    text-align: center;
+    padding: 0.75rem 0.5rem;
+  }
+
+  .global-stat span {
+    font-size: 0.68rem;
+  }
+
+  .region-spotlight-flag {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .global-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (hover: none) {
+  .region-card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-arc,
+  .pin-pulse,
+  .pin-ring,
+  .globe-live svg {
+    animation: none !important;
+  }
+}

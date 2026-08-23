@@ -1,3 +1,5 @@
+import './Sections.css'
+
 export function About() {
   return (
     <section id="about" className="section">

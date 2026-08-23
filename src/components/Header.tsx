@@ -1,26 +1,24 @@
 import { useEffect, useState } from 'react'
-import { Menu, Moon, Sun, X } from 'lucide-react'
-import { useTheme } from '../context/ThemeContext'
+import { Link, useLocation } from 'react-router-dom'
+import { Menu, X } from 'lucide-react'
 import { MagneticButton } from './MagneticButton'
 import './Header.css'
 
 const links = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#services', label: 'Services' },
-  { href: '#construction', label: 'Construction Solutions' },
-  { href: '#industries', label: 'Industries' },
-  { href: '#process', label: 'Process' },
-  { href: '#contact', label: 'Contact' },
+  { to: '/#home', label: 'Home' },
+  { to: '/#work', label: 'Work' },
+  { to: '/#services', label: 'Services' },
+  { to: '/#why', label: 'Why Us' },
+  { to: '/#contact', label: 'Contact' },
 ]
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
-  const { theme, toggleTheme } = useTheme()
+  const location = useLocation()
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
+    const onScroll = () => setScrolled(window.scrollY > 20)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -33,33 +31,44 @@ export function Header() {
     }
   }, [open])
 
+  useEffect(() => {
+    setOpen(false)
+  }, [location.pathname])
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
+    const onResize = () => {
+      if (window.innerWidth >= 1080) setOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    window.addEventListener('resize', onResize)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [])
+
   return (
-    <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
+    <header className={`site-header glass-nav ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="container header-inner">
-        <a href="#home" className="brand" aria-label="H&B Software Solutions home">
-          <img src="/logo.png" alt="H&B Software Solutions" className="brand-logo" />
-        </a>
+        <Link to="/" className="brand" aria-label="H&B Software Solutions home">
+          <img src="/logo.png" alt="" className="brand-logo" />
+          <span className="brand-text">H&amp;B</span>
+        </Link>
 
         <nav className="desktop-nav" aria-label="Primary">
           {links.map((link) => (
-            <a key={link.href} href={link.href} className="nav-link">
+            <Link key={link.to} to={link.to} className="nav-link">
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
         <div className="header-actions">
-          <button
-            type="button"
-            className="theme-toggle"
-            onClick={toggleTheme}
-            aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
-          >
-            {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
-          </button>
-
-          <MagneticButton as="a" href="#contact" className="btn btn-primary header-cta">
-            Start a Project
+          <MagneticButton as="a" href="/#contact" className="btn btn-primary header-cta">
+            Book a Call
           </MagneticButton>
 
           <button
@@ -77,26 +86,28 @@ export function Header() {
 
       <div
         id="mobile-nav"
-        className={`mobile-nav ${open ? 'is-open' : ''}`}
-        hidden={!open}
+        className={`mobile-nav glass-panel ${open ? 'is-open' : ''}`}
+        aria-hidden={!open}
       >
         <nav aria-label="Mobile">
           {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
+            <Link
+              key={link.to}
+              to={link.to}
+              tabIndex={open ? 0 : -1}
               onClick={() => setOpen(false)}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="#contact"
+          <Link
+            to="/#contact"
             className="btn btn-primary"
+            tabIndex={open ? 0 : -1}
             onClick={() => setOpen(false)}
           >
-            Start a Project
-          </a>
+            Book a Call
+          </Link>
         </nav>
       </div>
     </header>

@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import type { MouseEvent } from 'react'
 import { Reveal } from './Reveal'
+import './Sections.css'
 
 const services = [
   {

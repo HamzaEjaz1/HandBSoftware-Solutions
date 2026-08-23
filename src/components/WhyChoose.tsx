@@ -7,6 +7,7 @@ import {
   Workflow,
 } from 'lucide-react'
 import { Reveal } from './Reveal'
+import './Industries.css'
 
 const features = [
   {

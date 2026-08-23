@@ -25,18 +25,20 @@
   align-items: start;
   padding: 1rem;
   border-radius: 16px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  backdrop-filter: blur(12px);
 }
 
 .contact-info svg {
-  color: var(--bright);
+  color: var(--electric);
   margin-top: 0.15rem;
 }
 
 .contact-info strong {
   display: block;
   margin-bottom: 0.2rem;
+  font-family: var(--font-display);
 }
 
 .contact-info a,
@@ -46,15 +48,15 @@
 }
 
 .contact-info a:hover {
-  color: var(--bright);
+  color: var(--electric);
 }
 
 .contact-form-wrap {
   border-radius: 22px;
-  border: 1px solid var(--border);
-  background: var(--bg-card-solid);
-  padding: 1.35rem;
-  box-shadow: var(--shadow);
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  padding: 1.5rem;
 }
 
 .contact-form {
@@ -70,8 +72,8 @@
 .field select,
 .field textarea {
   width: 100%;
-  border: 1px solid var(--border);
-  background: var(--input-bg);
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.04);
   color: var(--text);
   border-radius: 12px;
   padding: 1.15rem 0.95rem 0.55rem;
@@ -91,8 +93,7 @@
   transform: translateY(-50%);
   color: var(--text-soft);
   pointer-events: none;
-  transition: transform 0.25s var(--ease), font-size 0.25s var(--ease),
-    color 0.25s var(--ease), top 0.25s var(--ease);
+  transition: transform 0.25s var(--ease), font-size 0.25s var(--ease), color 0.25s var(--ease);
 }
 
 .field-area label {
@@ -103,8 +104,8 @@
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  border-color: var(--bright);
-  box-shadow: 0 0 0 3px rgba(47, 111, 214, 0.2);
+  border-color: var(--electric);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
 }
 
 .field input:focus + label,
@@ -116,7 +117,7 @@
   top: 0.35rem;
   transform: none;
   font-size: 0.72rem;
-  color: var(--bright);
+  color: var(--electric);
 }
 
 .select-label {
@@ -131,8 +132,7 @@
   place-content: center;
   text-align: center;
   gap: 0.55rem;
-  color: var(--bright);
-  animation: fadeUp 0.5s var(--ease);
+  color: var(--electric);
 }
 
 .form-success h3 {
@@ -152,5 +152,17 @@
 @keyframes spin {
   to {
     transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+  }
+
+  .contact-form .btn {
+    width: 100%;
   }
 }

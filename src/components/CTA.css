@@ -1,57 +1,48 @@
 .cta-section {
   position: relative;
   overflow: hidden;
+  text-align: center;
+}
+
+.cta-glow {
+  position: absolute;
+  inset: -30% -10%;
   background:
-    radial-gradient(circle at 20% 40%, rgba(47, 111, 214, 0.35), transparent 40%),
-    radial-gradient(circle at 80% 60%, rgba(31, 92, 197, 0.25), transparent 45%),
-    #071d49;
-  color: #fff;
+    radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.25), transparent 55%),
+    radial-gradient(circle at 30% 70%, rgba(139, 92, 246, 0.15), transparent 50%);
+  pointer-events: none;
 }
 
 .cta-inner {
   position: relative;
   z-index: 1;
-  text-align: center;
-  max-width: 760px;
+  max-width: 780px;
   margin-inline: auto;
 }
 
-.cta-inner h2 {
-  font-size: clamp(2rem, 4.5vw, 3.2rem);
-  margin-bottom: 1rem;
+.cta-title {
+  font-size: clamp(2rem, 1.2rem + 3.5vw, 3.5rem);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin-bottom: 1.25rem;
 }
 
-.cta-inner p {
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 1.05rem;
+.cta-lead {
+  color: var(--text-muted);
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.1rem);
+  max-width: 48ch;
+  margin-inline: auto;
+  line-height: 1.7;
 }
 
-.cta-inner .btn-row {
+.cta-actions {
   justify-content: center;
+  margin-top: 2.25rem;
 }
 
-.cta-particles {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-}
-
-.cta-particles span {
-  position: absolute;
-  width: 4px;
-  height: 4px;
-  border-radius: 1px;
-  background: #bfc3c8;
-  left: calc(5% + var(--i) * 6.5%);
-  top: 110%;
-  opacity: 0.45;
-  animation: rise 9s linear infinite;
-  animation-delay: calc(var(--i) * -0.45s);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cta-particles span {
-    animation: none !important;
-    display: none;
+@media (max-width: 720px) {
+  .cta-actions .btn-ghost {
+    font-size: 0.85rem;
+    word-break: break-all;
   }
 }

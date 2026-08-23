@@ -6,9 +6,10 @@ import {
   MapPin,
   Phone,
 } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { SERVICES } from '../data/services'
 import './Footer.css'
 
-/** Update these URLs with your real social media profile links */
 export const socialLinks = [
   {
     id: 'whatsapp',
@@ -85,48 +86,36 @@ function SocialIcon({ type }: { type: (typeof socialLinks)[number]['icon'] }) {
 }
 
 const quickLinks = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#services', label: 'Services' },
-  { href: '#construction', label: 'Construction Solutions' },
-  { href: '#industries', label: 'Industries' },
-  { href: '#process', label: 'Process' },
-  { href: '#contact', label: 'Contact' },
-]
-
-const serviceLinks = [
-  'Web Development',
-  'App Development',
-  'AI Agents & Automation',
-  'Chatbot Development',
-  'Digital Transformation',
-  'UI/UX Design',
-  'Staff Augmentation',
-  'Remote Team Creation',
-]
-
-const constructionLinks = [
-  'Construction Estimation',
-  'Bill of Quantities (BOQ)',
-  'Material Takeoff',
+  { to: '/#home', label: 'Home' },
+  { to: '/#services', label: 'Services' },
+  { to: '/#why', label: 'Why Us' },
+  { to: '/#construction', label: 'Construction' },
+  { to: '/#contact', label: 'Contact' },
 ]
 
 export function Footer() {
   return (
     <footer className="site-footer">
-      <div className="footer-glow" aria-hidden="true" />
-      <div className="container footer-grid">
-        <div>
-          <a href="#home" className="footer-brand">
-            <img src="/logo.png" alt="H&B Software Solutions" />
-          </a>
-          <p className="footer-tagline">Build. Automate. Scale.</p>
-          <p className="footer-desc">
-            Powering the next generation of businesses through innovative software, AI,
-            automation, digital transformation, and construction solutions.
-          </p>
+      <div className="footer-marquee" aria-hidden="true">
+        <div className="footer-marquee-track">
+          {[...Array(4)].map((_, i) => (
+            <span key={i}>
+              Let&apos;s build the future · H&amp;B Software Solutions · Build. Automate. Scale. ·{' '}
+            </span>
+          ))}
+        </div>
+      </div>
 
-          <p className="footer-social-label">Follow us</p>
+      <div className="container footer-grid">
+        <div className="footer-brand-col">
+          <Link to="/" className="footer-brand">
+            <img src="/logo.png" alt="H&B Software Solutions" />
+          </Link>
+          <p className="footer-tagline mono">// Build. Automate. Scale.</p>
+          <p className="footer-desc">
+            AI-first software development, automation, and construction technology
+            for businesses worldwide.
+          </p>
           <div className="footer-social" role="list">
             {socialLinks.map((item) => (
               <a
@@ -134,7 +123,6 @@ export function Footer() {
                 href={item.href}
                 className="footer-social-btn"
                 aria-label={item.label}
-                title={item.label}
                 target="_blank"
                 rel="noopener noreferrer"
                 role="listitem"
@@ -148,12 +136,12 @@ export function Footer() {
         <div>
           <h3>
             <Link2 size={16} aria-hidden="true" />
-            Quick Links
+            Links
           </h3>
           <ul>
             {quickLinks.map((l) => (
-              <li key={l.href}>
-                <a href={l.href}>{l.label}</a>
+              <li key={l.to}>
+                <Link to={l.to}>{l.label}</Link>
               </li>
             ))}
           </ul>
@@ -165,9 +153,9 @@ export function Footer() {
             Services
           </h3>
           <ul>
-            {serviceLinks.map((l) => (
-              <li key={l}>
-                <a href="#services">{l}</a>
+            {SERVICES.slice(0, 6).map((s) => (
+              <li key={s.id}>
+                <Link to={`/services/${s.slug}`}>{s.title}</Link>
               </li>
             ))}
           </ul>
@@ -176,37 +164,28 @@ export function Footer() {
         <div>
           <h3>
             <Building2 size={16} aria-hidden="true" />
-            Construction Services
+            Contact
           </h3>
-          <ul>
-            {constructionLinks.map((l) => (
-              <li key={l}>
-                <a href="#construction">{l}</a>
-              </li>
-            ))}
-          </ul>
           <div className="footer-contact">
             <a href="tel:+923439024736" className="footer-contact-item">
               <Phone size={16} aria-hidden="true" />
               <span>+92 343 9024736</span>
             </a>
-            <a
-              href="mailto:handbsoftwaresolutions@gmail.com"
-              className="footer-contact-item"
-            >
+            <a href="mailto:handbsoftwaresolutions@gmail.com" className="footer-contact-item">
               <Mail size={16} aria-hidden="true" />
               <span>handbsoftwaresolutions@gmail.com</span>
             </a>
             <p className="footer-contact-item">
               <MapPin size={16} aria-hidden="true" />
-              <span>Office Number 13, 3rd Floor, G-11 Markaz, Islamabad, Pakistan</span>
+              <span>Office 13, 3rd Floor, G-11 Markaz, Islamabad, Pakistan</span>
             </p>
           </div>
         </div>
       </div>
+
       <div className="footer-bottom">
         <div className="container">
-          © 2026 H&B Software Solutions. All Rights Reserved.
+          © 2026 H&amp;B Software Solutions. All rights reserved.
         </div>
       </div>
     </footer>

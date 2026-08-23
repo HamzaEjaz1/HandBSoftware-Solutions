@@ -684,8 +684,30 @@
 }
 
 @media (max-width: 900px) {
-  .phone {
-    animation: phoneFloat 5.5s ease-in-out infinite;
+  .phone-wrap {
+    min-height: 340px;
+  }
+
+  .ai-node {
+    width: min(100%, 100%);
+  }
+
+  .browser-frame {
+    min-height: 280px;
+  }
+
+  .final.cards-block {
+    gap: 0.45rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .featured-grid {
+    gap: 1.75rem;
+  }
+
+  .chat-suggestions button {
+    min-height: 40px;
   }
 }
 
