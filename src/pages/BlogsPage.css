@@ -1,0 +1,63 @@
+.blogs-page {
+  position: relative;
+  overflow: hidden;
+  padding: calc(var(--header-h) + 2rem) 0 clamp(4rem, 9vw, 6rem);
+}
+
+.blogs-page > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.blogs-page-hero {
+  max-width: 760px;
+  margin-bottom: clamp(2rem, 5vw, 3rem);
+}
+
+.blogs-page-hero h1 {
+  font-size: clamp(2.25rem, 1.5rem + 4vw, 4rem);
+  letter-spacing: -0.04em;
+  margin: 0.5rem 0 1rem;
+}
+
+.blogs-page-lead {
+  color: var(--text-muted);
+  font-size: clamp(1rem, 0.95rem + 0.35vw, 1.125rem);
+  line-height: 1.65;
+  max-width: 58ch;
+}
+
+.blogs-page-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 760px) {
+  .blogs-page-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.blogs-page-grid .blog-card-body h2 {
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.blogs-page-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+
+.blogs-comment-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  color: var(--text-soft);
+  white-space: nowrap;
+}

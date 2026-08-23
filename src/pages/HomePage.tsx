@@ -1,4 +1,5 @@
-import { useEffect, type ReactNode } from 'react'
+import type { ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 import { ShaderBackground } from '../components/ShaderBackground'
 import { Header } from '../components/Header'
 import { Hero } from '../components/Hero'
@@ -7,25 +8,14 @@ import { ServicesBento } from '../components/ServicesBento'
 import { WhyUsCompare } from '../components/WhyUsCompare'
 import { GlobalPresence } from '../components/GlobalPresence'
 import { Construction } from '../components/Construction'
+import { DaughterCompanies } from '../components/DaughterCompanies'
+import { BlogsSection } from '../components/BlogsSection'
 import { CTA } from '../components/CTA'
 import { Contact } from '../components/Contact'
 import { Footer } from '../components/Footer'
-
-function scrollToHash() {
-  const hash = window.location.hash
-  if (!hash) return
-  window.requestAnimationFrame(() => {
-    document.querySelector(hash)?.scrollIntoView({ behavior: 'smooth' })
-  })
-}
+import { ROUTES } from '../lib/routes'
 
 export function HomePage() {
-  useEffect(() => {
-    scrollToHash()
-    window.addEventListener('hashchange', scrollToHash)
-    return () => window.removeEventListener('hashchange', scrollToHash)
-  }, [])
-
   return (
     <>
       <Hero />
@@ -34,6 +24,8 @@ export function HomePage() {
       <WhyUsCompare />
       <GlobalPresence />
       <Construction />
+      <DaughterCompanies />
+      <BlogsSection />
       <CTA />
       <Contact />
     </>
@@ -43,9 +35,9 @@ export function HomePage() {
 export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <>
-      <a className="skip-link" href="/">
+      <Link className="skip-link" to={ROUTES.homeSections.home}>
         Skip to content
-      </a>
+      </Link>
       <ShaderBackground />
       <Header />
       <main>{children}</main>

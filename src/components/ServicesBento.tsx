@@ -16,6 +16,8 @@ import { Reveal } from './Reveal'
 import { Stagger, StaggerItem } from './Stagger'
 import { TiltCard } from './TiltCard'
 import { SERVICES } from '../data/services'
+import { ROUTES } from '../lib/routes'
+import { SectionBackdrop } from './SectionBackdrop'
 import './ServicesBento.css'
 
 const ICONS: Record<string, LucideIcon> = {
@@ -34,6 +36,7 @@ const ICONS: Record<string, LucideIcon> = {
 export function ServicesBento() {
   return (
     <section id="services" className="section services-bento">
+      <SectionBackdrop variant="circuit" />
       <div className="container">
         <Reveal className="section-head bento-head">
           <div>
@@ -62,7 +65,7 @@ export function ServicesBento() {
                   </div>
                   <h3>{tile.title}</h3>
                   <p>{tile.shortDescription}</p>
-                  <Link to={`/services/${tile.slug}`} className="bento-link">
+                  <Link to={ROUTES.service(tile.slug)} className="bento-link">
                     Learn more <ArrowUpRight size={16} />
                   </Link>
                 </TiltCard>

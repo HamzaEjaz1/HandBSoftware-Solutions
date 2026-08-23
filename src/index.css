@@ -37,6 +37,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 1rem);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -119,6 +120,7 @@ p {
 .section {
   padding: clamp(4rem, 9vw, 8rem) 0;
   position: relative;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
 }
 
 .section-head {

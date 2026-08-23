@@ -1,0 +1,210 @@
+import { useEffect, useState, type FormEvent } from 'react'
+import { Link, Navigate, useParams } from 'react-router-dom'
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  Calendar,
+  Clock,
+  MapPin,
+  MessageCircle,
+  Send,
+  User,
+} from 'lucide-react'
+import { MagneticButton } from '../components/MagneticButton'
+import { SectionBackdrop } from '../components/SectionBackdrop'
+import { BlogCover } from '../components/BlogCover'
+import { BLOGS, getBlogBySlug, type BlogComment } from '../data/blogs'
+import { ROUTES } from '../lib/routes'
+import '../components/BlogCover.css'
+import './BlogDetailPage.css'
+
+function initials(name: string) {
+  return name
+    .split(' ')
+    .map((part) => part[0])
+    .join('')
+    .slice(0, 2)
+    .toUpperCase()
+}
+
+export function BlogDetailPage() {
+  const { slug } = useParams<{ slug: string }>()
+  const post = slug ? getBlogBySlug(slug) : undefined
+  const [comments, setComments] = useState<BlogComment[]>([])
+  const [name, setName] = useState('')
+  const [comment, setComment] = useState('')
+  const [submitted, setSubmitted] = useState(false)
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [slug])
+
+  useEffect(() => {
+    if (post) setComments(post.comments)
+  }, [post])
+
+  if (!post) {
+    return <Navigate to={ROUTES.blogs} replace />
+  }
+
+  const related = BLOGS.filter((b) => b.id !== post.id).slice(0, 3)
+
+  const onSubmit = (event: FormEvent) => {
+    event.preventDefault()
+    if (!name.trim() || !comment.trim()) return
+
+    const newComment: BlogComment = {
+      id: `user-${Date.now()}`,
+      author: name.trim(),
+      role: 'Reader',
+      date: new Date().toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric',
+      }),
+      text: comment.trim(),
+    }
+
+    setComments((prev) => [...prev, newComment])
+    setName('')
+    setComment('')
+    setSubmitted(true)
+    window.setTimeout(() => setSubmitted(false), 3000)
+  }
+
+  return (
+    <article className="blog-detail-page">
+      <SectionBackdrop variant="pulse" />
+
+      <div className="container blog-detail-container">
+        <Link to={ROUTES.blogs} className="blog-back">
+          <ArrowLeft size={18} />
+          All articles
+        </Link>
+
+        <header className="blog-detail-header">
+          <div className="blog-detail-tags">
+            {post.tags.map((tag) => (
+              <span key={tag} className="blog-detail-tag mono">
+                {tag}
+              </span>
+            ))}
+          </div>
+          <h1>{post.title}</h1>
+          <p className="blog-detail-excerpt">{post.excerpt}</p>
+          <div className="blog-detail-meta">
+            <span>
+              <User size={15} aria-hidden="true" /> {post.author} · {post.authorRole}
+            </span>
+            <span>
+              <Calendar size={15} aria-hidden="true" /> {post.date}
+            </span>
+            <span>
+              <Clock size={15} aria-hidden="true" /> {post.readTime}
+            </span>
+            <span>
+              <MapPin size={15} aria-hidden="true" /> {post.location}
+            </span>
+          </div>
+        </header>
+
+        <figure className="blog-detail-cover glass-panel">
+          <BlogCover variant={post.cover} label={post.tags[0]} />
+        </figure>
+
+        <div className="blog-detail-content glass-panel">
+          {post.content.map((paragraph, index) => (
+            <p key={index}>{paragraph}</p>
+          ))}
+        </div>
+
+        <section className="blog-comments glass-panel" aria-labelledby="blog-comments-title">
+          <div className="blog-comments-head">
+            <h2 id="blog-comments-title">
+              <MessageCircle size={22} aria-hidden="true" />
+              Comments ({comments.length})
+            </h2>
+          </div>
+
+          <ul className="blog-comments-list">
+            {comments.map((item) => (
+              <li key={item.id} className="blog-comment">
+                <div className="blog-comment-avatar" aria-hidden="true">
+                  {initials(item.author)}
+                </div>
+                <div className="blog-comment-body">
+                  <div className="blog-comment-top">
+                    <strong>{item.author}</strong>
+                    <span className="mono">{item.role}</span>
+                    <time>{item.date}</time>
+                  </div>
+                  <p>{item.text}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+
+          <form className="blog-comment-form" onSubmit={onSubmit}>
+            <h3>Leave a comment</h3>
+            <div className="blog-comment-fields">
+              <label>
+                <span className="sr-only">Your name</span>
+                <input
+                  type="text"
+                  placeholder="Your name"
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  required
+                />
+              </label>
+              <label className="blog-comment-textarea">
+                <span className="sr-only">Your comment</span>
+                <textarea
+                  placeholder="Share your thoughts on this article..."
+                  rows={4}
+                  value={comment}
+                  onChange={(e) => setComment(e.target.value)}
+                  required
+                />
+              </label>
+            </div>
+            <button type="submit" className="btn btn-primary">
+              <Send size={16} aria-hidden="true" />
+              Post comment
+            </button>
+            {submitted && (
+              <p className="blog-comment-success" role="status">
+                Comment posted. Thank you for joining the discussion.
+              </p>
+            )}
+          </form>
+        </section>
+
+        {related.length > 0 && (
+          <section className="blog-related" aria-labelledby="blog-related-title">
+            <h2 id="blog-related-title">More from the blog</h2>
+            <div className="blog-related-grid">
+              {related.map((item) => (
+                <Link key={item.id} to={ROUTES.blog(item.slug)} className="blog-related-card glass-panel">
+                  <div className="blog-related-image">
+                    <BlogCover variant={item.cover} label={item.tags[0]} />
+                  </div>
+                  <div className="blog-related-body">
+                    <span className="mono">{item.tags[0]}</span>
+                    <h3>{item.title}</h3>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <div className="blog-detail-cta">
+          <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
+            Build with us <ArrowUpRight size={18} />
+          </MagneticButton>
+        </div>
+      </div>
+    </article>
+  )
+}

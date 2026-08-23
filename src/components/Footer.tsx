@@ -8,6 +8,7 @@ import {
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SERVICES } from '../data/services'
+import { ROUTES } from '../lib/routes'
 import './Footer.css'
 
 export const socialLinks = [
@@ -86,11 +87,15 @@ function SocialIcon({ type }: { type: (typeof socialLinks)[number]['icon'] }) {
 }
 
 const quickLinks = [
-  { to: '/#home', label: 'Home' },
-  { to: '/#services', label: 'Services' },
-  { to: '/#why', label: 'Why Us' },
-  { to: '/#construction', label: 'Construction' },
-  { to: '/#contact', label: 'Contact' },
+  { to: ROUTES.homeSections.home, label: 'Home' },
+  { to: ROUTES.homeSections.work, label: 'Work' },
+  { to: ROUTES.homeSections.services, label: 'Services' },
+  { to: ROUTES.homeSections.why, label: 'Why Us' },
+  { to: ROUTES.homeSections.global, label: 'Global Presence' },
+  { to: ROUTES.homeSections.construction, label: 'Construction' },
+  { to: ROUTES.homeSections.companies, label: 'Our Companies' },
+  { to: ROUTES.blogs, label: 'Blog' },
+  { to: ROUTES.homeSections.contact, label: 'Contact' },
 ]
 
 export function Footer() {
@@ -108,7 +113,7 @@ export function Footer() {
 
       <div className="container footer-grid">
         <div className="footer-brand-col">
-          <Link to="/" className="footer-brand">
+          <Link to={ROUTES.home} className="footer-brand">
             <img src="/logo.png" alt="H&B Software Solutions" />
           </Link>
           <p className="footer-tagline mono">// Build. Automate. Scale.</p>
@@ -140,7 +145,7 @@ export function Footer() {
           </h3>
           <ul>
             {quickLinks.map((l) => (
-              <li key={l.to}>
+              <li key={l.label}>
                 <Link to={l.to}>{l.label}</Link>
               </li>
             ))}
@@ -153,11 +158,14 @@ export function Footer() {
             Services
           </h3>
           <ul>
-            {SERVICES.slice(0, 6).map((s) => (
+            {SERVICES.map((s) => (
               <li key={s.id}>
-                <Link to={`/services/${s.slug}`}>{s.title}</Link>
+                <Link to={ROUTES.service(s.slug)}>{s.title}</Link>
               </li>
             ))}
+            <li>
+              <Link to={ROUTES.homeSections.services}>View all services</Link>
+            </li>
           </ul>
         </div>
 
@@ -177,7 +185,7 @@ export function Footer() {
             </a>
             <p className="footer-contact-item">
               <MapPin size={16} aria-hidden="true" />
-              <span>Office 13, 3rd Floor, G-11 Markaz, Islamabad, Pakistan</span>
+              <span>Office 13, 3rd Floor, Musrat Arcade, G-11 Markaz, Islamabad, Pakistan</span>
             </p>
           </div>
         </div>

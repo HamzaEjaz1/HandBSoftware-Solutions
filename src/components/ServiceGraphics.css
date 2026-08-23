@@ -1,0 +1,382 @@
+.svc-graphic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.svc-graphic svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.svc-graphic-hero {
+  min-height: 220px;
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+.svc-graphic-deliver,
+.svc-graphic-process,
+.svc-graphic-tech {
+  max-width: 200px;
+  opacity: 0.85;
+}
+
+.svc-graphic-cta {
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+  max-width: none;
+}
+
+.svc-graphic-cta svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bar grow */
+.sg-bar {
+  transform-origin: bottom;
+  animation: sgBarGrow 2s var(--ease, ease) infinite alternate;
+}
+
+@keyframes sgBarGrow {
+  from {
+    transform: scaleY(0.6);
+    opacity: 0.5;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* Line draw */
+.sg-line {
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+  animation: sgDraw 3s ease forwards infinite;
+}
+
+@keyframes sgDraw {
+  0% {
+    stroke-dashoffset: 300;
+  }
+  50%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.sg-node {
+  animation: sgNodePulse 2s ease-in-out infinite;
+}
+
+@keyframes sgNodePulse {
+  0%,
+  100% {
+    opacity: 0.6;
+    r: 4;
+  }
+  50% {
+    opacity: 1;
+    r: 6;
+  }
+}
+
+.sg-orbit {
+  transform-origin: 200px 140px;
+  animation: sgSpin 20s linear infinite;
+}
+
+.sg-orbit-rev {
+  animation-direction: reverse;
+  animation-duration: 14s;
+}
+
+@keyframes sgSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sg-pulse {
+  animation: sgPulse 2s ease-in-out infinite;
+}
+
+@keyframes sgPulse {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.sg-doc {
+  animation: sgFloat 4s ease-in-out infinite;
+}
+
+.sg-chip {
+  animation: sgFadeIn 1.5s ease infinite alternate;
+}
+
+@keyframes sgFadeIn {
+  from {
+    opacity: 0.2;
+  }
+  to {
+    opacity: 0.8;
+  }
+}
+
+@keyframes sgFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.sg-hero-block {
+  animation: sgShimmer 3s ease-in-out infinite;
+}
+
+@keyframes sgShimmer {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.sg-scan {
+  animation: sgScanMove 3s ease-in-out infinite;
+}
+
+@keyframes sgScanMove {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(160px);
+    opacity: 0;
+  }
+}
+
+.sg-phone {
+  animation: sgPhoneFloat 5s ease-in-out infinite;
+}
+
+@keyframes sgPhoneFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.sg-app-card {
+  animation: sgCardPop 2s ease infinite alternate;
+}
+
+@keyframes sgCardPop {
+  from {
+    transform: scaleX(0.9);
+    opacity: 0.4;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.sg-notif {
+  animation: sgNotifPop 1.5s ease infinite;
+}
+
+@keyframes sgNotifPop {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.sg-chat-win {
+  animation: sgFloat 5s ease-in-out infinite;
+}
+
+.sg-bubble-bot {
+  animation: sgBubbleIn 0.6s ease forwards;
+}
+
+.sg-bubble-user {
+  animation: sgBubbleIn 0.6s ease 0.4s forwards;
+  opacity: 0;
+}
+
+@keyframes sgBubbleIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sg-typing circle {
+  animation: sgTyping 1s ease-in-out infinite;
+}
+
+@keyframes sgTyping {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
+
+.sg-wave {
+  animation: sgWave 2s ease-in-out infinite;
+}
+
+@keyframes sgWave {
+  0%,
+  100% {
+    d: path('M300 220 Q320 200 340 220 T380 220');
+  }
+  50% {
+    d: path('M300 220 Q320 240 340 220 T380 220');
+  }
+}
+
+.sg-cloud {
+  animation: sgFloat 6s ease-in-out infinite;
+}
+
+.sg-wire {
+  animation: sgWireFade 3s ease infinite alternate;
+}
+
+.sg-final {
+  animation: sgFinalGlow 3s ease infinite alternate;
+}
+
+@keyframes sgWireFade {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 0.8;
+  }
+}
+
+@keyframes sgFinalGlow {
+  from {
+    box-shadow: none;
+    opacity: 0.7;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.sg-team-node {
+  animation: sgTeamPop 2s ease infinite alternate;
+}
+
+@keyframes sgTeamPop {
+  from {
+    transform: scale(0.95);
+  }
+  to {
+    transform: scale(1.03);
+  }
+}
+
+.sg-blueprint {
+  animation: sgBlueprintDraw 4s ease infinite alternate;
+}
+
+.sg-measure-h {
+  animation: sgMeasureH 3s ease-in-out infinite;
+}
+
+.sg-measure-v {
+  animation: sgMeasureV 3s ease-in-out infinite 0.5s;
+}
+
+@keyframes sgMeasureH {
+  0%,
+  100% {
+    stroke-dasharray: 0 100;
+  }
+  50% {
+    stroke-dasharray: 100 0;
+  }
+}
+
+@keyframes sgMeasureV {
+  0%,
+  100% {
+    stroke-dasharray: 0 80;
+  }
+  50% {
+    stroke-dasharray: 80 0;
+  }
+}
+
+@keyframes sgBlueprintDraw {
+  from {
+    stroke-opacity: 0.4;
+  }
+  to {
+    stroke-opacity: 1;
+  }
+}
+
+@media (min-width: 768px) {
+  .svc-graphic-hero {
+    margin-inline: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-graphic * {
+    animation: none !important;
+  }
+
+  .sg-bubble-user,
+  .sg-bubble-bot {
+    opacity: 1 !important;
+  }
+}

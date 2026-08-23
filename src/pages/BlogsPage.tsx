@@ -1,0 +1,72 @@
+import { useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import { ArrowUpRight, Calendar, Clock, MapPin, MessageCircle } from 'lucide-react'
+import { Reveal } from '../components/Reveal'
+import { Stagger, StaggerItem } from '../components/Stagger'
+import { SectionBackdrop } from '../components/SectionBackdrop'
+import { BlogCover } from '../components/BlogCover'
+import { BLOGS } from '../data/blogs'
+import { ROUTES } from '../lib/routes'
+import '../components/BlogsSection.css'
+import '../components/BlogCover.css'
+import './BlogsPage.css'
+
+export function BlogsPage() {
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [])
+
+  return (
+    <div className="blogs-page">
+      <SectionBackdrop variant="network" />
+
+      <div className="container">
+        <Reveal className="blogs-page-hero">
+          <p className="eyebrow">Blog</p>
+          <h1>Silicon Valley tech insights</h1>
+          <p className="blogs-page-lead">
+            Deep dives on AI agents, RAG pipelines, edge models, venture trends, and
+            startup playbooks from the heart of the US tech market.
+          </p>
+        </Reveal>
+
+        <Stagger className="blogs-page-grid" stagger={0.06}>
+          {BLOGS.map((post) => (
+            <StaggerItem key={post.id}>
+              <Link to={ROUTES.blog(post.slug)} className="blog-card glass-panel">
+                <div className="blog-card-image">
+                  <BlogCover variant={post.cover} label={post.tags[0]} />
+                  <span className="blog-card-tag mono">{post.tags[0]}</span>
+                </div>
+                <div className="blog-card-body">
+                  <div className="blog-card-meta">
+                    <span>
+                      <Calendar size={13} aria-hidden="true" /> {post.date}
+                    </span>
+                    <span>
+                      <MapPin size={13} aria-hidden="true" /> {post.location}
+                    </span>
+                    <span>
+                      <Clock size={13} aria-hidden="true" /> {post.readTime}
+                    </span>
+                  </div>
+                  <h2>{post.title}</h2>
+                  <p>{post.excerpt}</p>
+                  <div className="blogs-page-card-foot">
+                    <span className="blog-card-link">
+                      Read article <ArrowUpRight size={16} />
+                    </span>
+                    <span className="blogs-comment-count">
+                      <MessageCircle size={14} aria-hidden="true" />
+                      {post.comments.length} comments
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            </StaggerItem>
+          ))}
+        </Stagger>
+      </div>
+    </div>
+  )
+}

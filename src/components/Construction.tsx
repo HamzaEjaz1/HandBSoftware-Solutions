@@ -1,11 +1,14 @@
 import { ArrowRight } from 'lucide-react'
 import { Reveal } from './Reveal'
 import { MagneticButton } from './MagneticButton'
+import { ROUTES } from '../lib/routes'
+import { SectionBackdrop } from './SectionBackdrop'
 import './Construction.css'
 
 export function Construction() {
   return (
     <section id="construction" className="section construction">
+      <SectionBackdrop variant="waves" />
       <div className="container">
         <Reveal className="section-head">
           <p className="eyebrow">Construction Solutions</p>
@@ -62,10 +65,10 @@ export function Construction() {
         </div>
 
         <div className="btn-row">
-          <MagneticButton as="a" href="#contact" className="btn btn-primary">
+          <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary">
             Request a Construction Estimate <ArrowRight size={18} />
           </MagneticButton>
-          <MagneticButton as="a" href="#contact" className="btn btn-ghost">
+          <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-ghost">
             Talk to Our Estimating Team
           </MagneticButton>
         </div>

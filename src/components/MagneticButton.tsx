@@ -5,13 +5,18 @@ import {
   type ReactNode,
   type CSSProperties,
 } from 'react'
+import { Link } from 'react-router-dom'
+import type { To } from 'react-router-dom'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
+import { isExternalHref } from '../lib/routes'
 
 type Props = {
   children: ReactNode
   className?: string
   style?: CSSProperties
   as?: 'button' | 'a' | 'div'
+  /** React Router path (preferred for internal navigation) */
+  to?: To
   href?: string
   type?: 'button' | 'submit'
   onClick?: () => void
@@ -23,6 +28,7 @@ export function MagneticButton({
   className,
   style,
   as = 'button',
+  to,
   href,
   type = 'button',
   onClick,
@@ -57,9 +63,22 @@ export function MagneticButton({
     'aria-label': ariaLabel,
   }
 
-  if (as === 'a' && href) {
+  if (to) {
     return (
-      <a href={href} {...shared}>
+      <Link to={to} {...shared}>
+        {children}
+      </Link>
+    )
+  }
+
+  if (as === 'a' && href) {
+    const external = isExternalHref(href)
+    return (
+      <a
+        href={href}
+        {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+        {...shared}
+      >
         {children}
       </a>
     )

@@ -1,5 +1,6 @@
 import { Quote } from 'lucide-react'
 import { Reveal } from './Reveal'
+import { SectionBackdrop } from './SectionBackdrop'
 import './ClientSuccess.css'
 
 const clients = [
@@ -37,6 +38,7 @@ const testimonials = [
 export function ClientSuccess() {
   return (
     <section id="work" className="section client-success">
+      <SectionBackdrop variant="network" />
       <div className="container">
         <Reveal className="section-head">
           <p className="eyebrow">Trusted Worldwide</p>

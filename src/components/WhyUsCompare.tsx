@@ -1,6 +1,7 @@
 import { Check, X } from 'lucide-react'
 import { useState } from 'react'
 import { Reveal } from './Reveal'
+import { SectionBackdrop } from './SectionBackdrop'
 import './WhyUsCompare.css'
 
 const oldWay = [
@@ -24,6 +25,7 @@ export function WhyUsCompare() {
 
   return (
     <section id="why" className="section why-compare">
+      <SectionBackdrop variant="grid" />
       <div className="container">
         <Reveal className="section-head">
           <p className="eyebrow">Why H&amp;B</p>
