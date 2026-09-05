@@ -67,10 +67,11 @@ export function Hero() {
 
           <StaggerItem>
             <p className="hero-lead">
-              H&amp;B Software Solutions is your global partner for web &amp; mobile
-              development, AI agents, RAG pipelines, SaaS platforms, and construction
-              technology. We help businesses automate smarter, ship faster, and grow
-              with confidence across the USA, UK, GCC, and beyond.
+              H&amp;B Software Solutions delivers website development for business,
+              web &amp; mobile apps, AI agents, SaaS platforms, and construction
+              technology from Islamabad to Dubai, UAE, Qatar, Saudi Arabia, and the
+              USA—helping companies automate smarter, ship faster, and grow with
+              confidence.
             </p>
           </StaggerItem>
 

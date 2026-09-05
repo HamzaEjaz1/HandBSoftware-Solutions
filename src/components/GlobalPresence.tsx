@@ -36,12 +36,12 @@ export function GlobalPresence() {
           <div className="global-head-copy">
             <p className="eyebrow">Global Presence</p>
             <h2 className="section-title section-title-wide">
-              Serving businesses across the globe
+              Website &amp; software development across Islamabad, Dubai, UAE, Qatar, Saudi &amp; USA
             </h2>
             <p className="section-lead">
-              From North America and Europe to the GCC, South Asia, and Australia,
-              we deliver technology, automation, and construction solutions with
-              local insight and global standards.
+              Headquartered in Islamabad, we build websites and digital products for
+              businesses in Dubai and the wider UAE, Qatar, Saudi Arabia, the USA, UK,
+              and Australia—with local insight and global delivery standards.
             </p>
           </div>
 

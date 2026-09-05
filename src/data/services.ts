@@ -119,9 +119,9 @@ export const SERVICES: Service[] = [
     id: 'web',
     slug: 'web-development',
     title: 'Web Development',
-    shortDescription: 'High-performance, conversion-focused websites.',
+    shortDescription: 'Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA.',
     description:
-      'We build modern websites that load fast, rank well, and convert visitors into customers. From corporate sites to complex web applications, every project is engineered for performance and growth.',
+      'We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth.',
     features: [
       'Responsive, mobile-first design',
       'SEO & Core Web Vitals optimization',

@@ -46,8 +46,9 @@ export function ServicesBento() {
             </h2>
           </div>
           <p className="section-lead bento-lead">
-            From intelligent agents to full-stack platforms, we deliver technology
-            that drives measurable business outcomes.
+            From website development for business to AI platforms, we deliver
+            technology that drives growth in Islamabad, Dubai, UAE, Qatar, Saudi
+            Arabia, and the USA.
           </p>
         </Reveal>
 
