@@ -1,9 +1,43 @@
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { Reveal } from './Reveal'
 import { MagneticButton } from './MagneticButton'
 import { ROUTES } from '../lib/routes'
 import { SectionBackdrop } from './SectionBackdrop'
 import './Construction.css'
+
+const CONSTRUCTION_CARDS = [
+  {
+    title: 'Construction Estimation',
+    href: ROUTES.service('construction-estimation-software'),
+    items: [
+      'Labor & material cost estimation',
+      'Trade-wise & tender estimates',
+      'Budget preparation & cost analysis',
+      'Estimate review',
+    ],
+  },
+  {
+    title: 'Bill of Quantities (BOQ)',
+    href: ROUTES.service('boq-material-takeoff'),
+    items: [
+      'Detailed & trade-wise BOQ',
+      'Tender BOQ & quantity schedules',
+      'Labor quantity breakdown',
+      'Unit-rate analysis & verification',
+    ],
+  },
+  {
+    title: 'Material Takeoff',
+    href: ROUTES.service('boq-material-takeoff'),
+    items: [
+      'Concrete, rebar & structural steel',
+      'Masonry, drywall & flooring',
+      'Roofing, doors & finishes',
+      'Electrical, plumbing & HVAC',
+    ],
+  },
+]
 
 export function Construction() {
   return (
@@ -24,42 +58,21 @@ export function Construction() {
         </Reveal>
 
         <div className="grid-3 construction-cards">
-          {[
-            {
-              title: 'Construction Estimation',
-              items: [
-                'Labor & material cost estimation',
-                'Trade-wise & tender estimates',
-                'Budget preparation & cost analysis',
-                'Estimate review',
-              ],
-            },
-            {
-              title: 'Bill of Quantities (BOQ)',
-              items: [
-                'Detailed & trade-wise BOQ',
-                'Tender BOQ & quantity schedules',
-                'Labor quantity breakdown',
-                'Unit-rate analysis & verification',
-              ],
-            },
-            {
-              title: 'Material Takeoff',
-              items: [
-                'Concrete, rebar & structural steel',
-                'Masonry, drywall & flooring',
-                'Roofing, doors & finishes',
-                'Electrical, plumbing & HVAC',
-              ],
-            },
-          ].map((card, i) => (
+          {CONSTRUCTION_CARDS.map((card, i) => (
             <Reveal key={card.title} delay={i * 0.08} className="construction-card">
-              <h3>{card.title}</h3>
+              <h3>
+                <Link to={card.href}>
+                  {card.title} <ArrowUpRight size={16} aria-hidden="true" />
+                </Link>
+              </h3>
               <ul>
                 {card.items.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              <Link to={card.href} className="construction-card-link">
+                View details <ArrowRight size={14} />
+              </Link>
             </Reveal>
           ))}
         </div>
@@ -68,7 +81,7 @@ export function Construction() {
           <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary">
             Request a Construction Estimate <ArrowRight size={18} />
           </MagneticButton>
-          <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-ghost">
+          <MagneticButton as="a" to={ROUTES.service('construction-estimation-software')} className="btn btn-ghost">
             Talk to Our Estimating Team
           </MagneticButton>
         </div>

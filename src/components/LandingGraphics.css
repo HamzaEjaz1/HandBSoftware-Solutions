@@ -1,0 +1,180 @@
+.landing-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.landing-visual svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.landing-visual-hero {
+  min-height: 240px;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.landing-visual-showcase {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.landing-visual-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.18;
+}
+
+.landing-visual-bg svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lv-float {
+  animation: lvFloat 5s ease-in-out infinite alternate;
+}
+
+.lv-float-delayed {
+  animation: lvFloat 5.5s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes lvFloat {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+.lv-pulse-block {
+  animation: lvPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes lvPulse {
+  0%,
+  100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.lv-scan {
+  animation: lvScan 3.2s ease-in-out infinite;
+}
+
+@keyframes lvScan {
+  0% {
+    transform: translateY(0);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(160px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0.2;
+  }
+}
+
+.lv-orbit {
+  animation: lvSpin 18s linear infinite;
+  transform-origin: 260px 180px;
+}
+
+.lv-orbit-rev {
+  animation: lvSpin 12s linear infinite reverse;
+  transform-origin: 260px 180px;
+}
+
+@keyframes lvSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.lv-core {
+  animation: lvPulse 2s ease-in-out infinite;
+}
+
+.lv-orbit-dot,
+.lv-notif {
+  animation: lvPulse 1.8s ease-in-out infinite;
+}
+
+.lv-layer {
+  animation: lvFloat 4s ease-in-out infinite alternate;
+}
+
+.lv-bar {
+  transform-origin: bottom;
+  animation: lvBar 2s ease-in-out infinite alternate;
+}
+
+@keyframes lvBar {
+  from {
+    transform: scaleY(0.65);
+    opacity: 0.45;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.lv-app-card,
+.lv-product,
+.lv-kanban {
+  animation: lvFloat 3.6s ease-in-out infinite alternate;
+}
+
+.lv-blueprint {
+  stroke-dasharray: 420;
+  animation: lvDraw 4s ease-in-out infinite alternate;
+}
+
+@keyframes lvDraw {
+  from {
+    stroke-dashoffset: 180;
+    opacity: 0.55;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.lv-measure,
+.lv-flow {
+  animation: lvPulse 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lv-float,
+  .lv-float-delayed,
+  .lv-pulse-block,
+  .lv-scan,
+  .lv-orbit,
+  .lv-orbit-rev,
+  .lv-core,
+  .lv-orbit-dot,
+  .lv-notif,
+  .lv-layer,
+  .lv-bar,
+  .lv-app-card,
+  .lv-product,
+  .lv-kanban,
+  .lv-blueprint,
+  .lv-measure,
+  .lv-flow {
+    animation: none;
+  }
+}

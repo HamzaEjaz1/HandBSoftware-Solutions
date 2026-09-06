@@ -5,6 +5,7 @@ import { Header } from '../components/Header'
 import { Hero } from '../components/Hero'
 import { ClientSuccess } from '../components/ClientSuccess'
 import { ServicesBento } from '../components/ServicesBento'
+import { LandingServicesStrip } from '../components/LandingServicesStrip'
 import { WhyUsCompare } from '../components/WhyUsCompare'
 import { GlobalPresence } from '../components/GlobalPresence'
 import { Construction } from '../components/Construction'
@@ -21,6 +22,7 @@ export function HomePage() {
       <Hero />
       <ClientSuccess />
       <ServicesBento />
+      <LandingServicesStrip />
       <WhyUsCompare />
       <GlobalPresence />
       <Construction />
