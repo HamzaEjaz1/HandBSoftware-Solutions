@@ -16,9 +16,10 @@ export function breadcrumbJsonLd(crumbs: { name: string; path: string }[]) {
 export function professionalServiceJsonLd() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
+    '@type': ['ProfessionalService', 'LocalBusiness'],
     '@id': `${SITE.url}/#business`,
     name: SITE.name,
+    legalName: SITE.legalName,
     url: absoluteUrl('/'),
     logo: SITE.logo,
     image: SITE.logo,
@@ -40,16 +41,19 @@ export function professionalServiceJsonLd() {
       postalCode: SITE.address.postalCode,
       addressCountry: SITE.address.countryCode,
     },
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '10:00',
+      closes: '19:00',
+    },
     areaServed: [
-      { '@type': 'Place', name: 'D-12 Markaz' },
       { '@type': 'City', name: 'Islamabad' },
       { '@type': 'City', name: 'Rawalpindi' },
       { '@type': 'Country', name: 'United Arab Emirates' },
       { '@type': 'Country', name: 'United States' },
       { '@type': 'Country', name: 'United Kingdom' },
-      { '@type': 'Place', name: 'GCC' },
       { '@type': 'Country', name: 'Australia' },
-      { '@type': 'Country', name: 'Pakistan' },
     ],
     sameAs: SAME_AS,
   }

@@ -108,7 +108,8 @@ function completionPercent(data: FormData, step: number) {
   return Math.min(100, Math.round(base + stepBonus))
 }
 
-export function Contact() {
+export function Contact({ heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
+  const TitleTag = heading
   const [status, setStatus] = useState<'idle' | 'loading' | 'success'>('idle')
   const [step, setStep] = useState(0)
   const [form, setForm] = useState<FormData>(initialForm)
@@ -151,9 +152,9 @@ export function Contact() {
       <div className="container contact-grid">
         <Reveal>
           <p className="eyebrow">Contact Us</p>
-          <h2 className="section-title section-title-wide">
+          <TitleTag className="section-title section-title-wide">
             Let&apos;s build something exceptional together
-          </h2>
+          </TitleTag>
           <p className="section-lead">
             Share your vision and we&apos;ll respond within 24 hours with a clear plan,
             timeline, and next steps. Join 200+ clients worldwide who trust H&amp;B for

@@ -1,19 +1,31 @@
 {
   "path": "/remote",
   "indexable": true,
-  "title": "Software services for Remote | Remote from Islamabad | H&B",
-  "description": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without.",
+  "title": "Remote Software Delivery Worldwide | H&B",
+  "description": "Every H&B service is available remotely from the Islamabad studio. Calls follow your time zone. Websites, apps, and AI. Get a free quote in 24 hours.",
   "eyebrow": "Remote delivery · Worldwide",
-  "headline": "Software services for Remote",
-  "lead": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings.",
+  "headline": "Remote software delivery from Islamabad",
+  "lead": "Remote means the same engineers as an onsite Islamabad project, without a visit to Swiss Center. The office at Office 256, 2nd Floor, D-12 Markaz stays open for people who can come. Everyone else gets a video review, a shared board, and a repository they own.",
   "sections": [
     {
-      "heading": "How Remote projects run",
-      "body": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+      "heading": "How a remote engagement works",
+      "body": "We start with a written brief: user, job to be done, and what the first release excludes. The first call is there to cut scope, not to perform a tour of the company. After that, demos are on a schedule that matches your afternoon, whether that afternoon is in the Gulf, Britain, the US, or Australia.\n\nYou should be able to see the product without us narrating it. Builds are installed or deployed to a place you can open. Notes say what changed. If a decision is blocking, the note says who must answer it. Remote fails when it becomes a stream of chat with no artifact. We do not run it that way."
     },
     {
-      "heading": "Hours",
-      "body": "Scheduled to your time zone"
+      "heading": "Time zones without a fake always-on promise",
+      "body": "The studio day is in Pakistan, UTC+5, Monday to Friday. Overlap is scheduled. It is not a claim that someone is at a desk at 3:00am because a message arrived. US mornings, UK afternoons, Gulf mornings, and Australian late mornings each have a real slot, described on those country pages. If your zone is different, we still pick two hours that both sides can keep."
+    },
+    {
+      "heading": "What remote delivery includes",
+      "body": "Websites, mobile apps, interface design, SaaS, AI agents, and construction software can all be remote. The indexed introductions for specific countries live under UAE, USA, UK, Australia, and GCC. This page is the general door. The tools are React, Next.js, Flutter, React Native, Node.js, Python, and AWS, chosen per product.\n\nHandover is part of remote work because you cannot lean over a shoulder later. You get the repo, the admin path, and a walkthrough. Moonlight, Lumora, ROXCLUB, Sangtrash, and Pyncode AI were delivered to clients who were not sitting in D-12."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Remote is not a discount tier and not a premium tier on a public sheet. The quote follows the product. Send what you need built. Get a free quote in 24 hours on the contact page or by phone at +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "Remote delivery fails when chat replaces the product. Every week of a remote engagement has an artifact: a staging link, a TestFlight build, or a Figma flow someone can open alone. The Islamabad day is Monday to Friday, Pakistan time. Overlap is a booked hour, not a promise that a message at 3:00am is answered as if it were noon. Islamabad and Rawalpindi clients can still sit at Office 256, 2nd Floor, Swiss Center. Everyone else uses the same engineers without the visit. Handover is the repository, the admin path, and a walkthrough, because there is no desk to return to. If your hours match none of the country pages, we still pick two recurring hours and write them down. Those hours are the only live promise. The rest of the remote week is the artifact on staging."
     }
   ],
   "points": [
@@ -30,6 +42,21 @@
   ],
   "linksTitle": "All services and industries for Remote",
   "links": [
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/remote/ai-full-stack-saas",
       "label": "AI Full-Stack SaaS",
@@ -128,16 +155,24 @@
   ],
   "faqs": [
     {
-      "q": "Do you work with Remote clients remotely?",
-      "a": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings. Scheduled to your time zone."
+      "q": "Is remote a lesser team?",
+      "a": "No. It is the Islamabad studio, working without an onsite meeting."
     },
     {
-      "q": "Which services are available?",
-      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+      "q": "Can we still visit?",
+      "a": "Yes, if you are in Islamabad or Rawalpindi. The address is Swiss Center, D-12 Markaz."
     },
     {
-      "q": "Where is the team based?",
-      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. Remote work is delivered remotely."
+      "q": "Do you cover every hour?",
+      "a": "No. We schedule an overlap. We do not staff a night shift for chat."
+    },
+    {
+      "q": "Which services can be remote?",
+      "a": "All of them, including websites, apps, design, SaaS, AI agents, and construction tools."
+    },
+    {
+      "q": "How do we begin?",
+      "a": "Use the contact form or WhatsApp. Expect a reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -150,5 +185,5 @@
       "label": "Remote"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

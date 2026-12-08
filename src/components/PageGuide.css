@@ -1,0 +1,59 @@
+.page-guide {
+  display: grid;
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.page-guide-block h2 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  letter-spacing: -0.03em;
+}
+
+.page-guide-block p {
+  max-width: 72ch;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 0.9rem;
+}
+
+.page-guide-links {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0;
+  list-style: none;
+}
+
+.page-guide-links a {
+  color: var(--text);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.45);
+}
+
+.page-guide-faq {
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.55rem;
+}
+
+.page-guide-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.page-guide-faq p {
+  margin: 0.7rem 0 0;
+}
+
+.office-map {
+  padding: 0 0 4.5rem;
+}
+
+.office-map h2 {
+  margin-bottom: 0.8rem;
+}
+
+.office-map iframe {
+  width: 100%;
+  height: 420px;
+  border: 0;
+  border-radius: 24px;
+}

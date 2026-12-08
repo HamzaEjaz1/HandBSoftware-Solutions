@@ -130,8 +130,8 @@ export function Hero() {
 
           <StaggerItem>
             <h1 id="hero-heading" className="hero-title">
-              Websites, apps, and{' '}
-              <span className="gradient-text">AI software</span>
+              Software company in Islamabad for{' '}
+              <span className="gradient-text">websites, apps, and AI</span>
             </h1>
           </StaggerItem>
 

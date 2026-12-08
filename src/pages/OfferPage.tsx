@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom'
-import { ArrowUpRight, CheckCircle2 } from 'lucide-react'
+import { CheckCircle2 } from 'lucide-react'
 import { Seo } from '../components/Seo'
-import { MagneticButton } from '../components/MagneticButton'
+import { QuoteActions } from '../components/QuoteActions'
 import { Reveal } from '../components/Reveal'
 import { SITE, absoluteUrl } from '../data/site'
-import { ROUTES } from '../lib/routes'
 import './OfferPage.css'
 
 export type OfferLink = {
@@ -125,17 +124,12 @@ export function OfferPage({
           {sections.map((section) => (
             <section key={section.heading}>
               <h2>{section.heading}</h2>
-              <p>{section.body}</p>
+              {section.body.split('\n\n').map((paragraph) => (
+                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+              ))}
             </section>
           ))}
-          <div className="btn-row">
-            <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
-              Start a project <ArrowUpRight size={18} />
-            </MagneticButton>
-            <MagneticButton as="a" href={`mailto:${SITE.email}`} className="btn btn-ghost">
-              {SITE.email}
-            </MagneticButton>
-          </div>
+          <QuoteActions />
         </Reveal>
 
         <Reveal className="offer-points">

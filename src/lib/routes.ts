@@ -27,6 +27,7 @@ export const ROUTES = {
     local: homeSection('local'),
     contact: homeSection('contact'),
   },
+  contact: '/contact',
   local: '/software-company-d12-markaz-islamabad',
   careers: '/careers',
   industries: '/industries',

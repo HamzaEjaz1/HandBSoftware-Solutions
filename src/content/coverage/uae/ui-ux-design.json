@@ -1,19 +1,31 @@
 {
   "path": "/uae/ui-ux-design",
-  "indexable": false,
-  "title": "UI/UX Design for UAE | Remote | H&B",
-  "description": "Remote UI/UX Design for UAE. Premium interfaces that convert. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad. Call +923439024736.",
+  "indexable": true,
+  "title": "UI/UX Design for UAE Products | H&B",
+  "description": "UI/UX design for UAE products, drawn in Figma, reviewed on Gulf hours, and built by the same Islamabad studio. Get a free quote in 24 hours.",
   "eyebrow": "UI/UX Design · UAE · Remote",
-  "headline": "UI/UX Design for UAE",
-  "lead": "User-centered design that balances aesthetics with usability. We create wireframes, prototypes, and production-ready design systems that make your product intuitive and memorable. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours.",
+  "headline": "UI/UX design for UAE products",
+  "lead": "Design for a UAE product has to survive a bright phone in a busy place and still be buildable. H&B draws that in Figma at the Islamabad studio and, when you want it shipped, the same people build it. Reviews sit in the Gulf morning.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "heading": "How UAE design work runs",
+      "body": "We start from the task. Book a table, buy a stone, finish a workout, read a night-time story. The first frames are that task. Visual style is applied after the path is obvious. ROXCLUB’s athlete screens were designed in Figma and then built, which is the arrangement we repeat. A file that cannot be implemented is not a delivery.\n\nIf your customers read Arabic, layout direction is a design decision at the start. Retrofitting a left-to-right file is how spacing breaks. If the product is English-first for a UAE audience, we say that and design for it, including the density of a service page a Dubai buyer will actually scan."
+    },
+    {
+      "heading": "Time-zone overlap",
+      "body": "Comment threads in Figma can run while you are in meetings. The live critique is booked for late morning GST, noon in Islamabad, so decisions happen with both sides looking at the same frame. We do not leave a UAE team commenting into a void until the next week."
     },
     {
       "heading": "What you receive",
-      "body": "Research summary & user personas. Wireframes & clickable prototype. High-fidelity UI designs. Design system & component library. Figma files with dev specs."
+      "body": "A Figma file, a small component set for the first release, and the screens of the agreed flows. Implementation in Flutter, React, or Next.js is available in the same engagement. Moonlight’s calm ritual UI, Lumora’s night-time reader, and ROXCLUB’s avatar flow are the range. Your category gets its own structure. We will not reskin a wellness app and call it a Gulf fintech."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Flows, roles, and whether Arabic and English are both in version one. Research sessions and a large existing-product redesign are bigger than a first-release file. No frame-rate price list. Get a free quote in 24 hours."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "UAE interface design starts by deciding the reading direction and the task, in that order if Arabic is required, and by refusing to treat a moodboard as the delivery. Frames for the first flow are ready before the Gulf-morning critique. Comments after the call are resolved the same Islamabad afternoon. The file is Figma, constrained to Flutter or to the web, whichever you will ship. ROXCLUB shows a hurried athlete. Lumora shows a quiet night screen. Moonlight shows a ritual that has to be calm enough to repeat. We use those as range and then design the task you named, such as booking, buying, or asking for a visit to a Dubai office. A component library for screens that are not in version one is not a deliverable we add to look thorough. UAE design quotes name the flows, the language direction, and whether the same studio will build Flutter or the web. You can meet on a Gulf-morning call or, if you are in Islamabad, at Office 256. The file you comment on is the file we build from. Bring one real task to the first Gulf-morning critique, such as a booking or a product enquiry, and we will design that path before any secondary screen. Office 256 can host the same critique if you are already in Islamabad."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "UI/UX Design across industries",
   "links": [
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/ui-ux-design",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can UAE teams hire you for UI/UX Design without a local office?",
-      "a": "Yes. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "q": "Is design only, or design and build?",
+      "a": "Either. Most UAE clients want the same studio to ship the file."
     },
     {
-      "q": "What do we receive?",
-      "a": "Research summary & user personas, Wireframes & clickable prototype, High-fidelity UI designs, Design system & component library, Figma files with dev specs."
+      "q": "Which tool?",
+      "a": "Figma. You comment in the file."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the UAE market, timeline, and what the product needs to do."
+      "q": "Can you handle Arabic layout?",
+      "a": "Yes, when it is in scope from the first frames."
+    },
+    {
+      "q": "Where are reviews?",
+      "a": "On a Gulf-morning call, or at D-12 Markaz if you are in Islamabad."
+    },
+    {
+      "q": "How do we price it?",
+      "a": "From the flows, not from a public menu. Reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "UI/UX Design"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

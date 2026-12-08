@@ -1,19 +1,31 @@
 {
   "path": "/usa/web-development",
-  "indexable": false,
-  "title": "Web Development for United States | Remote | H&B",
-  "description": "Remote Web Development for United States. Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA. Delivered from D-12 Markaz.",
+  "indexable": true,
+  "title": "Web Development for US Companies | H&B",
+  "description": "Custom websites and web apps for US teams, built in Islamabad and reviewed on US mornings. React and Next.js, in your accounts. Get a free quote in 24 hours.",
   "eyebrow": "Web Development · US · Remote",
-  "headline": "Web Development for United States",
-  "lead": "We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "headline": "Web development for US companies",
+  "lead": "US web briefs we accept are products or marketing sites with a defined action. The Islamabad team builds them. You review in a US morning, which is evening at D-12 Markaz. The staging link is yours to open without a guided tour.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "heading": "How US web projects run",
+      "body": "We write the page map and the thing a visitor must be able to finish. Lead, signup, checkout, or an internal tool. Sangtrash shows a store with an admin the owner runs. Pyncode AI shows a marketing site tied to a real dashboard. A US startup does not inherit those information architectures. They show that the studio ships web software, not only pictures of it.\n\nAccess sits in your accounts. We will not leave a production US site on a personal login that walks out with a contractor."
     },
     {
-      "heading": "What you receive",
-      "body": "UI/UX design mockups. Fully responsive website. CMS setup & content migration. SEO configuration. Launch support & training."
+      "heading": "Time-zone overlap",
+      "body": "A 10:00am Eastern review is 8:00pm in Islamabad. That is sustainable a few times a week. Daily ceremony at that hour is not, so status is written. You read it with coffee. We are asleep, which is the advantage, as long as the note is specific."
+    },
+    {
+      "heading": "Stack",
+      "body": "Next.js or React for the interface. Node.js for the application server. Python if the job is data. AWS when the environment must be operable by whoever you hire next in the US. Analytics and the contact path are part of launch. A form that does not reach a person is not done."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Accounts, permissions, a catalog, and third-party APIs. A marketing site with five pages is a smaller quote than a portal. No public US web price. Get a free quote in 24 hours."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "US web work is handed over in accounts your company controls. A staging URL your team can open at breakfast is the review, and the Eastern or Pacific call is only for decisions the URL cannot answer. Next.js or React is the interface. Node.js or Python is the server when there is behaviour beyond pages. AWS is the usual place a later US engineer will expect to find the app. Sangtrash shows an owner-operated catalog. Pyncode AI shows a product story tied to a dashboard. A US marketing site with five honest pages is allowed to stay that small. We will say so if a portal is being sold for a problem a page would solve. The contact path is tested. A form that stores a lead where nobody looks is treated as unfinished. US web handovers include where the project is hosted, who can deploy, and how a new engineer joins. Sangtrash and Pyncode AI are the studies to open before the call so we spend the Eastern morning on your map, not on proving that the studio has shipped a website before. Five honest pages are allowed to stay five pages. A portal is a different quote, named before anyone opens a repository. The Eastern or Pacific review looks at staging you can already click, and the note lists the only decision still open. Hosting stays in the US company’s account so the next engineer is not asking us for a password. Analytics and the contact inbox are checked before that review is called a launch."
     }
   ],
   "points": [
@@ -26,6 +38,16 @@
   ],
   "linksTitle": "Web Development across industries",
   "links": [
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/web-development",
       "label": "Construction & Real Estate",
@@ -74,16 +96,24 @@
   ],
   "faqs": [
     {
-      "q": "Can United States teams hire you for Web Development without a local office?",
-      "a": "Yes. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "q": "Can you match a US design system we already have?",
+      "a": "Yes. Bring it. We will not redraw your brand for sport."
     },
     {
-      "q": "What do we receive?",
-      "a": "UI/UX design mockups, Fully responsive website, CMS setup & content migration, SEO configuration, Launch support & training."
+      "q": "Do you deploy to our cloud?",
+      "a": "Yes. The account should be yours."
+    },
+    {
+      "q": "What time are reviews?",
+      "a": "US morning, Islamabad evening, on a cadence we fix."
+    },
+    {
+      "q": "Which studies are web?",
+      "a": "Sangtrash and Pyncode AI."
     },
     {
       "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United States market, timeline, and what the product needs to do."
+      "a": "Contact the studio. Reply within 24 hours. No rate card."
     }
   ],
   "crumbs": [
@@ -100,5 +130,5 @@
       "label": "Web Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

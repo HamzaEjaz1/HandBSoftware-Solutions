@@ -1,19 +1,31 @@
 {
   "path": "/uk/app-development",
-  "indexable": false,
-  "title": "App Development for United Kingdom | Remote | H&B",
-  "description": "Remote App Development for United Kingdom. Native & cross-platform mobile apps. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "App Development for UK Companies | H&B",
+  "description": "iOS and Android apps for UK companies, reviewed in British daytime and built in Islamabad. Flutter or React Native. Get a free quote in 24 hours.",
   "eyebrow": "App Development · UK · Remote",
-  "headline": "App Development for United Kingdom",
-  "lead": "From concept to App Store, we build mobile applications that users love. Native iOS/Android or cross-platform React Native solutions tailored to your product goals and budget. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours.",
+  "headline": "App development for UK companies",
+  "lead": "UK app projects are reviewed in a British afternoon, which is early evening in Islamabad in winter and late afternoon in summer. The stores, the copy, and the data questions are handled in that window. The build is in D-12 Markaz.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "heading": "How UK app projects run",
+      "body": "We write who the UK user is and what they repeat. A commuter opening a night-time story is a different app from an athlete logging a session. Lumora and ROXCLUB are those two kinds of product. Moonlight is the third: a daily ritual with subscriptions. None is offered as a UK client. They show the release path: design, Flutter, both stores.\n\nYou keep the developer accounts. Listing text uses the spelling and the support promise your UK users will see. We do not ship American store copy and hope nobody notices."
     },
     {
-      "heading": "What you receive",
-      "body": "App wireframes & UI design. Production mobile application. Backend API (if required). Store listing assets & submission. Post-launch update support."
+      "heading": "Time-zone overlap",
+      "body": "Noon in the UK is 5:00pm Pakistan in winter and 4:00pm in summer. That is the critique hour. Store review messages from Apple can arrive outside it. They are picked up at the start of our next day and summarised before your afternoon."
+    },
+    {
+      "heading": "Stack",
+      "body": "Flutter for a shared interface. React Native if you need the app nearer a React site. Node.js or Python on the server. Firebase only when a custom API would be theatre, as it was acceptable for Lumora’s content and accounts. AWS when you need a backend your UK team can audit. Data handling is described in the scope if your counsel needs it."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Platforms, media, payments, and any privacy review you require before launch. No sterling price list. Get a free quote in 24 hours."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "UK app work treats the store listing as part of the product. Spelling, the support email, and the age of the audience are decided before screenshots are exported. Reviews happen in the British afternoon, which is still the Islamabad working day in both GMT and BST. Flutter ships both stores from one interface unless we have written down a native exception. You keep the developer accounts. If counsel wants a note of what production data the build can see, that note is a list in the scope, not a paragraph of reassurance. Lumora, Moonlight, and ROXCLUB are the release examples. They are not labelled as British clients. Subscriptions and media are the usual reasons the quote moves, and they are visible in the milestone rather than added after submission day. A UK review in the afternoon can include your developer and your counsel if data access is the open question. We would rather pause a screen than guess at a policy. The build itself continues in Islamabad between those critiques. Store screenshots use the spelling and the support address your UK listing will show. You still own the Apple and Google accounts when the build is ready to submit. A British afternoon is enough time to reject a screen. We do not need you online after your office closes. Listing text is prepared with the UK spelling you approved, then submitted on the accounts you own. Media, subscriptions, and offline use stay out of the first install unless you put them in the brief."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "App Development across industries",
   "links": [
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/app-development",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can United Kingdom teams hire you for App Development without a local office?",
-      "a": "Yes. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "q": "Do you submit to both UK storefronts?",
+      "a": "Yes, when both stores are in scope. You own the accounts."
     },
     {
-      "q": "What do we receive?",
-      "a": "App wireframes & UI design, Production mobile application, Backend API (if required), Store listing assets & submission, Post-launch update support."
+      "q": "Can you work with our DPA?",
+      "a": "Bring it. We will say what access the build actually needs."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United Kingdom market, timeline, and what the product needs to do."
+      "q": "What time is the weekly review?",
+      "a": "UK midday into afternoon."
+    },
+    {
+      "q": "Which apps are the references?",
+      "a": "Lumora, Moonlight, and ROXCLUB."
+    },
+    {
+      "q": "How are fees shared?",
+      "a": "In the quote, after the milestone is clear. Not on this page."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "App Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

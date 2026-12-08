@@ -1,19 +1,31 @@
 {
   "path": "/usa/ui-ux-design",
-  "indexable": false,
-  "title": "UI/UX Design for United States | Remote | H&B",
-  "description": "Remote UI/UX Design for United States. Premium interfaces that convert. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "UI/UX Design for US Products | H&B",
+  "description": "UI/UX design for US products in Figma, critiqued on US mornings and ready to build in Flutter or React from D-12. Get a free quote in 24 hours.",
   "eyebrow": "UI/UX Design · US · Remote",
-  "headline": "UI/UX Design for United States",
-  "lead": "User-centered design that balances aesthetics with usability. We create wireframes, prototypes, and production-ready design systems that make your product intuitive and memorable. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "headline": "UI/UX design for US products",
+  "lead": "US design work here is a Figma file a founder can critique at breakfast and an engineer can build after. The critique is on your morning. The drawing happens in Islamabad during our day, which is your night.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "heading": "How US design projects run",
+      "body": "We pick the flows in the first release and ignore the rest until those flows are obvious. A seed-stage product does not need a library for screens that will not ship. ROXCLUB moved from Figma to a Flutter athlete app inside one team. That is the standard. If you have your own engineers, the file is organised so they are not guessing spacing from a flattened export.\n\nWe design in the components the build will use. Flutter constraints and web constraints are different. The quote says which one this file is for."
     },
     {
-      "heading": "What you receive",
-      "body": "Research summary & user personas. Wireframes & clickable prototype. High-fidelity UI designs. Design system & component library. Figma files with dev specs."
+      "heading": "Time-zone overlap",
+      "body": "Comments can land overnight our time and be resolved before your next morning. Live working sessions are Eastern late morning or a shorter Pacific slot. We do not book a three-hour workshop at 11:00pm Islamabad and call it collaboration."
+    },
+    {
+      "heading": "What the file contains",
+      "body": "The agreed flows, type and colour for this product, and the components those flows use. Moonlight, Lumora, and ROXCLUB show three moods: a calm ritual, a night reader, and a competitive athlete. They are references for range. Your users get a structure based on their task, not a mood copied from a wellness app."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Number of roles and flows, not the number of decorative frames. A research round is extra scope. Get a free quote in 24 hours. Phone and WhatsApp: +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "US design files are organised for the engineer who will build them, whether that engineer is in your city or in this studio. The live critique is a US morning session, short enough that Islamabad is not working toward midnight. Flows outside the first release are listed as excluded so the file does not grow into a catalogue of maybes. Figma is the tool. The target is named: Flutter, React Native, or the web. Moonlight, Lumora, and ROXCLUB demonstrate three moods we have already shipped, and we pick one only as a reference for tone. Your users’ task decides the structure. A research study is a separate line in the quote. It is not implied by the word design. Send the flows you want in the first US release and the stack your engineers already use. The Figma file will match that stack. The morning critique is for choices. Overnight comments from your timezone are cleared before the next Islamabad evening, which is your next morning. Exclude the flows that are only ideas. A US design file that tries to cover the whole vision in week one becomes a slide, and slides are not the engagement. Name the US stack in the first email so the Figma file is constrained before the first morning critique. If your engineers are in React, the file will not be drawn as if it were Flutter. A Flutter file is a different quote, and we will say which one we heard. The morning call does not redraw the file from scratch."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "UI/UX Design across industries",
   "links": [
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/ui-ux-design",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can United States teams hire you for UI/UX Design without a local office?",
-      "a": "Yes. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "q": "Will our US engineers understand the file?",
+      "a": "Yes. It is structured for implementation, with the target stack named."
     },
     {
-      "q": "What do we receive?",
-      "a": "Research summary & user personas, Wireframes & clickable prototype, High-fidelity UI designs, Design system & component library, Figma files with dev specs."
+      "q": "Can you also build it?",
+      "a": "Yes. Design-only is available if your team will build."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United States market, timeline, and what the product needs to do."
+      "q": "When do we meet?",
+      "a": "Your morning, our evening, a few times a week."
+    },
+    {
+      "q": "Do you user-test?",
+      "a": "When the scope includes it. A first release often starts with your own staff."
+    },
+    {
+      "q": "Is there a per-screen price?",
+      "a": "No. We quote the flows."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "UI/UX Design"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

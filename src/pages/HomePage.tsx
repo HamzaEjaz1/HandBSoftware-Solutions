@@ -18,6 +18,8 @@ import { Footer } from '../components/Footer'
 import { BookCallBar } from '../components/BookCallBar'
 import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
 import { Seo } from '../components/Seo'
+import { PageGuide } from '../components/PageGuide'
+import { getMoneyGuide } from '../content/moneyGuides'
 import { HOME_SEO, SITE, absoluteUrl } from '../data/site'
 import { professionalServiceJsonLd } from '../lib/jsonld'
 import { ROUTES } from '../lib/routes'
@@ -74,6 +76,11 @@ export function HomePage() {
       <Construction />
       <BlogsSection />
       <Careers />
+      <section className="section">
+        <div className="container">
+          <PageGuide guide={getMoneyGuide('/')!} />
+        </div>
+      </section>
       <CTA />
       <Contact />
     </>

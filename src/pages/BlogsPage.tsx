@@ -5,7 +5,7 @@ import { Reveal } from '../components/Reveal'
 import { Stagger, StaggerItem } from '../components/Stagger'
 import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
-import { BLOGS } from '../data/blogs'
+import { publishedBlogs } from '../data/blogs'
 import { Seo } from '../components/Seo'
 import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
@@ -52,7 +52,7 @@ export function BlogsPage() {
         </Reveal>
 
         <Stagger className="blogs-page-grid" stagger={0.06}>
-          {BLOGS.map((post) => (
+          {publishedBlogs().map((post) => (
             <StaggerItem key={post.id}>
               <Link to={ROUTES.blog(post.slug)} className="blog-card glass-panel">
                 <div className="blog-card-image">

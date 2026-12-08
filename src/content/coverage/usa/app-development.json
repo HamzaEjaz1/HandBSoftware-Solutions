@@ -1,19 +1,31 @@
 {
   "path": "/usa/app-development",
-  "indexable": false,
-  "title": "App Development for United States | Remote | H&B",
-  "description": "Remote App Development for United States. Native & cross-platform mobile apps. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "App Development for US Companies | H&B",
+  "description": "iOS and Android apps for US companies, built in Islamabad with Eastern-morning reviews. Flutter or React Native. Get a free quote in 24 hours.",
   "eyebrow": "App Development · US · Remote",
-  "headline": "App Development for United States",
-  "lead": "From concept to App Store, we build mobile applications that users love. Native iOS/Android or cross-platform React Native solutions tailored to your product goals and budget. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "headline": "App development for US companies",
+  "lead": "US app work from this studio is a first store release with a review on Eastern or Pacific morning. The build happens in Islamabad while the US sleeps. A 9:00am New York call is 7:00pm at Swiss Center, and that is the slot we keep.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "heading": "How US app projects run",
+      "body": "We ask what the TestFlight build must prove. A habit, a purchase, a booking, a piece of content. That proof is the milestone. Investor-demo scope and store-release scope are written as different sentences so nobody confuses a prototype with a submission.\n\nYou own the Apple and Google accounts. We prepare the listing, the screenshots, and the review notes with you. Moonlight, Lumora, and ROXCLUB are the shipped apps you can read. They are not US-headquartered case studies, and the page does not pretend they are."
     },
     {
-      "heading": "What you receive",
-      "body": "App wireframes & UI design. Production mobile application. Backend API (if required). Store listing assets & submission. Post-launch update support."
+      "heading": "Time-zone overlap",
+      "body": "Eastern overlap is an Islamabad evening. Pacific overlap is tighter, so we fix two mornings a week instead of a daily call that slides. Crash logs and store questions that arrive during your afternoon are handled in our next morning, which is still your night, and summarised before your standup."
+    },
+    {
+      "heading": "Stack",
+      "body": "Flutter when one UI should feed both stores. React Native when the app should stay near an existing React web product. Node.js or Python for the API. AWS for files and jobs you may later hand to a US hire. Subscriptions and payments are scoped with the provider you already intend to use. There is no price grid on this page."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Stores, accounts, offline use, media, and live features. A content app and a realtime app do not share a quote. Send the milestone. Get a free quote in 24 hours via /contact or +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "US app milestones are written as an install, not as a roadmap. The Eastern morning review, evening in Islamabad, looks at that install. Pacific teams get fewer live calls and a clearer note, because thirteen hours of difference is not fixed by enthusiasm. You own the Apple and Google accounts, the repository, and the cloud project before the first feature is merged. Flutter is the default shared UI. React Native is chosen when your existing React product should stay close to the phone. Payments, offline mode, and push are in the quote only when the first release dies without them. Moonlight, Lumora, and ROXCLUB are the apps a US founder can read for craft. They are not presented as American customers. The quote you receive within 24 hours names the milestone and what is out of it. US founders should expect the repository in their organisation before feature work, and a TestFlight or internal Android build as the thing the Eastern morning call discusses. We will not schedule that call every day. Two fixed mornings keep the Islamabad evening sustainable. Between them the US team should see a new install, not a status percentage. If the milestone is only a prototype for a round, the quote says prototype and does not include store submission. Say which US coast the reviewers sit on, and the Islamabad evening is booked to that coast only."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "App Development across industries",
   "links": [
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/app-development",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can United States teams hire you for App Development without a local office?",
-      "a": "Yes. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "q": "Will you attend a US standup?",
+      "a": "Yes, on the Eastern evening slot or the Pacific window agreed up front."
     },
     {
-      "q": "What do we receive?",
-      "a": "App wireframes & UI design, Production mobile application, Backend API (if required), Store listing assets & submission, Post-launch update support."
+      "q": "Who owns the repo?",
+      "a": "You do, along with the cloud and store accounts."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United States market, timeline, and what the product needs to do."
+      "q": "Can this be a dedicated developer instead?",
+      "a": "Yes, as staff augmentation. Say so if you want a person rather than a milestone we own."
+    },
+    {
+      "q": "Do you publish US rates?",
+      "a": "No. The quote follows the milestone."
+    },
+    {
+      "q": "Which apps should I read?",
+      "a": "Moonlight, Lumora, and ROXCLUB."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "App Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

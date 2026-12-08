@@ -1,19 +1,31 @@
 {
   "path": "/uae",
   "indexable": true,
-  "title": "Software services for UAE | Remote from Islamabad | H&B",
-  "description": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI.",
+  "title": "Software Services for UAE Companies | H&B",
+  "description": "Software for UAE companies, delivered from Islamabad with Gulf-hour calls. Websites, apps, and AI for Dubai and Abu Dhabi. Get a free quote in 24 hours.",
   "eyebrow": "Dubai · Abu Dhabi · UAE",
-  "headline": "Software services for UAE",
-  "lead": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours.",
+  "headline": "Software services for UAE companies",
+  "lead": "Dubai, Abu Dhabi, and Sharjah teams hire H&B when they want a product team that already works on Gulf time. The studio is in Islamabad, one hour ahead of GST. A 10:00 call in Dubai is 11:00 at Office 256, Swiss Center, D-12 Markaz, so a full UAE morning still overlaps our day.",
   "sections": [
     {
-      "heading": "How UAE projects run",
-      "body": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "heading": "How we work with UAE clients",
+      "body": "UAE engagements start with the commercial job, not a stack diagram. A restaurant group needs a booking path. A retailer needs a catalog the staff can edit. A founder in a free zone needs a first app in both stores. We write that job down, name the first release, and keep later ideas on a list.\n\nPyncode AI F.Z.E is a UAE client we can point to. Moonlight, the manifestation app, and ROXCLUB, the athlete app, were built for that company. The reservation product behind Pyncode AI, including voice and WhatsApp booking aimed at UAE restaurants, is the web and SaaS example. Your brief will not reuse their screens. It shows that the studio already ships for a UAE owner, in English, with AED pricing where the product itself needed it.\n\nYou do not need a local entity visit. Contracts, repos, and demos run remotely. If a founder is in Islamabad, the same office can host the review."
     },
     {
-      "heading": "Hours",
-      "body": "Overlap with GST (UTC+4)"
+      "heading": "Time-zone overlap",
+      "body": "Gulf Standard Time is UTC+4. Pakistan is UTC+5. The useful window is the UAE work morning and early afternoon, which is late morning through evening in Islamabad. We book reviews inside that window and keep build time on the Pakistan side of the afternoon so you are not asked to stay late in Dubai for a standup.\n\nFriday patterns differ across emirates and sectors. Tell us if your office closes Friday or Sunday and the cadence follows that, instead of a generic Monday plan copied from a US template."
+    },
+    {
+      "heading": "What we build from here",
+      "body": "For UAE companies the indexable services are app development, web development, and UI/UX design. Apps are usually Flutter, one codebase for iOS and Android. Sites are React or Next.js. Design is Figma, built by the same team. Node.js, Python, and AWS sit behind the product when you need an API or an admin you own.\n\nArabic interface work is scoped only when you ask for it. We will not pretend a marketing page is bilingual because the word UAE appears in the brief. English products for UAE buyers are the default unless the screen text is part of the quote."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "There is no UAE price card. A landing page, a store the owner can edit, and a two-store app are different jobs. Payments, WhatsApp, Arabic screens, and an admin panel change the scope. We reply with the next step within 24 hours of a real brief. Call or WhatsApp +923439024736, or use the contact page."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "A UAE client should leave the first call knowing who answers WhatsApp, who accepts the store build, and which screen is deliberately not in version one. We write those three lines into the note the same day. Office 256 at Swiss Center remains the place the work is made, even when nobody from Dubai visits. If a founder does pass through Islamabad, the review can happen in that room without changing the team."
     }
   ],
   "points": [
@@ -30,6 +42,21 @@
   ],
   "linksTitle": "All services and industries for UAE",
   "links": [
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/uae/ai-full-stack-saas",
       "label": "AI Full-Stack SaaS",
@@ -128,16 +155,24 @@
   ],
   "faqs": [
     {
-      "q": "Do you work with UAE clients remotely?",
-      "a": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours. Overlap with GST (UTC+4)."
+      "q": "Do you have a Dubai office?",
+      "a": "No. Delivery is remote from D-12 Markaz, Islamabad, with calls on Gulf time. The products for Pyncode AI F.Z.E were built that way."
     },
     {
-      "q": "Which services are available?",
-      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+      "q": "What time can we meet?",
+      "a": "UAE morning and early afternoon. That is still inside the Islamabad working day because Pakistan is one hour ahead."
     },
     {
-      "q": "Where is the team based?",
-      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. UAE work is delivered remotely."
+      "q": "Which services are the main ones?",
+      "a": "App development, web development, and UI/UX. Other services exist but are not the pages we ask Google to index yet."
+    },
+    {
+      "q": "Can you invoice a UAE company?",
+      "a": "Yes. The commercial setup is agreed on the call. This page does not list fees."
+    },
+    {
+      "q": "How fast is a reply?",
+      "a": "Within 24 hours of the contact form, WhatsApp, or a booked call. The reply names the next step, not a rate card."
     }
   ],
   "crumbs": [
@@ -150,5 +185,5 @@
       "label": "UAE"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

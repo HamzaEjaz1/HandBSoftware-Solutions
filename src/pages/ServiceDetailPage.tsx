@@ -16,12 +16,14 @@ import {
   type LucideIcon,
 } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
-import { MagneticButton } from '../components/MagneticButton'
 import { ServiceGraphic } from '../components/ServiceGraphics'
 import { getLandingServiceBySlug } from '../data/landingServices'
 import { redirectTarget } from '../data/redirects'
 import { getServiceBySlug, SERVICES } from '../data/services'
 import { RelatedCaseStudies } from '../components/CaseStudyCards'
+import { PageGuide } from '../components/PageGuide'
+import { QuoteActions } from '../components/QuoteActions'
+import { getMoneyGuide } from '../content/moneyGuides'
 import { Seo } from '../components/Seo'
 import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
@@ -65,10 +67,13 @@ export function ServiceDetailPage() {
   }
 
   const Icon = ICONS[service.id] ?? Code2
-  const related = SERVICES.filter((s) => s.id !== service.id).slice(0, 3)
   const path = ROUTES.service(service.slug)
-  const title = `${service.title} in Islamabad & Rawalpindi | H&B Software Solutions`
-  const description = `${service.shortDescription} Based at Swiss Center, D-12 Markaz, Islamabad, serving Rawalpindi and clients worldwide.`
+  const guide = getMoneyGuide(path)
+  const related = SERVICES.filter((item) => item.id !== service.id).slice(0, 2)
+  const title = guide?.title ?? `${service.title} in Islamabad & Rawalpindi | H&B Software Solutions`
+  const description =
+    guide?.description ??
+    `${service.shortDescription} Based at Swiss Center, D-12 Markaz, Islamabad, serving Rawalpindi and clients worldwide.`
 
   return (
     <div className="service-page">
@@ -86,6 +91,19 @@ export function ServiceDetailPage() {
             provider: { '@id': `${SITE.url}/#business` },
             areaServed: ['Islamabad', 'Rawalpindi', 'D-12 Markaz'],
           },
+          ...(guide
+            ? [
+                {
+                  '@context': 'https://schema.org',
+                  '@type': 'FAQPage',
+                  mainEntity: guide.faqs.map((faq) => ({
+                    '@type': 'Question',
+                    name: faq.q,
+                    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+                  })),
+                },
+              ]
+            : []),
           {
             '@context': 'https://schema.org',
             '@type': 'BreadcrumbList',
@@ -115,16 +133,9 @@ export function ServiceDetailPage() {
             </div>
             <div>
               <p className="eyebrow">Service</p>
-              <h1>{service.title}</h1>
+              <h1>{guide?.h1 ?? service.title}</h1>
               <p className="service-hero-lead">{service.description}</p>
-              <div className="btn-row">
-                <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
-                  Get a Quote <ArrowUpRight size={18} />
-                </MagneticButton>
-                <MagneticButton as="a" href="https://wa.me/923439024736" className="btn btn-ghost">
-                  WhatsApp Us
-                </MagneticButton>
-              </div>
+              <QuoteActions />
             </div>
           </div>
           <ServiceGraphic serviceId={service.id} variant="hero" />
@@ -198,8 +209,11 @@ export function ServiceDetailPage() {
           </div>
         </Reveal>
 
-        <RelatedCaseStudies serviceSlug={service.slug} />
+        {guide && <PageGuide guide={guide} />}
 
+        <RelatedCaseStudies serviceSlug={service.slug} limit={2} />
+
+        {!guide && (
         <Reveal className="service-related">
           <h2>Related services</h2>
           <div className="related-grid">
@@ -218,15 +232,14 @@ export function ServiceDetailPage() {
             })}
           </div>
         </Reveal>
+        )}
 
         <Reveal className="service-cta glass-panel">
           <ServiceGraphic serviceId={service.id} variant="cta" className="service-cta-graphic" />
           <div className="service-cta-content">
             <h2>Ready to start your {service.title.toLowerCase()} project?</h2>
             <p>Tell us about your goals and we&apos;ll respond with a tailored plan and timeline.</p>
-            <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
-              Start a Project <ArrowUpRight size={18} />
-            </MagneticButton>
+            <QuoteActions />
           </div>
         </Reveal>
       </div>

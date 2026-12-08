@@ -1,19 +1,31 @@
 {
   "path": "/usa",
   "indexable": true,
-  "title": "Software services for United States | Remote from Islamabad | H&B",
-  "description": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US.",
+  "title": "Software Services for US Companies | H&B",
+  "description": "Remote product engineering for US startups from an Islamabad studio. Overlap with Eastern time. Websites, apps, and design. Get a free quote in 24 hours.",
   "eyebrow": "United States",
-  "headline": "Software services for United States",
-  "lead": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "headline": "Software services for US companies",
+  "lead": "US founders hire this Islamabad studio when they want senior build time without moving the standup to midnight. Pakistan is ten hours ahead of US Eastern and thirteen ahead of Pacific. A 9:00am review in New York is 7:00pm in D-12 Markaz. That is a real overlap, and we protect it.",
   "sections": [
     {
-      "heading": "How United States projects run",
-      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+      "heading": "How we work with US clients",
+      "body": "American briefs we take are product briefs: a first version of a web app, a Flutter app for both stores, or a design system that an engineer can implement. We do not sell “staff sitting in your Slack” as the default. If you want a dedicated developer inside your backlog, that is a separate engagement. If you want a milestone owned by us, we write the milestone in plain language and demo it.\n\nWritten updates matter more for the US than for a client who can walk into Swiss Center. You get a short note of what changed, what is blocked, and what the next review will show. The review itself is on Eastern or Pacific time, chosen once, not renegotiated every week.\n\nWe will not invent a US client logo. The public case studies are Moonlight, Lumora, ROXCLUB, Sangtrash, and Pyncode AI. They show the craft. They are not a claim that those companies are based in the United States."
     },
     {
-      "heading": "Hours",
-      "body": "Overlap with US Eastern and Pacific hours"
+      "heading": "Time-zone overlap",
+      "body": "Eastern overlap is the comfortable one: late afternoon and evening in Islamabad, morning on the East Coast. Pacific overlap is shorter and earlier for you, so we say so before the contract. We do not pretend a 6:00am Pacific call is painless for either side. If your team is in California, we pick two fixed mornings a week rather than a daily scramble.\n\nBuild work happens while the US is asleep. That is the point of the arrangement. You should not be waiting on a message at 2:00pm New York for a task that did not need a decision."
+    },
+    {
+      "heading": "What we build for US products",
+      "body": "The pages we want indexed for the US are app development, web development, and UI/UX. React and Next.js for the web. Flutter when the phone product should share one UI across iOS and Android. React Native if your web codebase should stay closer to the app. Node.js or Python for the API. AWS when you need an environment your next hire can operate.\n\nPrivacy and account ownership are stated up front. You own the repository, the cloud account, and the store accounts. We do not leave a US product inside a personal Vercel login."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "US timezone coverage does not add a printed surcharge. The quote follows screens, roles, stores, and integrations. A prototype for a seed round is smaller than a multi-tenant SaaS. Send the user and the job the software does. Get a free quote in 24 hours on the contact page or WhatsApp +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "US clients get a written record because the overlap is an evening for us and a morning for you. The record names the build you can open, the decision still open, and the date of the next Eastern or Pacific review. We do not fill the gap with a daily ceremony that pushes Islamabad past a reasonable night. Your repository, cloud account, and store accounts stay in your company’s name from the first week, so a later US hire is not negotiating access with a vendor."
     }
   ],
   "points": [
@@ -30,6 +42,21 @@
   ],
   "linksTitle": "All services and industries for United States",
   "links": [
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/usa/ai-full-stack-saas",
       "label": "AI Full-Stack SaaS",
@@ -128,16 +155,24 @@
   ],
   "faqs": [
     {
-      "q": "Do you work with United States clients remotely?",
-      "a": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap. Overlap with US Eastern and Pacific hours."
+      "q": "Will you join a US morning standup?",
+      "a": "Yes, on Eastern time as an evening slot in Islamabad, or on a shorter Pacific window we agree in advance."
     },
     {
-      "q": "Which services are available?",
-      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+      "q": "Do you open a US entity for the contract?",
+      "a": "No. You contract the Islamabad company. The working relationship is remote."
     },
     {
-      "q": "Where is the team based?",
-      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. United States work is delivered remotely."
+      "q": "Can you sign a typical startup MSA?",
+      "a": "We review the paper on the call. This page is not a legal offer."
+    },
+    {
+      "q": "Which case studies should a US founder open?",
+      "a": "Moonlight, Lumora, and ROXCLUB for apps. Sangtrash and Pyncode AI for the web."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Use /contact or WhatsApp. We reply within 24 hours with the next step."
     }
   ],
   "crumbs": [
@@ -150,5 +185,5 @@
       "label": "United States"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

@@ -1,19 +1,31 @@
 {
   "path": "/uae/web-development",
-  "indexable": false,
-  "title": "Web Development for UAE | Remote | H&B",
-  "description": "Remote Web Development for UAE. Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA. Delivered from D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "Web Development for UAE Companies | H&B",
+  "description": "Websites and web apps for UAE companies, built in Islamabad and reviewed on Gulf time. React or Next.js. Staff can edit. Get a free quote in 24 hours.",
   "eyebrow": "Web Development · UAE · Remote",
-  "headline": "Web Development for UAE",
-  "lead": "We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours.",
+  "headline": "Web development for UAE companies",
+  "lead": "UAE web work we take is a site or a product that has to explain an offer and then do something: collect a lead, take a booking, or let staff edit a catalog. It is built in Islamabad and reviewed while Dubai and Abu Dhabi are in their working morning.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "heading": "How UAE web projects run",
+      "body": "The first map is the pages a buyer needs and the action at the end of them. A free-zone consultancy does not get the same map as a restaurant platform. Pyncode AI’s site had to show a reservation product, a dashboard, and a way to enquire, with pricing written in AED because that product sells to UAE restaurants. Sangtrash is the other web reference: a store the owner updates. Your site will not clone either one.\n\nCopy is structured with you. We do not invent reviews or traffic claims to make a UAE landing page look busy."
     },
     {
-      "heading": "What you receive",
-      "body": "UI/UX design mockups. Fully responsive website. CMS setup & content migration. SEO configuration. Launch support & training."
+      "heading": "Time-zone overlap",
+      "body": "A page review at 11:00 in the UAE is noon at D-12 Markaz. That is the slot we use for design and for the staging walkthrough. Content edits you send in the Gulf afternoon are in the next build, not in a week-long queue, because the studio is still open."
+    },
+    {
+      "heading": "Stack",
+      "body": "React or Next.js for the public site. Node.js when forms, accounts, or a small admin need a server. Python when the heavy part is an import or a report. AWS if the hosting should live in an account you control. Payment providers are connected only after you name who you settle with in the UAE. We do not pick one in secret and we do not list their fees here."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Languages, a catalog, user accounts, and a booking flow change the size. A five-page company site is not a web app. Tell us which one you need. Get a free quote in 24 hours. The phone is +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "A UAE website is finished when a person in Dubai can understand the offer and reach a human, and when your staff can change the words without a developer if that was the deal. Staging is reviewed at midday Pakistan time, which is still morning in the UAE. React or Next.js carries the public pages. Node.js or Python carries the admin or the import. Payments are wired only after you name the provider you settle with. We will not publish that provider’s fees, and we will not invent a dirham price for your service. Pyncode AI is the reference when the site must explain software and collect a lead, including plans that were written in AED because that product sells to restaurants. Sangtrash is the reference when the staff must add products themselves. Your information architecture is written from your offer, then built. A UAE staging review is a Gulf morning. Bring the person who will edit the site after launch, because the handover is a walkthrough of that job, not a zip file and a goodbye. If the site must later become an app, we say that at the start so the content model is not thrown away."
     }
   ],
   "points": [
@@ -26,6 +38,16 @@
   ],
   "linksTitle": "Web Development across industries",
   "links": [
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/web-development",
       "label": "Construction & Real Estate",
@@ -74,16 +96,24 @@
   ],
   "faqs": [
     {
-      "q": "Can UAE teams hire you for Web Development without a local office?",
-      "a": "Yes. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "q": "Can the site be in English only?",
+      "a": "Yes. Arabic is added only when it is part of the scope."
     },
     {
-      "q": "What do we receive?",
-      "a": "UI/UX design mockups, Fully responsive website, CMS setup & content migration, SEO configuration, Launch support & training."
+      "q": "Do you show AED prices in the product?",
+      "a": "When the product sells in dirhams, as the Pyncode AI plans did. We do not invent prices for your offer."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the UAE market, timeline, and what the product needs to do."
+      "q": "Where is the team?",
+      "a": "Office 256, Swiss Center, D-12 Markaz, Islamabad. Reviews are on Gulf time."
+    },
+    {
+      "q": "Is there a package price?",
+      "a": "No. The quote follows the page map and the admin."
+    },
+    {
+      "q": "What should I open?",
+      "a": "Pyncode AI for a product site. Sangtrash for a store with an admin."
     }
   ],
   "crumbs": [
@@ -100,5 +130,5 @@
       "label": "Web Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

@@ -1,19 +1,31 @@
 {
   "path": "/australia/web-development",
-  "indexable": false,
-  "title": "Web Development for Australia | Remote | H&B",
-  "description": "Remote Web Development for Australia. Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA. Delivered from D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "Web Development for Australian Companies | H&B",
+  "description": "Websites and web apps for Australian companies, built in Islamabad and reviewed on Australian late mornings from D-12. Get a free quote in 24 hours.",
   "eyebrow": "Web Development · Australia · Remote",
-  "headline": "Web Development for Australia",
-  "lead": "We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap.",
+  "headline": "Web development for Australian companies",
+  "lead": "Australian web projects are signed off when Sydney, Melbourne, or Brisbane is late morning, which is the opening of the Islamabad day. Perth can meet earlier. The site or web app is built at Swiss Center and opened by you on a staging link.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "heading": "How Australian web projects run",
+      "body": "We separate a brochure site from a system. A contractor who needs a clear service page is not sold a portal. A retailer who must add products without a developer gets an admin, the way Sangtrash does. A software company that needs the site to explain a dashboard gets a structure closer to Pyncode AI. Those two studies are the web proof. They are not Australian brands.\n\nIf the brief is estimating or a bill of quantities, say so. That is construction software, quoted apart from the marketing site so the workshop does not blur."
     },
     {
-      "heading": "What you receive",
-      "body": "UI/UX design mockups. Fully responsive website. CMS setup & content migration. SEO configuration. Launch support & training."
+      "heading": "Time-zone overlap",
+      "body": "1:00pm in Sydney is 8:00am in Islamabad. That is a good review. Content sent during an Australian afternoon is handled the next Islamabad morning and is often waiting before your following day starts, because we are five hours behind the east coast. Perth’s three-hour gap makes same-day edits easier."
+    },
+    {
+      "heading": "Stack",
+      "body": "React or Next.js. Node.js or Python where there is an application, not just pages. AWS when you want hosting you can hand to an Australian developer later. Forms are tested to a real inbox or WhatsApp. We do not launch a contact page that only looks finished."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Catalog rules, accounts, and integrations. A simple service site stays simple if you let it. Get a free quote in 24 hours on the contact page or +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "Australian web reviews fit the opening of the Islamabad day: early afternoon on the east coast, or late morning in Perth. You open staging yourself. We use the call for the sentence that is still wrong and the task the site still cannot do. A service page stays a service page. A catalog gets an admin when your staff must add products, as Sangtrash required. A software explanation follows the shape of the Pyncode AI site only in the sense that the product is visible and the lead has a destination. Estimating tools and bills of quantities are a different product and are quoted beside the site, not inside it. React or Next.js, with Node.js or Python if there is an application, and AWS if a future Australian developer must inherit the host. The enquiry path is tested before launch. Tell us if the Australian user is a household, a contractor, or a buyer of software. Those three pages are not the same map. Estimating and material takeoff stay a separate quote even if you mention them in the same email as the website. Staging is yours to click before the late-morning review. The call is only for the sentence or the task that is still wrong. Perth’s shorter gap can allow a same-day wording change. Sydney’s longer gap usually means the next morning. A catalog and a five-page service site are quoted as different jobs even when the email mentions both."
     }
   ],
   "points": [
@@ -26,6 +38,16 @@
   ],
   "linksTitle": "Web Development across industries",
   "links": [
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/web-development",
       "label": "Construction & Real Estate",
@@ -74,16 +96,24 @@
   ],
   "faqs": [
     {
-      "q": "Can Australia teams hire you for Web Development without a local office?",
-      "a": "Yes. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "q": "Can a Sydney team review in their morning?",
+      "a": "Late morning yes. 9:00am Sydney is too early in Islamabad to be the standing meeting."
     },
     {
-      "q": "What do we receive?",
-      "a": "UI/UX design mockups, Fully responsive website, CMS setup & content migration, SEO configuration, Launch support & training."
+      "q": "Do you build stores?",
+      "a": "Yes. Sangtrash is the example of an owner-run catalog."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the Australia market, timeline, and what the product needs to do."
+      "q": "Is construction software the same quote?",
+      "a": "No. Estimating and BOQ work is scoped separately."
+    },
+    {
+      "q": "Who owns the site?",
+      "a": "You own the repository and the hosting account."
+    },
+    {
+      "q": "How do we ask for a number?",
+      "a": "Send the brief. There is no public fee. We reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -100,5 +130,5 @@
       "label": "Web Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

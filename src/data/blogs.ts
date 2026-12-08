@@ -1,3 +1,5 @@
+import { DRAFT_POSTS } from '../content/draftPosts'
+
 export type BlogComment = {
   id: string
   author: string
@@ -29,6 +31,7 @@ export type BlogPost = {
   location: string
   content: string[]
   comments: BlogComment[]
+  draft?: boolean
 }
 
 export const BLOGS: BlogPost[] = [
@@ -283,12 +286,17 @@ export const BLOGS: BlogPost[] = [
       },
     ],
   },
+  ...DRAFT_POSTS,
 ]
 
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return BLOGS.find((b) => b.slug === slug)
 }
 
+export function publishedBlogs() {
+  return BLOGS.filter((post) => !post.draft)
+}
+
 export function getFeaturedBlogs(count = 3): BlogPost[] {
-  return BLOGS.slice(0, count)
+  return publishedBlogs().slice(0, count)
 }

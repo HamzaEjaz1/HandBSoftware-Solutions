@@ -18,6 +18,7 @@ import {
   MarketIndustryPage,
   MarketServicePage,
 } from './pages/CoveragePages'
+import { ContactPage } from './pages/ContactPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 
 export function AppRoutes() {
@@ -25,6 +26,7 @@ export function AppRoutes() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="/blogs" element={<BlogsPage />} />
           <Route path="/blogs/:slug" element={<BlogDetailPage />} />
           <Route path="/software-company-d12-markaz-islamabad" element={<LocalPage />} />

@@ -1,19 +1,31 @@
 {
   "path": "/uk",
   "indexable": true,
-  "title": "Software services for United Kingdom | Remote from Islamabad | H&B",
-  "description": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy.",
+  "title": "Software Services for UK Companies | H&B",
+  "description": "Software for UK companies from Islamabad, with calls inside British working hours. Web, apps, and interface design. Get a free quote in 24 hours.",
   "eyebrow": "United Kingdom",
-  "headline": "Software services for United Kingdom",
-  "lead": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours.",
+  "headline": "Software services for UK companies",
+  "lead": "Teams in England, Scotland, Wales, and Northern Ireland use H&B when they want the build done in Islamabad and the conversation kept inside a British afternoon. In winter, noon in London is 5:00pm at D-12 Markaz. In summer, British Summer Time makes that 4:00pm. Either way, a UK lunchtime review still lands in our working day.",
   "sections": [
     {
-      "heading": "How United Kingdom projects run",
-      "body": "Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "heading": "How we work with UK clients",
+      "body": "UK buyers usually arrive with a clearer privacy question than a stack question. Who holds the data, where the repo lives, and whether a contractor can see production. We answer those in the scope: you own the accounts, access is named, and production credentials are not parked in a chat thread.\n\nThe work itself is the same craft as the rest of the studio. A public website that explains an offer. A Flutter app for both stores. A Figma file that the person who draws it also helps build. We do not run a separate “UK package” with different engineering.\n\nIf your users are in Britain, the interface copy, date formats, and the support hour you promise them are part of the design. We will not ship a default American spelling set and call it localisation."
     },
     {
-      "heading": "Hours",
-      "body": "Overlap with UK business hours"
+      "heading": "Time-zone overlap",
+      "body": "Pakistan is five hours ahead of GMT and four hours ahead of BST. The practical slot is late morning to mid-afternoon UK, which is afternoon to early evening in Islamabad. We avoid asking a London team to take a decision at 6:00pm their time unless they ask for it.\n\nAsync notes cover the rest. A UK client should be able to read what happened overnight without booking a call to hear it."
+    },
+    {
+      "heading": "What we build for UK briefs",
+      "body": "Indexed services for this market are app development, web development, and UI/UX design. React or Next.js on the web. Flutter for a shared mobile UI. Node.js or Python behind it. AWS when the deployment needs to be bigger than a single hobby host.\n\nCase studies to read are Lumora and Moonlight if the product is a daily-use app, ROXCLUB if it is fitness with a backend, and Sangtrash or Pyncode AI if it is the web. None of those clients is described here as a UK company. They are proof of delivery, not of a London office."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "VAT treatment, a discovery workshop, and extra compliance reviews are commercial points for the quote, not numbers on this page. Product scope still dominates: how many roles, which stores, whether there is an admin. Get a free quote in 24 hours. The office line is +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "UK engagements carry a plain-language note on access: which systems we can see, who on your side approves production, and how a contractor is removed when the project ends. That note is not a slogan about compliance. It is a list. Design critiques and staging reviews sit in the British afternoon so a London, Manchester, or Edinburgh team is not staying late. Spelling, dates, and the support hour printed on the product match the audience you named, including the switch between GMT and BST only as a meeting fact, not as a feature we bill."
     }
   ],
   "points": [
@@ -30,6 +42,21 @@
   ],
   "linksTitle": "All services and industries for United Kingdom",
   "links": [
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/uk/ai-full-stack-saas",
       "label": "AI Full-Stack SaaS",
@@ -128,16 +155,24 @@
   ],
   "faqs": [
     {
-      "q": "Do you work with United Kingdom clients remotely?",
-      "a": "Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours. Overlap with UK business hours."
+      "q": "Do you have a UK office?",
+      "a": "No. The company is in Islamabad. Meetings are by video inside UK daytime."
     },
     {
-      "q": "Which services are available?",
-      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+      "q": "Can you work with a UK privacy review?",
+      "a": "Yes. Tell us who must approve data handling and we put that step in the plan."
     },
     {
-      "q": "Where is the team based?",
-      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. United Kingdom work is delivered remotely."
+      "q": "What is the best overlap?",
+      "a": "Late morning and early afternoon UK time, including both GMT and BST."
+    },
+    {
+      "q": "Do you build only websites?",
+      "a": "No. Apps and interface design are the other two indexed services for the UK."
+    },
+    {
+      "q": "How do we get a quote?",
+      "a": "Contact the studio. We answer within 24 hours. There is no public fee table."
     }
   ],
   "crumbs": [
@@ -150,5 +185,5 @@
       "label": "United Kingdom"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

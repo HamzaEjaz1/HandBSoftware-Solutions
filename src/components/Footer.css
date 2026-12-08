@@ -66,6 +66,7 @@
   color: var(--text-muted);
   max-width: 36ch;
   font-size: 0.92rem;
+  font-style: normal;
   line-height: 1.65;
 }
 

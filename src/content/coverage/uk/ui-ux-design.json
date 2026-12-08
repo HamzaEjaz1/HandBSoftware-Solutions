@@ -1,19 +1,31 @@
 {
   "path": "/uk/ui-ux-design",
-  "indexable": false,
-  "title": "UI/UX Design for United Kingdom | Remote | H&B",
-  "description": "Remote UI/UX Design for United Kingdom. Premium interfaces that convert. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "UI/UX Design for UK Products | H&B",
+  "description": "UI/UX design for UK products in Figma, reviewed in UK daytime and built to ship in Flutter or on the web from Islamabad. Get a free quote in 24 hours.",
   "eyebrow": "UI/UX Design · UK · Remote",
-  "headline": "UI/UX Design for United Kingdom",
-  "lead": "User-centered design that balances aesthetics with usability. We create wireframes, prototypes, and production-ready design systems that make your product intuitive and memorable. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours.",
+  "headline": "UI/UX design for UK products",
+  "lead": "UK interface work is a Figma critique in your afternoon and a file that respects the words your users actually read. Dates, spelling, and the support hour you promise are design content, not a tidy-up at the end.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "heading": "How UK design projects run",
+      "body": "We design the task first. If the task is trust, a UK professional-services page needs proof and a human contact, not a gradient hero. If the task is a nightly habit, Lumora’s reader is a better reference than a dashboard. ROXCLUB is the reference when the person is in a hurry. We pick the reference in the kickoff so the mood is a decision.\n\nThe file is built to the stack you will ship. A UK team that already has React engineers gets web constraints. A team that wants both stores gets Flutter constraints. Mixing them in one artboard is how the build slips."
     },
     {
-      "heading": "What you receive",
-      "body": "Research summary & user personas. Wireframes & clickable prototype. High-fidelity UI designs. Design system & component library. Figma files with dev specs."
+      "heading": "Time-zone overlap",
+      "body": "Critiques sit between late morning and mid-afternoon UK, which is still a civilised hour in Islamabad. Frame comments after you leave the office are answered at the start of our next day and waiting when you return."
+    },
+    {
+      "heading": "What you can take away",
+      "body": "Flows for the first release, a small component set, and notes on what was left out. Design without that last list turns into endless frames. If you want us to implement, the same studio does. If not, your team gets a file they can build."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Roles, flows, and whether we are redesigning a live product or starting clean. No per-frame tariff. Get a free quote in 24 hours."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "UK interface critiques sit in the middle of your day so a product manager outside London can attend without a late train. The frames exist before the call. What the call decides is written back into the file the same afternoon in Islamabad, which is still your evening only if you choose to look. We design the task a British user is paying for: trust on a professional site, speed on a field tool, or calm on a nightly app. Lumora, ROXCLUB, and Moonlight are the three references for those moods. The file states Flutter or the web. Accessibility basics for the screens in scope, such as type size, contrast, and names on controls, are part of the drawing. A formal audit is quoted separately if you need one for a policy. Bring the brand guide if you have one. The first UK critique will use it instead of inventing a second visual language. Flows that are out of version one are listed in the file so a stakeholder cannot mistake a parked idea for a promise. The British afternoon call is for those decisions. Drawing happens before it, in Islamabad, against the brand guide you sent. Stakeholders who miss the UK afternoon can watch the recording. The decisions are still written into the file the same Islamabad day. A parked flow stays labelled as parked so it cannot be mistaken for the release. Type size and contrast on the screens in scope are part of the drawing, not a later favour."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "UI/UX Design across industries",
   "links": [
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/ui-ux-design",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can United Kingdom teams hire you for UI/UX Design without a local office?",
-      "a": "Yes. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "q": "Do you follow an existing UK brand guide?",
+      "a": "Yes. Send it before the first frames."
     },
     {
-      "q": "What do we receive?",
-      "a": "Research summary & user personas, Wireframes & clickable prototype, High-fidelity UI designs, Design system & component library, Figma files with dev specs."
+      "q": "Can the critique be recorded?",
+      "a": "Yes, if someone on your side cannot attend the overlap."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United Kingdom market, timeline, and what the product needs to do."
+      "q": "Is accessibility part of the file?",
+      "a": "Contrast, type size, and labels for the screens we design are part of the work. A formal audit is a separate scope."
+    },
+    {
+      "q": "Which products show the design range?",
+      "a": "Lumora, ROXCLUB, and Moonlight."
+    },
+    {
+      "q": "How do we commission it?",
+      "a": "Contact the studio. We reply within 24 hours with the flows we heard."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "UI/UX Design"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

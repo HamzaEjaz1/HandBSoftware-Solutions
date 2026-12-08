@@ -66,7 +66,7 @@ export function LocalPresence({ variant = 'section' }: Props) {
           <Reveal>
             <p className="eyebrow">Islamabad · Rawalpindi · D-12 Markaz</p>
             <TitleTag id="local-heading" className="section-title section-title-wide">
-              Software company in D-12 Markaz, Islamabad and Rawalpindi
+              Software company D-12 Islamabad
             </TitleTag>
             <p className="section-lead local-lead">
               H&amp;B Software Solutions is based at Swiss Center in D-12 Markaz. We

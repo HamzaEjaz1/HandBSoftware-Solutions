@@ -1,10 +1,12 @@
 import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
+import { PageGuide } from '../components/PageGuide'
+import { getMoneyGuide } from '../content/moneyGuides'
 import { Seo } from '../components/Seo'
 import { SITE, absoluteUrl } from '../data/site'
 
-const title = 'Software Company in D-12 Markaz Islamabad & Rawalpindi | H&B'
-const description =
-  'Visit H&B Software Solutions at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad. Websites, apps, and AI for Islamabad and Rawalpindi companies.'
+const guide = getMoneyGuide(SITE.localPath)!
+const title = guide.title
+const description = guide.description
 
 const jsonLd = [
   {
@@ -61,6 +63,11 @@ export function LocalPage() {
         jsonLd={jsonLd}
       />
       <LocalPresence variant="page" />
+      <section className="section">
+        <div className="container">
+          <PageGuide guide={guide} />
+        </div>
+      </section>
     </>
   )
 }

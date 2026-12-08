@@ -4,8 +4,8 @@ import { CASE_STUDIES, caseStudiesForService } from '../data/caseStudies'
 import { ROUTES } from '../lib/routes'
 import '../pages/CaseStudies.css'
 
-export function RelatedCaseStudies({ serviceSlug }: { serviceSlug: string }) {
-  const studies = caseStudiesForService(serviceSlug)
+export function RelatedCaseStudies({ serviceSlug, limit = 2 }: { serviceSlug: string; limit?: number }) {
+  const studies = caseStudiesForService(serviceSlug).slice(0, limit)
   if (studies.length === 0) return null
 
   return (

@@ -1,19 +1,31 @@
 {
   "path": "/australia",
   "indexable": true,
-  "title": "Software services for Australia | Remote from Islamabad | H&B",
-  "description": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need.",
+  "title": "Software Services for Australian Companies | H&B",
+  "description": "Software for Australian businesses from Islamabad. Calls set for Sydney or Perth mornings. Websites, apps, and design. Get a free quote in 24 hours.",
   "eyebrow": "Australia",
-  "headline": "Software services for Australia",
-  "lead": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap.",
+  "headline": "Software services for Australian companies",
+  "lead": "Sydney, Melbourne, Brisbane, and Perth teams use H&B when the engineering should happen in Islamabad and the review should happen in an Australian morning. Australia’s east coast is five hours ahead of Pakistan. Perth is three hours ahead. A 9:00am Sydney review is 4:00am in D-12 Markaz, so we do not pretend that slot is the daily standup.",
   "sections": [
     {
-      "heading": "How Australia projects run",
-      "body": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "heading": "How we work with Australian clients",
+      "body": "The honest overlap is Australian late morning into afternoon, which is early to midday in Islamabad, or a planned early start on our side when your team can only meet at the open of the Sydney day. We say which one before the work starts. Construction and estimation tools are a frequent Australian ask because the studio already builds that software, but this page is about the company relationship, not a single product.\n\nYou still get the Islamabad team: websites, Flutter or React Native apps, and Figma that is built rather than handed to a stranger. Sangtrash is the store example. Moonlight, Lumora, and ROXCLUB are the app examples. Pyncode AI is the product-site example. None of those is an Australian client story, and we will not dress them up as one."
     },
     {
-      "heading": "Hours",
-      "body": "Overlap with AEST and AWST"
+      "heading": "Time-zone overlap",
+      "body": "AEST at UTC+10 means Islamabad is five hours behind Sydney, Melbourne, and Brisbane. A 1:00pm east-coast call is 8:00am at Swiss Center, which is a usable start. AWST at UTC+8 is kinder: 11:00am in Perth is 8:00am in Islamabad. We prefer those windows to a standing 7:00am Sydney call that burns the team.\n\nNotes are written so an Australian afternoon can continue without us online. Decisions that need a face wait for the overlap."
+    },
+    {
+      "heading": "What we build for Australia",
+      "body": "The indexed service pages are app development, web development, and UI/UX design. React and Next.js for sites and web apps. Flutter when iOS and Android should share the interface. Node.js or Python for the API. AWS when you want the hosting in an account your company controls.\n\nIf the brief is a bill of quantities or an estimating desk, say that on the call. It is a different scope from a marketing site, and mixing them makes both quotes worse."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Distance does not create a published Australia fee. Scope does: platforms, roles, content readiness, and whether we also train your staff on the admin. Get a free quote in 24 hours via the contact page or +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "Australian clients should expect us to refuse a standing dawn call. The east coast is five hours ahead of Pakistan, so a Sydney late morning is the start of our day and a fair place to decide. Perth, three hours ahead, can meet earlier without asking the studio to invent a night shift. After the overlap, the Australian afternoon runs on the note we left: what is on staging, what is blocked, and what does not need a reply until tomorrow. Construction estimating, if that is the real brief, is quoted as its own product and is not quietly added to a website scope."
     }
   ],
   "points": [
@@ -30,6 +42,21 @@
   ],
   "linksTitle": "All services and industries for Australia",
   "links": [
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/australia/ai-full-stack-saas",
       "label": "AI Full-Stack SaaS",
@@ -128,16 +155,24 @@
   ],
   "faqs": [
     {
-      "q": "Do you work with Australia clients remotely?",
-      "a": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap. Overlap with AEST and AWST."
+      "q": "Can you meet Sydney morning?",
+      "a": "A 9:00am Sydney call is 4:00am in Islamabad. We would rather meet later in your morning, which is the start of our day."
     },
     {
-      "q": "Which services are available?",
-      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+      "q": "What about Perth?",
+      "a": "Perth is only three hours ahead of Pakistan, so late morning there is a natural overlap."
     },
     {
-      "q": "Where is the team based?",
-      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. Australia work is delivered remotely."
+      "q": "Do you visit Australia?",
+      "a": "No. The office is Office 256, Swiss Center, D-12 Markaz, Islamabad. Delivery is remote."
+    },
+    {
+      "q": "Which work should I look at?",
+      "a": "Apps: Moonlight, Lumora, ROXCLUB. Web: Sangtrash and Pyncode AI."
+    },
+    {
+      "q": "How do quotes work?",
+      "a": "No public prices. Send the brief. We reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -150,5 +185,5 @@
       "label": "Australia"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

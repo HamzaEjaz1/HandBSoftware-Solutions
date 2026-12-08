@@ -1,19 +1,31 @@
 {
   "path": "/uk/web-development",
-  "indexable": false,
-  "title": "Web Development for United Kingdom | Remote | H&B",
-  "description": "Remote Web Development for United Kingdom. Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA. Delivered from D-12 Markaz.",
+  "indexable": true,
+  "title": "Web Development for UK Companies | H&B",
+  "description": "Websites and web apps for UK companies from an Islamabad studio. Reviews sit in UK daytime. React or Next.js builds. Get a free quote in 24 hours.",
   "eyebrow": "Web Development · UK · Remote",
-  "headline": "Web Development for United Kingdom",
-  "lead": "We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours.",
+  "headline": "Web development for UK companies",
+  "lead": "A UK website or web app from H&B is built in Islamabad and signed off in British working hours. The page says what you do, in the spelling your customers use, and the form reaches a person. That is the minimum. Portals and catalogs are larger, and they are quoted as larger.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "heading": "How UK web projects run",
+      "body": "We map the pages and the enquiry or account task. Sangtrash is the reference for a store a non-developer can run. Pyncode AI is the reference for a site that has to explain a software product and collect a lead. A UK professional firm, a shop, and a SaaS marketing site do not share a template. The studio habit they share is a staging link you can click without us on the line.\n\nHosting credentials stay with you. If a UK review asks where data sits, the answer is in the scope, not invented on a sales call."
     },
     {
-      "heading": "What you receive",
-      "body": "UI/UX design mockups. Fully responsive website. CMS setup & content migration. SEO configuration. Launch support & training."
+      "heading": "Time-zone overlap",
+      "body": "Late morning and early afternoon UK time is afternoon in Islamabad. Content you approve at 3:00pm London can be on staging before we close. Questions you send at 6:00pm your time wait until our next morning, and the note says that so you are not watching a silent channel."
+    },
+    {
+      "heading": "Stack",
+      "body": "Next.js or React. Node.js for server behaviour. Python for imports and reports. AWS if the site is really an application. We will tell you if a smaller site is enough. Custom software is the wrong spend for a five-page explanation of a service."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Page count is a weak predictor. Accounts, a catalog, two languages, and a CRM connection are the real movers. Get a free quote in 24 hours. +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "UK websites are signed off in your afternoon and built through the Islamabad day that follows your morning. British English is the default when you say the audience is in the UK. Dates and the hour you promise to reply are content, not chrome. Next.js or React carries the pages. An admin is included when staff must change the offer without us, which is the Sangtrash lesson, and left out when a developer on your side will own the content. Pyncode AI is the lesson for a site that has to explain a product. Hosting lives in an account you control so a UK review of suppliers has a straight answer. We will recommend a short site when the brief is a service explanation. Custom software starts when there is a task a page cannot finish. British English, the date format, and the hour you promise to answer are checked on staging before you are asked to approve. If an agency already designed the site, send the file and we will build it. If not, design and build stay in this studio so the UK afternoon review is with the people who can change the page. Credentials for hosting stay in your company. A supplier review can then point at an account you control rather than at a freelancer’s laptop. If the UK audience and another country must share the site later, that second audience is a later scope, not a hidden assumption."
     }
   ],
   "points": [
@@ -26,6 +38,16 @@
   ],
   "linksTitle": "Web Development across industries",
   "links": [
+    {
+      "to": "/case-studies/sangtrash",
+      "label": "sangtrash",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/web-development",
       "label": "Construction & Real Estate",
@@ -74,16 +96,24 @@
   ],
   "faqs": [
     {
-      "q": "Can United Kingdom teams hire you for Web Development without a local office?",
-      "a": "Yes. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+      "q": "Will the copy be British English?",
+      "a": "Yes, when the audience is in the UK. Say if you also need another variant."
     },
     {
-      "q": "What do we receive?",
-      "a": "UI/UX design mockups, Fully responsive website, CMS setup & content migration, SEO configuration, Launch support & training."
+      "q": "Can our agency supply the design?",
+      "a": "Yes. We can build from a file, or design and build."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United Kingdom market, timeline, and what the product needs to do."
+      "q": "Where do you host?",
+      "a": "In an account you own. The provider is part of the quote."
+    },
+    {
+      "q": "What web work can I see?",
+      "a": "Sangtrash and Pyncode AI."
+    },
+    {
+      "q": "Do you list prices?",
+      "a": "No. Send the page map. We reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -100,5 +130,5 @@
       "label": "Web Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

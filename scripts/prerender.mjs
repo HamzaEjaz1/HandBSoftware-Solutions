@@ -43,13 +43,20 @@ const serviceRoutes = [...readSlugs('src/data/services.ts'), ...readSlugs('src/d
     lastmod: isoDate(path.join(root, 'src', 'data', 'landingServices.ts')),
   }))
 
-const blogText = fs.readFileSync(path.join(root, 'src', 'data', 'blogs.ts'), 'utf8')
-const blogs = [...blogText.matchAll(/slug: '([^']+)'[\s\S]*?date: '([^']+)'/g)].map((match) => {
-  const parsed = new Date(match[2])
+const blogFiles = ['src/data/blogs.ts', 'src/content/draftPosts.ts']
+const blogText = blogFiles
+  .map((file) => fs.readFileSync(path.join(root, file), 'utf8'))
+  .join('\n')
+const blogPieces = blogText.split(/slug: '/).slice(1)
+const blogs = blogPieces.map((piece) => {
+  const slug = piece.slice(0, piece.indexOf("'"))
+  const draft = /draft:\s*true/.test(piece.slice(0, 600))
+  const dateMatch = piece.match(/date: '([^']+)'/)
+  const parsed = dateMatch ? new Date(dateMatch[1]) : new Date(NaN)
   const lastmod = Number.isNaN(parsed.getTime())
     ? isoDate(path.join(root, 'src', 'data', 'blogs.ts'))
     : parsed.toISOString().slice(0, 10)
-  return { path: `/blogs/${match[1]}`, indexable: true, lastmod }
+  return { path: `/blogs/${slug}`, indexable: !draft, lastmod }
 })
 
 const studies = readSlugs('src/data/caseStudies.ts').map((slug) => ({
@@ -64,6 +71,7 @@ const staticPages = [
   { path: '/careers', file: 'src/pages/CareersPage.tsx' },
   { path: '/case-studies', file: 'src/pages/CaseStudiesPage.tsx' },
   { path: '/software-company-d12-markaz-islamabad', file: 'src/pages/LocalPage.tsx' },
+  { path: '/contact', file: 'src/pages/ContactPage.tsx' },
 ].map((page) => ({
   path: page.path,
   indexable: true,

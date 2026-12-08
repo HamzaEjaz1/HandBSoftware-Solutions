@@ -84,7 +84,7 @@ const quickLinks = [
   { to: ROUTES.careers, label: 'Careers' },
   { to: ROUTES.industries, label: 'Industries' },
   { to: ROUTES.local, label: 'D-12 Markaz' },
-  { to: ROUTES.homeSections.contact, label: 'Contact' },
+  { to: ROUTES.contact, label: 'Contact' },
   ...MARKETS.map((market) => ({ to: `/${market.slug}`, label: market.short })),
 ]
 
@@ -107,10 +107,17 @@ export function Footer() {
             <img src="/logo.png" alt="H&B Software Solutions logo" loading="lazy" decoding="async" />
           </Link>
           <p className="footer-tagline mono">// Build. Automate. Scale.</p>
-          <p className="footer-desc">
-            Software, websites, and AI automation from Swiss Center, D-12 Markaz,
-            for businesses in Islamabad, Rawalpindi, and worldwide.
-          </p>
+          <address className="footer-desc">
+            <strong>{SITE.name}</strong>
+            <br />
+            {SITE.legalName}
+            <br />
+            Office 256, 2nd Floor, Swiss Center, D-12 Markaz
+            <br />
+            Islamabad 44000, Pakistan
+            <br />
+            <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
+          </address>
           <div className="footer-social" role="list">
             {socialLinks.map((item) => (
               <a

@@ -1,19 +1,31 @@
 {
   "path": "/uae/app-development",
-  "indexable": false,
-  "title": "App Development for UAE | Remote | H&B",
-  "description": "Remote App Development for UAE. Native & cross-platform mobile apps. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "App Development for UAE Companies | H&B",
+  "description": "iOS and Android apps for UAE companies, usually one Flutter codebase, built in Islamabad and reviewed on Gulf hours. Get a free quote in 24 hours.",
   "eyebrow": "App Development · UAE · Remote",
-  "headline": "App Development for UAE",
-  "lead": "From concept to App Store, we build mobile applications that users love. Native iOS/Android or cross-platform React Native solutions tailored to your product goals and budget. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours.",
+  "headline": "App development for UAE companies",
+  "lead": "A UAE app brief usually means both stores, Arabic or English decided on purpose, and a review that fits a Dubai or Abu Dhabi morning. H&B builds that from D-12 Markaz. Pakistan is one hour ahead of GST, so your morning standup is still our morning.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "heading": "How UAE app projects run",
+      "body": "We cut the first install to one loop. For a wellness app that loop might be a daily ritual. For a fitness app it might be a workout and a result. For a hospitality product it might be a booking. Screens that do not serve the loop wait. You review on a phone, not in a slide deck exported from Figma and never installed.\n\nMoonlight and ROXCLUB were built for Pyncode AI F.Z.E, a UAE company. Lumora, a sleep app with stories and a personal voice, shipped from the same Flutter practice in eight weeks from wireframe to stores. Those timelines and clients are specific. They are not a promise that your category will match their downloads."
     },
     {
-      "heading": "What you receive",
-      "body": "App wireframes & UI design. Production mobile application. Backend API (if required). Store listing assets & submission. Post-launch update support."
+      "heading": "Time-zone overlap",
+      "body": "TestFlight notes and Play internal builds can be opened in the UAE while we are still at Swiss Center. We schedule the design critique for late morning Gulf time. Store-review surprises, which arrive on Apple’s clock, get a same-day reply when they land during the overlap and a morning reply when they land overnight in Dubai."
+    },
+    {
+      "heading": "Stack for a UAE phone product",
+      "body": "Flutter is the default so iOS and Android do not diverge. React Native is the alternative when you already have a React product to stay close to. The API is Node.js or Python. Lumora used Flutter, Firebase, and Google Cloud. ROXCLUB used Flutter, Node.js, PostgreSQL, and AWS. Your quote names which of those shapes you are buying.\n\nWhatsApp as a companion channel is common for Gulf customers. If the app must hand a conversation to WhatsApp, that is a feature we scope. It is not assumed."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Two store listings, subscriptions, Arabic layouts, offline media, and an admin for your staff each change the job. We do not print a UAE app price. Describe the loop and the stores. Get a free quote in 24 hours at the contact page or on +923439024736."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "UAE app releases are judged on a phone in the Gulf morning. We send the build the day before the critique so the call is about feel, not about waiting for an install. Flutter keeps iOS and Android on one interface unless a device feature forces a small native piece. Store listings, icons, and the review reply are part of the milestone, prepared with you, on accounts you own. WhatsApp is added only if your customers actually finish a task there. Subscriptions, Arabic layout, and offline audio are the usual reasons a UAE app quote grows, and they are named rather than discovered after the contract. Moonlight and ROXCLUB show two different UAE-client apps from Pyncode AI F.Z.E. Lumora shows the same release discipline on a sleep product. None of those results is a forecast for a different category. Ask for the quote with the loop and the stores, and the reply within 24 hours will name what the first install includes."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "App Development across industries",
   "links": [
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/app-development",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can UAE teams hire you for App Development without a local office?",
-      "a": "Yes. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+      "q": "Can a UAE company hire you without a local office?",
+      "a": "Yes. Pyncode AI F.Z.E already did. Reviews sit on Gulf time."
     },
     {
-      "q": "What do we receive?",
-      "a": "App wireframes & UI design, Production mobile application, Backend API (if required), Store listing assets & submission, Post-launch update support."
+      "q": "Flutter or native?",
+      "a": "Flutter unless a device feature forces a native module. Both stores still get their own listing."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the UAE market, timeline, and what the product needs to do."
+      "q": "Do you design the app?",
+      "a": "Yes. The people who design it are on the build."
+    },
+    {
+      "q": "Will you quote a figure on this page?",
+      "a": "No. Scope sets the quote. We reply within 24 hours."
+    },
+    {
+      "q": "Which studies are the app ones?",
+      "a": "Moonlight, Lumora, and ROXCLUB."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "App Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

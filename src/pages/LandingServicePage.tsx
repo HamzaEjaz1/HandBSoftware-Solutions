@@ -7,13 +7,15 @@ import {
   MapPin,
 } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
-import { MagneticButton } from '../components/MagneticButton'
 import { LandingGraphic } from '../components/LandingGraphics'
 import {
   LANDING_SERVICES,
   type LandingService,
 } from '../data/landingServices'
 import { RelatedCaseStudies } from '../components/CaseStudyCards'
+import { PageGuide } from '../components/PageGuide'
+import { QuoteActions } from '../components/QuoteActions'
+import { getMoneyGuide } from '../content/moneyGuides'
 import { Seo } from '../components/Seo'
 import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
@@ -28,15 +30,21 @@ export function LandingServicePage({ service }: Props) {
     window.scrollTo(0, 0)
   }, [service])
 
-  const related = LANDING_SERVICES.filter((s) => s.id !== service.id).slice(0, 3)
   const path = ROUTES.service(service.slug)
+  const guide = getMoneyGuide(path)
+  const related = guide
+    ? []
+    : LANDING_SERVICES.filter((item) => item.id !== service.id).slice(0, 2)
+  const faqs = guide?.faqs.length ? guide.faqs : service.faqs
   const url = absoluteUrl(path)
+  const title = guide?.title ?? service.metaTitle
+  const description = guide?.description ?? service.metaDescription
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'Service',
-      name: service.title,
-      description: service.metaDescription,
+      name: title,
+      description,
       url,
       serviceType: service.title,
       provider: { '@id': `${SITE.url}/#business` },
@@ -57,7 +65,7 @@ export function LandingServicePage({ service }: Props) {
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: service.faqs.map((faq) => ({
+      mainEntity: faqs.map((faq) => ({
         '@type': 'Question',
         name: faq.q,
         acceptedAnswer: { '@type': 'Answer', text: faq.a },
@@ -68,8 +76,8 @@ export function LandingServicePage({ service }: Props) {
   return (
     <div className="landing-page">
       <Seo
-        title={service.metaTitle}
-        description={service.metaDescription}
+        title={title}
+        description={description}
         path={path}
         jsonLd={jsonLd}
       />
@@ -92,20 +100,13 @@ export function LandingServicePage({ service }: Props) {
               {service.locationLabel}
             </span>
             <p className="eyebrow">{service.eyebrow}</p>
-            <h1>{service.headline}</h1>
+            <h1>{guide?.h1 ?? service.headline}</h1>
             <p className="landing-lead">{service.lead}</p>
             <p className="landing-lead">
               Meet us at {SITE.address.line}. We work with companies across Islamabad
               and Rawalpindi.
             </p>
-            <div className="btn-row">
-              <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
-                Get a Quote <ArrowUpRight size={18} />
-              </MagneticButton>
-              <MagneticButton as="a" href="https://wa.me/923439024736" className="btn btn-ghost">
-                WhatsApp Us
-              </MagneticButton>
-            </div>
+            <QuoteActions />
           </div>
           <LandingGraphic visual={service.visual} variant="hero" />
         </Reveal>
@@ -198,23 +199,28 @@ export function LandingServicePage({ service }: Props) {
           </div>
         </Reveal>
 
-        <Reveal className="landing-section">
-          <div className="landing-section-head">
-            <h2>Frequently asked questions</h2>
-            <p>Straight answers before you book a call.</p>
-          </div>
-          <div className="landing-faqs">
-            {service.faqs.map((faq) => (
-              <details key={faq.q} className="landing-faq glass-panel">
-                <summary>{faq.q}</summary>
-                <p>{faq.a}</p>
-              </details>
-            ))}
-          </div>
-        </Reveal>
+        {guide ? (
+          <PageGuide guide={guide} />
+        ) : (
+          <Reveal className="landing-section">
+            <div className="landing-section-head">
+              <h2>Frequently asked questions</h2>
+              <p>Straight answers before you book a call.</p>
+            </div>
+            <div className="landing-faqs">
+              {service.faqs.map((faq) => (
+                <details key={faq.q} className="landing-faq glass-panel">
+                  <summary>{faq.q}</summary>
+                  <p>{faq.a}</p>
+                </details>
+              ))}
+            </div>
+          </Reveal>
+        )}
 
-        <RelatedCaseStudies serviceSlug={service.slug} />
+        <RelatedCaseStudies serviceSlug={service.slug} limit={2} />
 
+        {!guide && (
         <Reveal className="landing-related">
           <h2>Related services</h2>
           <div className="landing-related-grid">
@@ -231,15 +237,14 @@ export function LandingServicePage({ service }: Props) {
             ))}
           </div>
         </Reveal>
+        )}
 
         <Reveal className="landing-cta glass-panel">
           <LandingGraphic visual={service.visual} variant="bg" className="landing-cta-visual" />
           <div className="landing-cta-content">
             <h2>{service.ctaTitle}</h2>
             <p>{service.ctaLead}</p>
-            <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
-              Start a Project <ArrowUpRight size={18} />
-            </MagneticButton>
+            <QuoteActions />
           </div>
         </Reveal>
       </div>

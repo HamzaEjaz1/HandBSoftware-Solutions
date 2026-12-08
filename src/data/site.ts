@@ -2,6 +2,7 @@ export const SITE_URL = 'https://handbsoftwaresolutions.com'
 
 export const SITE = {
   name: 'H&B Software Solutions',
+  legalName: 'H and B Software Solutions Private Limited',
   url: SITE_URL,
   email: 'handbsoftwaresolutions@gmail.com',
   phoneDisplay: '+92 343 9024736',
@@ -29,9 +30,9 @@ export const SITE = {
 } as const
 
 export const HOME_SEO = {
-  title: 'Software Company in D-12 Markaz, Islamabad & Rawalpindi | H&B',
+  title: 'Software Company in Islamabad | H&B',
   description:
-    'H&B Software Solutions builds websites, apps, and AI from Office 256, Swiss Center, D-12 Markaz, Islamabad, for local and remote clients.',
+    'H&B Software Solutions is a software company in Islamabad. We build websites, mobile apps, and AI products from D-12 Markaz. Get a free quote in 24 hours.',
 } as const
 
 export const SOCIAL_LINKS = [

@@ -1,19 +1,31 @@
 {
   "path": "/australia/ui-ux-design",
-  "indexable": false,
-  "title": "UI/UX Design for Australia | Remote | H&B",
-  "description": "Remote UI/UX Design for Australia. Premium interfaces that convert. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "UI/UX Design for Australian Products | H&B",
+  "description": "UI/UX design for Australian products in Figma, critiqued on east-coast late mornings or on Perth mornings in Islamabad. Get a free quote in 24 hours.",
   "eyebrow": "UI/UX Design · Australia · Remote",
-  "headline": "UI/UX Design for Australia",
-  "lead": "User-centered design that balances aesthetics with usability. We create wireframes, prototypes, and production-ready design systems that make your product intuitive and memorable. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap.",
+  "headline": "UI/UX design for Australian products",
+  "lead": "Australian design reviews are booked when your morning overlaps the start of the Islamabad day. The frames are drawn before that call, so the hour is for decisions, not for watching someone move rectangles.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "heading": "How Australian design projects run",
+      "body": "We lock the flows that earn the first release. A trades business might need a quote request that a person on a job site can finish. A consumer app might need one habit loop. Those are different files. ROXCLUB is the reference for a fast, physical product. Lumora is the reference for a quiet one. Moonlight is the reference for a subscription ritual. We use them as range, then design your task.\n\nThe file names the target: Flutter, React Native, or the web. An Australian team that will build it themselves gets specs they can follow. A team that wants us to build it stays with one studio."
     },
     {
-      "heading": "What you receive",
-      "body": "Research summary & user personas. Wireframes & clickable prototype. High-fidelity UI designs. Design system & component library. Figma files with dev specs."
+      "heading": "Time-zone overlap",
+      "body": "East coast late morning is early Islamabad. Perth late morning is a comfortable start. We decline a standing dawn call on our side. Comments left during your afternoon are resolved before your next morning because that afternoon is our working day."
+    },
+    {
+      "heading": "What the engagement produces",
+      "body": "Figma flows, a small component set, and a list of what version one will not include. That list keeps the quote honest. Illustration and a full research programme are optional and said so. They are not folded in to make a file look heavier."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "How many roles touch the product, and whether we are repairing a live interface or starting from a blank file. No Australian design tariff on the site. Get a free quote in 24 hours."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "Australian design sessions are booked at the start of our day so nobody is drawing live at dawn. East-coast late morning and Perth late morning both qualify. The frames for the agreed flows are already in Figma. The session picks a direction and kills a screen. Comments you leave later in Australia are answered during our afternoon, which is still your evening on the east coast and earlier in Perth. We name the build target, Flutter or the web, so the file is not a poster. ROXCLUB, Lumora, and Moonlight show pace, quiet, and ritual. Your file follows the Australian user you described, including a tradesperson on a job site if that is the real context. Research and illustration are optional lines. They do not appear unless you ask. An Australian developer who will build the file can join the late-morning critique. If nobody on your side will build it, this studio will, in Flutter or on the web, and the quote will say that in the first reply. East-coast late morning and Perth late morning are the two clocks we will actually keep. Dawn on our side is not one of them. A tradesperson’s one-handed task and a consumer habit are different files, and the quote will not pretend they are the same drawing. Comment in Figma after the call. Those notes are cleared before your next late morning. If your builder is in Melbourne, they can join that same slot."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "UI/UX Design across industries",
   "links": [
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/ui-ux-design",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can Australia teams hire you for UI/UX Design without a local office?",
-      "a": "Yes. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "q": "Can our Melbourne developer join the critique?",
+      "a": "Yes. Late morning AEST is the slot that also works in Islamabad."
     },
     {
-      "q": "What do we receive?",
-      "a": "Research summary & user personas, Wireframes & clickable prototype, High-fidelity UI designs, Design system & component library, Figma files with dev specs."
+      "q": "Do you design construction tools?",
+      "a": "Yes, when the brief is an estimator or a BOQ screen. It is scoped as that product."
+    },
+    {
+      "q": "Will you implement the file?",
+      "a": "Yes, or we hand it to your team. The quote says which."
+    },
+    {
+      "q": "What should we look at?",
+      "a": "ROXCLUB, Lumora, and Moonlight for three different interface jobs."
     },
     {
       "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the Australia market, timeline, and what the product needs to do."
+      "a": "Contact or WhatsApp +923439024736. Reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "UI/UX Design"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

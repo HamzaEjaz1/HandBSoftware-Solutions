@@ -1,19 +1,31 @@
 {
   "path": "/gcc",
   "indexable": true,
-  "title": "Software services for GCC | Remote from Islamabad | H&B",
-  "description": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic.",
+  "title": "Software Services for GCC Companies | H&B",
+  "description": "Remote software for GCC companies in Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, and the UAE. Gulf-hour calls from Islamabad. Get a free quote in 24 hours.",
   "eyebrow": "GCC · Saudi · Qatar · UAE · Kuwait · Bahrain · Oman",
-  "headline": "Software services for GCC",
-  "lead": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies. Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times.",
+  "headline": "Software services for GCC companies",
+  "lead": "Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, and the UAE can brief one Islamabad studio instead of hunting a vendor in each capital. Gulf time sits one hour behind Pakistan, with Saudi Arabia often on the same clock as the UAE. A morning workshop in Riyadh or Doha is still an Islamabad morning.",
   "sections": [
     {
-      "heading": "How GCC projects run",
-      "body": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times."
+      "heading": "How we work with GCC clients",
+      "body": "A GCC brief might be one country or several. We ask which market the first release is for. A Riyadh rollout and a Dubai rollout do not have to share a language, a payment provider, or a launch date. The engineering team stays one team. The scope stays specific.\n\nEnglish is the working language of the project unless you put Arabic screens in the quote. We will not add a translation pass as a surprise. Where a product must show Arabic, that is designed, not pasted on at the end.\n\nThe UAE work for Pyncode AI F.Z.E, including Moonlight, ROXCLUB, and the reservation site, is the closest public proof. It is a UAE company, not a stand-in for every Gulf market. Read it as evidence that remote delivery from D-12 Markaz already serves a Gulf owner."
     },
     {
-      "heading": "Hours",
-      "body": "Overlap with Gulf business hours"
+      "heading": "Time-zone overlap",
+      "body": "Most Gulf business hours are UTC+3 or UTC+4. Pakistan is UTC+5. The overlap is the whole Gulf working day if we start at a normal Islamabad hour. Friday closures vary by country. We follow the client’s weekend, not a Pakistan weekend forced onto a Saudi team, and not the reverse."
+    },
+    {
+      "heading": "What we build across the Gulf",
+      "body": "This hub introduces the studio. The deeper indexed pages for a single country are on the UAE, and the same app, web, and design services exist for clients elsewhere in the GCC even when those sub-pages are not indexed yet. React, Next.js, Flutter, React Native, Node.js, Python, and AWS are the tools we actually ship.\n\nTell us the country, the user, and whether the first release is a site, an app, or a designed prototype. We will not send a Gulf-wide menu of prices."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "Country count, language, payments, and whether one admin serves several markets all change the work. A single-city store is smaller than a product that must behave differently in Kuwait and Oman. Get a free quote in 24 hours. WhatsApp +923439024736 reaches the same office."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "A GCC programme that covers more than one country starts by naming the first country. Riyadh, Doha, Kuwait City, Manama, Muscat, and Dubai do not have to launch together. The engineering team is still the Islamabad studio. Language, payments, and the weekend are set for that first country, then revisited. Arabic screens are a scoped design job. English screens are not described as bilingual. The public Gulf proof we can show is the Pyncode AI F.Z.E work: Moonlight, ROXCLUB, and the reservation site. Other Gulf markets are not given a borrowed case study. The first note after the call names the country, the language, and the weekend that team actually keeps."
     }
   ],
   "points": [
@@ -30,6 +42,21 @@
   ],
   "linksTitle": "All services and industries for GCC",
   "links": [
+    {
+      "to": "/case-studies/pyncode-ai",
+      "label": "pyncode-ai",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/gcc/ai-full-stack-saas",
       "label": "AI Full-Stack SaaS",
@@ -128,16 +155,24 @@
   ],
   "faqs": [
     {
-      "q": "Do you work with GCC clients remotely?",
-      "a": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times. Overlap with Gulf business hours."
+      "q": "Is this only the UAE?",
+      "a": "The UAE has its own pages. This hub is for companies anywhere in the GCC, including Saudi Arabia, Qatar, Kuwait, Bahrain, and Oman."
     },
     {
-      "q": "Which services are available?",
-      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+      "q": "Do you travel the Gulf?",
+      "a": "Delivery is remote from Islamabad. A founder who is in Islamabad can meet at Swiss Center."
     },
     {
-      "q": "Where is the team based?",
-      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. GCC work is delivered remotely."
+      "q": "Will the product be in Arabic?",
+      "a": "Only if Arabic is in the scope. English is the default working language."
+    },
+    {
+      "q": "What should we read first?",
+      "a": "Pyncode AI, Moonlight, and ROXCLUB for Gulf-client delivery. Sangtrash if you need a store."
+    },
+    {
+      "q": "How fast do you answer?",
+      "a": "Within 24 hours. The answer is a next step, not a tariff."
     }
   ],
   "crumbs": [
@@ -150,5 +185,5 @@
       "label": "GCC"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

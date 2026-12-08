@@ -27,10 +27,13 @@ export function CaseStudyPage() {
         jsonLd={[
           {
             '@context': 'https://schema.org',
-            '@type': 'Article',
+            '@type': 'CreativeWork',
+            name: `${study.name}: ${study.headline}`,
             headline: `${study.name}: ${study.headline}`,
             description: study.summary,
             image: `${SITE.url}${study.cover}`,
+            url: absoluteUrl(path),
+            creator: { '@id': `${SITE.url}/#business` },
             author: { '@id': `${SITE.url}/#business` },
             publisher: { '@id': `${SITE.url}/#business` },
             mainEntityOfPage: absoluteUrl(path),
@@ -58,8 +61,6 @@ export function CaseStudyPage() {
             </a>
           </p>
         )}
-
-        <StudyGallery images={study.images} />
 
         <table className="study-facts">
           <tbody>
@@ -91,11 +92,12 @@ export function CaseStudyPage() {
         </table>
 
         <section className="study-block">
-          <h2>The challenge</h2>
+          <h2>Problem</h2>
           <p>{study.challenge}</p>
         </section>
         <section className="study-block">
-          <h2>What we built</h2>
+          <h2>Solution</h2>
+          <p>{study.approach}</p>
           <ul>
             {study.built.map((item) => (
               <li key={item}>{item}</li>
@@ -103,8 +105,15 @@ export function CaseStudyPage() {
           </ul>
         </section>
         <section className="study-block">
-          <h2>Our approach</h2>
-          <p>{study.approach}</p>
+          <h2>Tech stack</h2>
+          <p>
+            {study.name} was built with {study.stack}. Platform: {study.platform}. Services on the
+            engagement: {study.services}.
+          </p>
+        </section>
+        <section className="study-block">
+          <h2>Screenshots</h2>
+          <StudyGallery images={study.images} />
         </section>
         <section className="study-block">
           <h2>Results</h2>
@@ -116,11 +125,14 @@ export function CaseStudyPage() {
               </div>
             ))}
           </div>
-          {study.quote && study.quoteBy && (
+          <h2>Client quote</h2>
+          {study.quote && study.quoteBy ? (
             <blockquote className="study-quote glass-panel">
               <p>“{study.quote}”</p>
               <footer>— {study.quoteBy}</footer>
             </blockquote>
+          ) : (
+            <p className="study-quote-placeholder">Client quote to be added.</p>
           )}
         </section>
 

@@ -1,19 +1,31 @@
 {
   "path": "/australia/app-development",
-  "indexable": false,
-  "title": "App Development for Australia | Remote | H&B",
-  "description": "Remote App Development for Australia. Native & cross-platform mobile apps. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "indexable": true,
+  "title": "App Development for Australian Companies | H&B",
+  "description": "iOS and Android apps for Australian companies, built in Islamabad. Reviews are set for Sydney or Perth daytime. Get a free quote in 24 hours.",
   "eyebrow": "App Development · Australia · Remote",
-  "headline": "App Development for Australia",
-  "lead": "From concept to App Store, we build mobile applications that users love. Native iOS/Android or cross-platform React Native solutions tailored to your product goals and budget. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap.",
+  "headline": "App development for Australian companies",
+  "lead": "Australian app work cannot pretend a 9:00am Sydney standup is convenient in Islamabad. That call is 4:00am at D-12 Markaz. We review later in the Australian morning, or from Perth, where 11:00am is 8:00am in Pakistan. The engineering still happens here.",
   "sections": [
     {
-      "heading": "Delivery",
-      "body": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "heading": "How Australian app projects run",
+      "body": "The milestone is an installable build of one loop, plus the store path. Flutter is the usual client, so a Melbourne user and a Perth user are not waiting on two codebases. Moonlight, Lumora, and ROXCLUB are the public apps. They were not built for Australian companies. Use them to judge finish and structure, not to borrow a market claim.\n\nYou hold the Apple and Google accounts. Screenshot sets and the age rating are prepared with the Australian storefront in mind when that is where you publish."
     },
     {
-      "heading": "What you receive",
-      "body": "App wireframes & UI design. Production mobile application. Backend API (if required). Store listing assets & submission. Post-launch update support."
+      "heading": "Time-zone overlap",
+      "body": "East coast: aim for late morning or early afternoon AEST, which is early day in Islamabad. Perth: late morning AWST is a normal Islamabad start. We would rather move the meeting than burn a night shift and call it service. Written build notes cover the Australian afternoon after we have closed."
+    },
+    {
+      "heading": "Stack",
+      "body": "Flutter, or React Native if your Australian web team must share more code. Node.js or Python for the API. AWS in an account your company owns so a later local hire is not locked out. Push notifications, offline media, and payments are quoted only if the first release needs them."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "The same product factors as anywhere: stores, accounts, media, live features. The time zone does not add a line item we publish. Get a free quote in 24 hours."
+    },
+    {
+      "heading": "How the engagement is held",
+      "body": "Australian app teams get an explicit meeting rule. Nine in the morning in Sydney is four in the morning at Swiss Center, so that is not the standup. Late morning on the east coast, or late morning in Perth, is the review of an install that was sent earlier. Flutter keeps one interface for both stores. The Apple and Google accounts are yours, including the Australian storefront settings if you publish there. Notes after we close cover the rest of your afternoon. Moonlight, Lumora, and ROXCLUB show finished phone products from this studio. They are not Australian case studies, and the page does not borrow their metrics. Offline use, notifications, and payments change the quote only when the first install needs them. Anything else stays on the later list. Australian store screenshots and the support address are prepared with the market you publish to. The review is an install you already have, discussed late morning on the east coast or in Perth, not a slide. When we close, your afternoon continues from the note. It names the install, the open question, and the next late-morning slot for Sydney or Perth. A 9:00am east-coast standup is not that slot. Send the loop the Australian user repeats and we will quote that install, not a year of features. Both stores are included only when you ask for both. Push notifications and payments are the same: in the quote, or not in the install. You own both store accounts either way."
     }
   ],
   "points": [
@@ -26,6 +38,21 @@
   ],
   "linksTitle": "App Development across industries",
   "links": [
+    {
+      "to": "/case-studies/moonlight",
+      "label": "moonlight",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/lumora",
+      "label": "lumora",
+      "detail": "Case study from the Islamabad studio."
+    },
+    {
+      "to": "/case-studies/roxclub",
+      "label": "roxclub",
+      "detail": "Case study from the Islamabad studio."
+    },
     {
       "to": "/industries/construction-real-estate/app-development",
       "label": "Construction & Real Estate",
@@ -74,16 +101,24 @@
   ],
   "faqs": [
     {
-      "q": "Can Australia teams hire you for App Development without a local office?",
-      "a": "Yes. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+      "q": "Can you do a daily Sydney standup at 9?",
+      "a": "That is 4:00am in Islamabad. We will propose a later east-coast slot or a Perth-friendly hour."
     },
     {
-      "q": "What do we receive?",
-      "a": "App wireframes & UI design, Production mobile application, Backend API (if required), Store listing assets & submission, Post-launch update support."
+      "q": "Do you fly to Australia?",
+      "a": "No. Delivery is remote from Office 256, Swiss Center, D-12 Markaz."
     },
     {
-      "q": "How do we start?",
-      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the Australia market, timeline, and what the product needs to do."
+      "q": "Who submits the app?",
+      "a": "We do, on your accounts, when submission is in scope."
+    },
+    {
+      "q": "Which studies matter?",
+      "a": "Moonlight, Lumora, ROXCLUB."
+    },
+    {
+      "q": "Where is the price?",
+      "a": "In the quote after we know the milestone. Reply within 24 hours."
     }
   ],
   "crumbs": [
@@ -100,5 +135,5 @@
       "label": "App Development"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }

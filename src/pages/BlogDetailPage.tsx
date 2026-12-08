@@ -50,7 +50,7 @@ export function BlogDetailPage() {
     return <NotFoundPage />
   }
 
-  const related = BLOGS.filter((b) => b.id !== post.id).slice(0, 3)
+  const related = BLOGS.filter((item) => item.id !== post.id && !item.draft).slice(0, 3)
   const path = ROUTES.blog(post.slug)
   const published = new Date(post.date)
   const datePublished = Number.isNaN(published.getTime())
@@ -87,18 +87,18 @@ export function BlogDetailPage() {
         description={post.excerpt}
         path={path}
         type="article"
+        indexable={!post.draft}
         jsonLd={[
           {
             '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
+            '@type': 'Article',
             headline: post.title,
             description: post.excerpt,
             datePublished,
-            author: { '@type': 'Person', name: post.author },
+            author: { '@type': 'Organization', name: post.author },
             publisher: { '@id': `${SITE.url}/#business` },
             mainEntityOfPage: absoluteUrl(path),
             url: absoluteUrl(path),
-            keywords: post.tags.join(', '),
           },
           {
             '@context': 'https://schema.org',
@@ -127,6 +127,7 @@ export function BlogDetailPage() {
               </span>
             ))}
           </div>
+          {post.draft && <p className="eyebrow">Draft · not published</p>}
           <h1>{post.title}</h1>
           <p className="blog-detail-excerpt">{post.excerpt}</p>
           <div className="blog-detail-meta">
