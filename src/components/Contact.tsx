@@ -12,6 +12,7 @@ import {
   Users,
 } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { SITE } from '../data/site'
 import { Reveal } from './Reveal'
 import { SectionBackdrop } from './SectionBackdrop'
 import './Contact.css'
@@ -195,9 +196,9 @@ export function Contact() {
               <MapPin size={18} aria-hidden="true" />
               <div>
                 <strong>Office</strong>
-                <span>
-                  Office 13, 3rd Floor, Musrat Arcade, G-11 Markaz, Islamabad, Pakistan
-                </span>
+                <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
+                  <address>{SITE.address.line}</address>
+                </a>
               </div>
             </li>
           </ul>

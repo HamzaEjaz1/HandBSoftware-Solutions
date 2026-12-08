@@ -150,6 +150,10 @@
   margin-top: 0.15rem;
 }
 
+.footer-contact-item address {
+  font-style: normal;
+}
+
 .footer-bottom {
   border-top: 1px solid var(--glass-border);
   padding: 1.1rem 0;

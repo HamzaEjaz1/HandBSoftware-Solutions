@@ -88,6 +88,10 @@
   word-break: break-word;
 }
 
+.contact-info address {
+  font-style: normal;
+}
+
 .contact-info a:hover {
   color: var(--electric);
 }

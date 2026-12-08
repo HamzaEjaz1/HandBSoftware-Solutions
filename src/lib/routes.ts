@@ -8,7 +8,8 @@ export type HomeSectionId =
   | 'global'
   | 'construction'
   | 'blogs'
-  | 'companies'
+  | 'local'
+  | 'careers'
   | 'contact'
 
 /** Internal routes and hash anchors — keep in sync with section ids on HomePage */
@@ -22,10 +23,15 @@ export const ROUTES = {
     why: homeSection('why'),
     global: homeSection('global'),
     construction: homeSection('construction'),
-    companies: homeSection('companies'),
     blogs: homeSection('blogs'),
+    local: homeSection('local'),
     contact: homeSection('contact'),
   },
+  local: '/software-company-d12-markaz-islamabad',
+  careers: '/careers',
+  industries: '/industries',
+  caseStudies: '/case-studies',
+  caseStudy: (slug: string) => `/case-studies/${slug}`,
   service: (slug: string) => `/services/${slug}`,
   blog: (slug: string) => `/blogs/${slug}`,
 } as const

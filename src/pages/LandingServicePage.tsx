@@ -13,6 +13,9 @@ import {
   LANDING_SERVICES,
   type LandingService,
 } from '../data/landingServices'
+import { RelatedCaseStudies } from '../components/CaseStudyCards'
+import { Seo } from '../components/Seo'
+import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
 import './LandingServicePage.css'
 
@@ -23,28 +26,53 @@ type Props = {
 export function LandingServicePage({ service }: Props) {
   useEffect(() => {
     window.scrollTo(0, 0)
-    const prevTitle = document.title
-    document.title = service.metaTitle
-
-    let meta = document.querySelector('meta[name="description"]')
-    const prevDescription = meta?.getAttribute('content') ?? ''
-    if (!meta) {
-      meta = document.createElement('meta')
-      meta.setAttribute('name', 'description')
-      document.head.appendChild(meta)
-    }
-    meta.setAttribute('content', service.metaDescription)
-
-    return () => {
-      document.title = prevTitle
-      if (meta) meta.setAttribute('content', prevDescription)
-    }
   }, [service])
 
   const related = LANDING_SERVICES.filter((s) => s.id !== service.id).slice(0, 3)
+  const path = ROUTES.service(service.slug)
+  const url = absoluteUrl(path)
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: service.title,
+      description: service.metaDescription,
+      url,
+      serviceType: service.title,
+      provider: { '@id': `${SITE.url}/#business` },
+      areaServed: [
+        { '@type': 'City', name: 'Islamabad' },
+        { '@type': 'City', name: 'Rawalpindi' },
+        { '@type': 'Place', name: 'D-12 Markaz' },
+      ],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+        { '@type': 'ListItem', position: 2, name: service.title, item: url },
+      ],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: service.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.q,
+        acceptedAnswer: { '@type': 'Answer', text: faq.a },
+      })),
+    },
+  ]
 
   return (
     <div className="landing-page">
+      <Seo
+        title={service.metaTitle}
+        description={service.metaDescription}
+        path={path}
+        jsonLd={jsonLd}
+      />
       <div className="landing-page-bg" aria-hidden="true">
         <LandingGraphic visual={service.visual} variant="bg" />
       </div>
@@ -66,6 +94,10 @@ export function LandingServicePage({ service }: Props) {
             <p className="eyebrow">{service.eyebrow}</p>
             <h1>{service.headline}</h1>
             <p className="landing-lead">{service.lead}</p>
+            <p className="landing-lead">
+              Meet us at {SITE.address.line}. We work with companies across Islamabad
+              and Rawalpindi.
+            </p>
             <div className="btn-row">
               <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
                 Get a Quote <ArrowUpRight size={18} />
@@ -180,6 +212,8 @@ export function LandingServicePage({ service }: Props) {
             ))}
           </div>
         </Reveal>
+
+        <RelatedCaseStudies serviceSlug={service.slug} />
 
         <Reveal className="landing-related">
           <h2>Related services</h2>

@@ -6,6 +6,7 @@ import { Stagger, StaggerItem } from '../components/Stagger'
 import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
 import { BLOGS } from '../data/blogs'
+import { Seo } from '../components/Seo'
 import { ROUTES } from '../lib/routes'
 import '../components/BlogsSection.css'
 import '../components/BlogCover.css'
@@ -18,6 +19,18 @@ export function BlogsPage() {
 
   return (
     <div className="blogs-page">
+      <Seo
+        title="Blog | Software & AI Insights | H&B Software Solutions"
+        description="Software, AI, and product insights from H&B Software Solutions, based at Swiss Center, D-12 Markaz, Islamabad."
+        path="/blogs"
+        jsonLd={{
+          '@context': 'https://schema.org',
+          '@type': 'Blog',
+          name: 'H&B Software Solutions Blog',
+          url: 'https://www.handbsoftwaresolutions.com/blogs',
+          publisher: { '@id': 'https://www.handbsoftwaresolutions.com/#business' },
+        }}
+      />
       <SectionBackdrop variant="network" />
 
       <div className="container">

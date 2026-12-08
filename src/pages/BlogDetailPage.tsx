@@ -14,6 +14,8 @@ import { MagneticButton } from '../components/MagneticButton'
 import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
 import { BLOGS, getBlogBySlug, type BlogComment } from '../data/blogs'
+import { Seo } from '../components/Seo'
+import { absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
 import '../components/BlogCover.css'
 import './BlogDetailPage.css'
@@ -48,6 +50,11 @@ export function BlogDetailPage() {
   }
 
   const related = BLOGS.filter((b) => b.id !== post.id).slice(0, 3)
+  const path = ROUTES.blog(post.slug)
+  const published = new Date(post.date)
+  const datePublished = Number.isNaN(published.getTime())
+    ? undefined
+    : published.toISOString().slice(0, 10)
 
   const onSubmit = (event: FormEvent) => {
     event.preventDefault()
@@ -74,6 +81,35 @@ export function BlogDetailPage() {
 
   return (
     <article className="blog-detail-page">
+      <Seo
+        title={`${post.title} | H&B Software Solutions`}
+        description={post.excerpt}
+        path={path}
+        type="article"
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: post.title,
+            description: post.excerpt,
+            datePublished,
+            author: { '@type': 'Person', name: post.author },
+            publisher: { '@id': 'https://www.handbsoftwaresolutions.com/#business' },
+            mainEntityOfPage: absoluteUrl(path),
+            url: absoluteUrl(path),
+            keywords: post.tags.join(', '),
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+              { '@type': 'ListItem', position: 2, name: 'Blog', item: absoluteUrl('/blogs') },
+              { '@type': 'ListItem', position: 3, name: post.title, item: absoluteUrl(path) },
+            ],
+          },
+        ]}
+      />
       <SectionBackdrop variant="pulse" />
 
       <div className="container blog-detail-container">

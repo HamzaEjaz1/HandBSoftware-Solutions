@@ -1,4 +1,5 @@
 import { Quote } from 'lucide-react'
+import { CaseStudyCards } from './CaseStudyCards'
 import { Reveal } from './Reveal'
 import { SectionBackdrop } from './SectionBackdrop'
 import './ClientSuccess.css'
@@ -69,6 +70,12 @@ export function ClientSuccess() {
             </Reveal>
           ))}
         </div>
+
+        <Reveal className="section-head" >
+          <p className="eyebrow">Selected work</p>
+          <h2 className="section-title section-title-wide">Moonlight, Lumora, ROXCLUB, Sangtrash, and Pyncode AI</h2>
+        </Reveal>
+        <CaseStudyCards />
       </div>
     </section>
   )

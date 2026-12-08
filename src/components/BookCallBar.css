@@ -1,0 +1,23 @@
+.book-call-bar {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  .book-call-bar {
+    position: fixed;
+    z-index: 40;
+    left: 50%;
+    bottom: calc(0.85rem + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.85rem 1.2rem;
+    border-radius: 999px;
+    background: var(--electric);
+    color: #fff;
+    font-family: var(--font-display);
+    font-weight: 650;
+    box-shadow: 0 12px 32px rgba(59, 130, 246, 0.4);
+  }
+}

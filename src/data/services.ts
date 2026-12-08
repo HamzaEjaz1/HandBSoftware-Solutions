@@ -343,7 +343,7 @@ export const SERVICES: Service[] = [
   },
 ]
 
-export function getServiceBySlug(slug: string): Service | undefined {
+export function getServiceBySlug(slug: string | undefined): Service | undefined {
   return SERVICES.find((s) => s.slug === slug)
 }
 

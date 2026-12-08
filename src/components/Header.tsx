@@ -19,11 +19,12 @@ type NavItem =
 
 const links: NavItem[] = [
   { kind: 'section', to: ROUTES.homeSections.home, label: 'Home', id: 'home', index: '01' },
-  { kind: 'section', to: ROUTES.homeSections.work, label: 'Work', id: 'work', index: '02' },
+  { kind: 'page', to: ROUTES.caseStudies, label: 'Work', index: '02', prefix: true },
   { kind: 'section', to: ROUTES.homeSections.services, label: 'Services', id: 'services', index: '03' },
   { kind: 'section', to: ROUTES.homeSections.why, label: 'Why Us', id: 'why', index: '04' },
   { kind: 'page', to: ROUTES.blogs, label: 'Blog', index: '05', prefix: true },
-  { kind: 'section', to: ROUTES.homeSections.contact, label: 'Contact', id: 'contact', index: '06' },
+  { kind: 'page', to: ROUTES.careers, label: 'Careers', index: '06', prefix: true },
+  { kind: 'section', to: ROUTES.homeSections.contact, label: 'Contact', id: 'contact', index: '07' },
 ]
 
 function isNavActive(item: NavItem, pathname: string, hash: string) {

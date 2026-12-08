@@ -1,0 +1,151 @@
+import { Link, Navigate, useParams } from 'react-router-dom'
+import { Seo } from '../components/Seo'
+import { StudyGallery } from '../components/StudyGallery'
+import { CaseStudyForm } from '../components/CaseStudyForm'
+import { getCaseStudy, CASE_STUDIES } from '../data/caseStudies'
+import { SITE } from '../data/site'
+import { ROUTES } from '../lib/routes'
+import './CaseStudies.css'
+
+export function CaseStudyPage() {
+  const { slug } = useParams<{ slug: string }>()
+  const study = getCaseStudy(slug)
+  if (!study) return <Navigate to="/case-studies" replace />
+
+  const path = `/case-studies/${study.slug}`
+  const others = CASE_STUDIES.filter((item) => item.slug !== study.slug)
+
+  return (
+    <article className="study-page">
+      <Seo
+        title={`${study.name} case study | ${study.headline} | H&B`}
+        description={study.summary}
+        path={path}
+        type="article"
+        jsonLd={{
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: `${study.name}: ${study.headline}`,
+          description: study.summary,
+          image: `${SITE.url}${study.cover}`,
+          author: { '@id': `${SITE.url}/#business` },
+          publisher: { '@id': `${SITE.url}/#business` },
+          mainEntityOfPage: `${SITE.url}${path}`,
+        }}
+      />
+      <div className="container">
+        <p className="study-crumbs">
+          <Link to="/case-studies">Case studies</Link>
+          <span> / {study.name}</span>
+        </p>
+        <p className="eyebrow">{study.industry}</p>
+        <h1 className="section-title section-title-wide">{study.name}</h1>
+        <p className="section-lead study-summary">{study.headline}</p>
+        <p className="study-summary">{study.summary}</p>
+        {study.liveUrl && (
+          <p>
+            <a href={study.liveUrl} target="_blank" rel="noopener noreferrer">
+              Visit {study.liveUrl.replace(/^https?:\/\//, '')}
+            </a>
+          </p>
+        )}
+
+        <StudyGallery images={study.images} />
+
+        <table className="study-facts">
+          <tbody>
+            <tr>
+              <th>Client</th>
+              <td>{study.client}</td>
+            </tr>
+            <tr>
+              <th>Industry</th>
+              <td>{study.industry}</td>
+            </tr>
+            <tr>
+              <th>Platform</th>
+              <td>{study.platform}</td>
+            </tr>
+            <tr>
+              <th>Services</th>
+              <td>{study.services}</td>
+            </tr>
+            <tr>
+              <th>Stack</th>
+              <td>{study.stack}</td>
+            </tr>
+            <tr>
+              <th>Timeline</th>
+              <td>{study.timeline}</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <section className="study-block">
+          <h2>The challenge</h2>
+          <p>{study.challenge}</p>
+        </section>
+        <section className="study-block">
+          <h2>What we built</h2>
+          <ul>
+            {study.built.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+        <section className="study-block">
+          <h2>Our approach</h2>
+          <p>{study.approach}</p>
+        </section>
+        <section className="study-block">
+          <h2>Results</h2>
+          <div className="study-results">
+            {study.results.map((result) => (
+              <div key={result.label} className="glass-panel">
+                <strong>{result.value}</strong>
+                <span>{result.label}</span>
+              </div>
+            ))}
+          </div>
+          {study.quote && study.quoteBy && (
+            <blockquote className="study-quote glass-panel">
+              <p>“{study.quote}”</p>
+              <footer>— {study.quoteBy}</footer>
+            </blockquote>
+          )}
+        </section>
+
+        <section className="study-bottom">
+          <div className="study-cta-copy glass-panel">
+            <h2>{study.cta}</h2>
+            <p className="study-contact-line">
+              <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+              {' · '}
+              <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
+              <br />
+              {SITE.address.line}
+            </p>
+          </div>
+          <div className="glass-panel">
+            <CaseStudyForm projectHint={study.name} />
+          </div>
+        </section>
+
+        <section className="study-block">
+          <h2>More case studies</h2>
+          <div className="study-card-grid">
+            {others.map((item) => (
+              <Link key={item.slug} to={ROUTES.caseStudy(item.slug)} className="study-card glass-panel">
+                <img src={item.cover} alt="" />
+                <div>
+                  <strong>{item.name}</strong>
+                  <span>{item.headline}</span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </div>
+    </article>
+  )
+}

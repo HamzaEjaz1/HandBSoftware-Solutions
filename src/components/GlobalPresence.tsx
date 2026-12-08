@@ -39,9 +39,9 @@ export function GlobalPresence() {
               Website &amp; software development across Islamabad, Dubai, UAE, Qatar, Saudi &amp; USA
             </h2>
             <p className="section-lead">
-              Headquartered in Islamabad, we build websites and digital products for
-              businesses in Dubai and the wider UAE, Qatar, Saudi Arabia, the USA, UK,
-              and Australia—with local insight and global delivery standards.
+              Headquartered at Swiss Center, D-12 Markaz, Islamabad, we build websites
+              and software for Rawalpindi and Islamabad businesses, and for clients in
+              Dubai, the UAE, Qatar, Saudi Arabia, the USA, the UK, and Australia.
             </p>
           </div>
 

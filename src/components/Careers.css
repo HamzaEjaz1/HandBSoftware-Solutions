@@ -1,0 +1,86 @@
+.careers-section {
+  border-top: 1px solid var(--glass-border);
+}
+
+.careers-page {
+  padding-top: calc(var(--header-h) + 2.5rem);
+}
+
+.careers-location {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--electric);
+  margin-top: 1rem;
+}
+
+.careers-group {
+  margin-top: 2.25rem;
+}
+
+.careers-group > h3 {
+  margin-bottom: 0.9rem;
+  font-size: 1.15rem;
+}
+
+.careers-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+@media (min-width: 800px) {
+  .careers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.careers-card {
+  padding: 1.1rem 1.15rem;
+}
+
+.careers-level {
+  color: var(--electric);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.careers-card h3 {
+  margin: 0.35rem 0 0.4rem;
+}
+
+.careers-card p {
+  color: var(--text-muted);
+}
+
+.careers-card a {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: var(--electric);
+}
+
+.careers-apply {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  padding: 1.15rem 1.2rem;
+}
+
+.careers-apply svg {
+  color: var(--electric);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.careers-apply h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.35rem;
+}
+
+.careers-apply p,
+.careers-apply a {
+  color: var(--text-muted);
+}
+
+.careers-apply a {
+  color: var(--electric);
+}

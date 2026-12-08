@@ -7,54 +7,13 @@ import {
   Phone,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { MARKETS } from '../data/markets'
 import { SERVICES } from '../data/services'
+import { SITE, SOCIAL_LINKS } from '../data/site'
 import { ROUTES } from '../lib/routes'
 import './Footer.css'
 
-export const socialLinks = [
-  {
-    id: 'whatsapp',
-    label: 'WhatsApp',
-    href: 'https://wa.me/923439024736',
-    icon: 'whatsapp' as const,
-  },
-  {
-    id: 'linkedin',
-    label: 'LinkedIn',
-    href: 'https://www.linkedin.com/company/h-and-b-software-solutions',
-    icon: 'linkedin' as const,
-  },
-  {
-    id: 'facebook',
-    label: 'Facebook',
-    href: 'https://www.facebook.com/HandBSoftware-Solutions',
-    icon: 'facebook' as const,
-  },
-  {
-    id: 'instagram',
-    label: 'Instagram',
-    href: 'https://www.instagram.com/HandBSoftware-Solutions',
-    icon: 'instagram' as const,
-  },
-  {
-    id: 'x',
-    label: 'X (Twitter)',
-    href: 'https://x.com/HandBSoftware-Solutions',
-    icon: 'x' as const,
-  },
-  {
-    id: 'youtube',
-    label: 'YouTube',
-    href: 'https://www.youtube.com/@HandBSoftware-Solutions',
-    icon: 'youtube' as const,
-  },
-  {
-    id: 'tiktok',
-    label: 'TikTok',
-    href: 'https://www.tiktok.com/@HandBSoftware-Solutions',
-    icon: 'tiktok' as const,
-  },
-]
+export const socialLinks = SOCIAL_LINKS
 
 function SocialIcon({ type }: { type: (typeof socialLinks)[number]['icon'] }) {
   if (type === 'whatsapp') {
@@ -116,14 +75,17 @@ function SocialIcon({ type }: { type: (typeof socialLinks)[number]['icon'] }) {
 
 const quickLinks = [
   { to: ROUTES.homeSections.home, label: 'Home' },
-  { to: ROUTES.homeSections.work, label: 'Work' },
+  { to: ROUTES.caseStudies, label: 'Work' },
   { to: ROUTES.homeSections.services, label: 'Services' },
   { to: ROUTES.homeSections.why, label: 'Why Us' },
   { to: ROUTES.homeSections.global, label: 'Global Presence' },
   { to: ROUTES.homeSections.construction, label: 'Construction' },
-  { to: ROUTES.homeSections.companies, label: 'Our Companies' },
   { to: ROUTES.blogs, label: 'Blog' },
+  { to: ROUTES.careers, label: 'Careers' },
+  { to: ROUTES.industries, label: 'Industries' },
+  { to: ROUTES.local, label: 'D-12 Markaz' },
   { to: ROUTES.homeSections.contact, label: 'Contact' },
+  ...MARKETS.map((market) => ({ to: `/${market.slug}`, label: market.short })),
 ]
 
 export function Footer() {
@@ -146,8 +108,8 @@ export function Footer() {
           </Link>
           <p className="footer-tagline mono">// Build. Automate. Scale.</p>
           <p className="footer-desc">
-            AI-first software development, automation, and construction technology
-            for businesses worldwide.
+            Software, websites, and AI automation from Swiss Center, D-12 Markaz,
+            for businesses in Islamabad, Rawalpindi, and worldwide.
           </p>
           <div className="footer-social" role="list">
             {socialLinks.map((item) => (
@@ -157,7 +119,7 @@ export function Footer() {
                 className="footer-social-btn"
                 aria-label={item.label}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="me noopener noreferrer"
                 role="listitem"
               >
                 <SocialIcon type={item.icon} />
@@ -211,10 +173,10 @@ export function Footer() {
               <Mail size={16} aria-hidden="true" />
               <span>handbsoftwaresolutions@gmail.com</span>
             </a>
-            <p className="footer-contact-item">
+            <a href={SITE.mapsUrl} className="footer-contact-item" target="_blank" rel="noopener noreferrer">
               <MapPin size={16} aria-hidden="true" />
-              <span>Office 13, 3rd Floor, Musrat Arcade, G-11 Markaz, Islamabad, Pakistan</span>
-            </p>
+              <address>{SITE.address.line}</address>
+            </a>
           </div>
         </div>
       </div>

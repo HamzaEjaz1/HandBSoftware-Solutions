@@ -20,6 +20,9 @@ import { MagneticButton } from '../components/MagneticButton'
 import { ServiceGraphic } from '../components/ServiceGraphics'
 import { getLandingServiceBySlug } from '../data/landingServices'
 import { getServiceBySlug, SERVICES } from '../data/services'
+import { RelatedCaseStudies } from '../components/CaseStudyCards'
+import { Seo } from '../components/Seo'
+import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
 import { LandingServicePage } from './LandingServicePage'
 import './ServiceDetailPage.css'
@@ -56,9 +59,36 @@ export function ServiceDetailPage() {
 
   const Icon = ICONS[service.id] ?? Code2
   const related = SERVICES.filter((s) => s.id !== service.id).slice(0, 3)
+  const path = ROUTES.service(service.slug)
+  const title = `${service.title} in Islamabad & Rawalpindi | H&B Software Solutions`
+  const description = `${service.shortDescription} Based at Swiss Center, D-12 Markaz, Islamabad, serving Rawalpindi and clients worldwide.`
 
   return (
     <div className="service-page">
+      <Seo
+        title={title}
+        description={description}
+        path={path}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: service.title,
+            description,
+            url: absoluteUrl(path),
+            provider: { '@id': `${SITE.url}/#business` },
+            areaServed: ['Islamabad', 'Rawalpindi', 'D-12 Markaz'],
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+              { '@type': 'ListItem', position: 2, name: service.title, item: absoluteUrl(path) },
+            ],
+          },
+        ]}
+      />
       <div className="service-page-bg" aria-hidden="true">
         <ServiceGraphic serviceId={service.id} variant="cta" />
       </div>
@@ -160,6 +190,8 @@ export function ServiceDetailPage() {
             <ServiceGraphic serviceId={service.id} variant="tech" />
           </div>
         </Reveal>
+
+        <RelatedCaseStudies serviceSlug={service.slug} />
 
         <Reveal className="service-related">
           <h2>Related services</h2>

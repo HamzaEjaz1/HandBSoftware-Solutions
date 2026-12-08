@@ -8,26 +8,63 @@ import { ServicesBento } from '../components/ServicesBento'
 import { LandingServicesStrip } from '../components/LandingServicesStrip'
 import { WhyUsCompare } from '../components/WhyUsCompare'
 import { GlobalPresence } from '../components/GlobalPresence'
+import { CoverageStrip } from '../components/CoverageStrip'
 import { Construction } from '../components/Construction'
-import { DaughterCompanies } from '../components/DaughterCompanies'
+import { Careers } from '../components/Careers'
 import { BlogsSection } from '../components/BlogsSection'
 import { CTA } from '../components/CTA'
 import { Contact } from '../components/Contact'
 import { Footer } from '../components/Footer'
+import { BookCallBar } from '../components/BookCallBar'
+import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
+import { Seo } from '../components/Seo'
+import { HOME_SEO, SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
+
+const homeJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${SITE.url}/#webpage`,
+    url: absoluteUrl('/'),
+    name: HOME_SEO.title,
+    description: HOME_SEO.description,
+    isPartOf: { '@id': `${SITE.url}/#website` },
+    about: { '@id': `${SITE.url}/#business` },
+    primaryImageOfPage: SITE.logo,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: LOCAL_FAQS.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: { '@type': 'Answer', text: faq.a },
+    })),
+  },
+]
 
 export function HomePage() {
   return (
     <>
+      <Seo
+        title={HOME_SEO.title}
+        description={HOME_SEO.description}
+        keywords={HOME_SEO.keywords}
+        path="/"
+        jsonLd={homeJsonLd}
+      />
       <Hero />
       <ClientSuccess />
       <ServicesBento />
       <LandingServicesStrip />
       <WhyUsCompare />
       <GlobalPresence />
+      <CoverageStrip />
+      <LocalPresence />
       <Construction />
-      <DaughterCompanies />
       <BlogsSection />
+      <Careers />
       <CTA />
       <Contact />
     </>
@@ -44,6 +81,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <Header />
       <main>{children}</main>
       <Footer />
+      <BookCallBar />
     </>
   )
 }
