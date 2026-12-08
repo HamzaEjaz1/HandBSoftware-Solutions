@@ -623,6 +623,672 @@ export const LANDING_SERVICES: LandingService[] = [
     ctaTitle: 'Need BOQ or material takeoff support?',
     ctaLead: 'Send sample drawings—we’ll confirm scope, turnaround, and delivery format.',
   },
+  {
+    id: 'best-software-isb',
+    slug: 'best-software-company-islamabad',
+    visual: 'software',
+    locationLabel: 'D-12 Markaz · Islamabad, Pakistan',
+    title: 'Best Software Company in Islamabad',
+    metaTitle: 'Best Software Company in Islamabad, Pakistan | H&B | D-12 Markaz',
+    metaDescription:
+      'Looking for the best software company in Islamabad? H&B Software Solutions builds custom software, apps, and AI from Swiss Center, D-12 Markaz. Visit the office or WhatsApp a brief.',
+    eyebrow: 'Software company · Islamabad',
+    headline: 'Best software company in Islamabad',
+    lead: 'H&B Software Solutions is a software company you can visit in Islamabad. Teams come to Office number 256, Swiss Center, D-12 Markaz for custom software, websites, mobile apps, and AI products they own after launch.',
+    stats: [
+      { value: 'D-12', label: 'Office you can visit' },
+      { value: 'Onsite', label: 'Islamabad meetings' },
+      { value: 'Owned', label: 'Code handed over' },
+    ],
+    benefits: [
+      {
+        title: 'A company, not a freelancer chain',
+        detail: 'Design, engineering, and project follow-up sit in one Islamabad office, so the people who scope the work are the people who build it.',
+      },
+      {
+        title: 'Proof you can open',
+        detail: 'Published products include Moonlight, Lumora, ROXCLUB, Sangtrash, and Pyncode AI. You can review the case studies before you hire.',
+      },
+      {
+        title: 'Scope that stays honest',
+        detail: 'We start with the workflow that makes money or saves time, then add modules. You see a working release before the project grows.',
+      },
+      {
+        title: 'Islamabad and beyond',
+        detail: 'Local companies meet us in D-12 Markaz. The same team also delivers for Rawalpindi, the UAE, the US, the UK, the GCC, and Australia.',
+      },
+    ],
+    features: [
+      'Custom software and internal tools',
+      'Websites and web applications',
+      'iOS and Android apps, including Flutter',
+      'AI agents, chatbots, and automation',
+      'Ecommerce stores and CRM / ERP systems',
+      'UI/UX design before engineering starts',
+    ],
+    deliverables: [
+      'A written plan, timeline, and estimate',
+      'Designs you can click through',
+      'Production software and source handover',
+      'Training for the people who will run it',
+      'A path for the next release after launch',
+    ],
+    process: [
+      { step: 'Meet', detail: 'Call, WhatsApp, or visit Swiss Center. We learn the business problem before we talk about tools.' },
+      { step: 'Plan', detail: 'You get a clear first release: what ships, what waits, and what it costs.' },
+      { step: 'Build', detail: 'Weekly progress you can see, with design and engineering in the same team.' },
+      { step: 'Launch', detail: 'We go live, hand over the code, and stay available for the next version.' },
+    ],
+    technologies: ['React', 'Node.js', 'Flutter', 'Python', 'PostgreSQL', 'Firebase', 'AWS'],
+    faqs: [
+      {
+        q: 'What makes a software company in Islamabad worth hiring?',
+        a: 'Look for a real office, work you can review, a written scope, and ownership of the code. H&B meets clients at Swiss Center, D-12 Markaz, and publishes case studies for the products we have shipped.',
+      },
+      {
+        q: 'Do you only work with large companies?',
+        a: 'No. Startups, shops, and established firms in Islamabad and Rawalpindi hire us for a first product or for a system that replaces spreadsheets.',
+      },
+      {
+        q: 'Can we meet in person before we start?',
+        a: 'Yes. Office number 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad. You can also start on WhatsApp at +92 343 9024736.',
+      },
+    ],
+    ctaTitle: 'Compare us on a real project, not a slogan',
+    ctaLead: 'Send the problem you want software to solve. We will reply with a practical first release.',
+  },
+  {
+    id: 'best-mobile-isb',
+    slug: 'best-mobile-app-company-islamabad',
+    visual: 'mobile',
+    locationLabel: 'D-12 Markaz · Islamabad, Pakistan',
+    title: 'Best Mobile App Company in Islamabad',
+    metaTitle: 'Best Mobile App Company in Islamabad, Pakistan | H&B',
+    metaDescription:
+      'Best mobile app company in Islamabad, Pakistan. H&B designs and builds iOS and Android apps with Flutter from Swiss Center, D-12 Markaz. See Lumora, Moonlight, and ROXCLUB.',
+    eyebrow: 'Mobile app company · Islamabad',
+    headline: 'Best mobile app company in Islamabad, Pakistan',
+    lead: 'H&B builds iOS and Android apps in Islamabad for founders who need a store-ready product, not a prototype that stalls. Flutter is our usual path when one codebase should cover both stores.',
+    stats: [
+      { value: 'iOS', label: 'and Android' },
+      { value: 'Flutter', label: 'One codebase' },
+      { value: 'D-12', label: 'Islamabad office' },
+    ],
+    benefits: [
+      {
+        title: 'Apps people keep opening',
+        detail: 'Lumora, Moonlight, and ROXCLUB show how we design a daily habit, not a pile of screens.',
+      },
+      {
+        title: 'Design and build together',
+        detail: 'UI/UX and engineering sit in the same team, so the app that ships matches the flows you approved.',
+      },
+      {
+        title: 'A backend the app can trust',
+        detail: 'Accounts, content, payments, and admin tools are part of the build when the product needs them.',
+      },
+      {
+        title: 'A company you can visit in Pakistan',
+        detail: 'Meet the team at Swiss Center, D-12 Markaz, Islamabad, or run the project remotely after the first call.',
+      },
+    ],
+    features: [
+      'Flutter apps for iOS and Android',
+      'Product UX, prototypes, and store screenshots',
+      'Voice, AI, and content features where the product needs them',
+      'Admin panels for the team that runs the app',
+      'Store listing support for App Store and Google Play',
+      'Updates after the first release',
+    ],
+    deliverables: [
+      'Clickable app flows before full build',
+      'iOS and Android builds',
+      'API and admin tools when required',
+      'Store assets and a launch checklist',
+      'Source code and a maintenance option',
+    ],
+    process: [
+      { step: 'Idea', detail: 'We cut the first version to the screens users will actually open.' },
+      { step: 'Design', detail: 'You review the app on a phone-sized prototype, not a slide deck.' },
+      { step: 'Build', detail: 'Flutter, backend, and content tools move in the same sprint rhythm.' },
+      { step: 'Ship', detail: 'We prepare store builds and stay on for the fixes that follow real users.' },
+    ],
+    technologies: ['Flutter', 'Firebase', 'Node.js', 'Swift', 'Kotlin', 'React Native'],
+    faqs: [
+      {
+        q: 'Are you a mobile app company in Islamabad or an overseas reseller?',
+        a: 'The office is in Islamabad: Office number 256, 2nd Floor, Swiss Center, D-12 Markaz. Design and development are run from there.',
+      },
+      {
+        q: 'Can one app cover iOS and Android?',
+        a: 'Yes. Lumora shipped on both stores from one Flutter codebase. We still use native work when a feature needs it.',
+      },
+      {
+        q: 'How do I start?',
+        a: 'WhatsApp +92 343 9024736 or email handbsoftwaresolutions@gmail.com with the app idea, who it is for, and whether you need iOS, Android, or both.',
+      },
+    ],
+    ctaTitle: 'Planning an app in Islamabad?',
+    ctaLead: 'Send the idea. We will tell you what belongs in version one and what can wait.',
+  },
+  {
+    id: 'best-web-isb',
+    slug: 'best-web-development-company-islamabad',
+    visual: 'web',
+    locationLabel: 'D-12 Markaz · Islamabad & Rawalpindi',
+    title: 'Best Web Development Company in Islamabad',
+    metaTitle: 'Best Web Development Company in Islamabad | H&B Software Solutions',
+    metaDescription:
+      'Best web development company in Islamabad for business websites, web apps, and online stores. H&B is at Swiss Center, D-12 Markaz, and also serves Rawalpindi.',
+    eyebrow: 'Web development company · Islamabad',
+    headline: 'Best web development company in Islamabad',
+    lead: 'H&B designs and builds websites that bring inquiries: company sites, landing pages, web apps, and stores. The work is done from D-12 Markaz for businesses in Islamabad and Rawalpindi.',
+    stats: [
+      { value: 'SEO', label: 'Pages built to rank' },
+      { value: 'Leads', label: 'Clear calls to action' },
+      { value: 'Fast', label: 'Mobile-first builds' },
+    ],
+    benefits: [
+      {
+        title: 'A site that explains the business',
+        detail: 'Headlines, services, and contact paths are written for the customer you want, not filled with placeholder blocks.',
+      },
+      {
+        title: 'Search-ready structure',
+        detail: 'Clean URLs, titles, local address details, and pages for the services people already search for.',
+      },
+      {
+        title: 'Something your team can update',
+        detail: 'Daily content should not need a developer. We set that up where the business will change prices, posts, or products.',
+      },
+      {
+        title: 'Web apps when a brochure is not enough',
+        detail: 'Dashboards, bookings, and customer portals are part of the same practice as marketing sites.',
+      },
+    ],
+    features: [
+      'Company and service websites',
+      'Landing pages for Islamabad and Rawalpindi search',
+      'Web applications and client portals',
+      'Ecommerce, as with the Sangtrash store',
+      'Speed, SSL, and analytics setup',
+      'WhatsApp and contact forms that reach a real person',
+    ],
+    deliverables: [
+      'Page map and copy structure',
+      'Design of the key screens',
+      'Live website on your domain',
+      'Search and analytics baseline',
+      'A short handover for your team',
+    ],
+    process: [
+      { step: 'Message', detail: 'We agree what the site must make a visitor do: call, book, or buy.' },
+      { step: 'Design', detail: 'You approve the pages before we build the rest of the site.' },
+      { step: 'Build', detail: 'We develop, connect forms, and check the site on phones.' },
+      { step: 'Publish', detail: 'Launch on your domain, with the office details and tracking in place.' },
+    ],
+    technologies: ['React', 'Next.js', 'WordPress', 'Node.js', 'Vercel', 'GA4'],
+    faqs: [
+      {
+        q: 'What should I ask a web development company in Islamabad?',
+        a: 'Ask who writes the pages, whether you can edit them later, how leads reach you, and whether the address and phone on the site match a real office. Ours is Swiss Center, D-12 Markaz.',
+      },
+      {
+        q: 'Do you rebuild old websites?',
+        a: 'Yes. We can keep the content that still ranks and replace the design, speed, and enquiry path.',
+      },
+      {
+        q: 'Do you work with Rawalpindi companies too?',
+        a: 'Yes. Many clients visit D-12 Markaz from Rawalpindi, or run the project on calls and WhatsApp.',
+      },
+    ],
+    ctaTitle: 'Need a website that brings Islamabad customers?',
+    ctaLead: 'Tell us the pages you need. We will suggest the smallest site that can start generating enquiries.',
+  },
+  {
+    id: 'best-ai-isb',
+    slug: 'best-ai-company-islamabad',
+    visual: 'ai',
+    locationLabel: 'D-12 Markaz · Islamabad, Pakistan',
+    title: 'Best AI Company in Islamabad',
+    metaTitle: 'Best AI Software Company in Islamabad | Agents & Automation | H&B',
+    metaDescription:
+      'AI software company in Islamabad for agents, chatbots, and products like Pyncode AI. H&B Software Solutions, Swiss Center, D-12 Markaz, builds AI you can put in front of customers.',
+    eyebrow: 'AI company · Islamabad',
+    headline: 'Best AI software company in Islamabad',
+    lead: 'H&B builds AI that does a job: answer customers, book a table, draft a story, or search your own documents. Pyncode AI is one example, with voice and WhatsApp reservation agents plus an admin panel.',
+    stats: [
+      { value: 'Agents', label: 'That take action' },
+      { value: 'WhatsApp', label: 'And web chat' },
+      { value: 'D-12', label: 'Islamabad team' },
+    ],
+    benefits: [
+      {
+        title: 'One workflow first',
+        detail: 'We pick a repetitive job with clear inputs and outputs, then automate that before adding a second one.',
+      },
+      {
+        title: 'Your data, not a generic bot',
+        detail: 'Answers can come from your menus, policies, or product docs, with a person taking over when the bot should stop.',
+      },
+      {
+        title: 'A product, not a demo',
+        detail: 'Pyncode AI includes the customer experience and the admin tools the operator needs after launch.',
+      },
+      {
+        title: 'AI inside apps as well',
+        detail: 'Moonlight and Lumora use AI inside mobile products. The same Islamabad team can add it to software you already have.',
+      },
+    ],
+    features: [
+      'AI agents for bookings, leads, and support',
+      'WhatsApp and website chatbots',
+      'Document search for internal teams',
+      'AI features inside mobile apps',
+      'Admin panels to review what the agent did',
+      'Handoff to a person on your team',
+    ],
+    deliverables: [
+      'A short list of workflows worth automating',
+      'A working agent or chatbot on a pilot',
+      'Connections to the tools you already use',
+      'A simple way to see conversations and failures',
+      'Training for the staff who supervise it',
+    ],
+    process: [
+      { step: 'Pick', detail: 'We choose one task with enough volume to matter.' },
+      { step: 'Ground', detail: 'The agent uses your content and stops when it is unsure.' },
+      { step: 'Pilot', detail: 'A small group of real conversations shows what to fix.' },
+      { step: 'Expand', detail: 'We add channels or tasks only after the first one holds up.' },
+    ],
+    technologies: ['OpenAI', 'Python', 'Node.js', 'WhatsApp API', 'Vector search', 'React'],
+    faqs: [
+      {
+        q: 'Can a small Islamabad business use AI without a huge budget?',
+        a: 'Yes, if the first release is one workflow. Booking questions, lead replies, and document lookup are common starting points.',
+      },
+      {
+        q: 'Will the bot invent answers?',
+        a: 'We limit it to your content and send unclear cases to a person. That is part of the design, not an extra.',
+      },
+      {
+        q: 'Where is the team based?',
+        a: 'H&B Software Solutions, Office number 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan.',
+      },
+    ],
+    ctaTitle: 'Have one task AI should take off your team?',
+    ctaLead: 'Describe the task and where it happens today: WhatsApp, phone, email, or a spreadsheet.',
+  },
+  {
+    id: 'best-ecom-isb',
+    slug: 'best-ecommerce-company-islamabad',
+    visual: 'ecommerce',
+    locationLabel: 'D-12 Markaz · Islamabad, Pakistan',
+    title: 'Best Ecommerce Company in Islamabad',
+    metaTitle: 'Best Ecommerce Development Company in Islamabad | H&B',
+    metaDescription:
+      'Ecommerce company in Islamabad for online stores the owner can run. H&B built Sangtrash and works from Swiss Center, D-12 Markaz for Pakistan and overseas shoppers.',
+    eyebrow: 'Ecommerce company · Islamabad',
+    headline: 'Best ecommerce company in Islamabad',
+    lead: 'H&B builds online stores for businesses that want orders without calling a developer for every product change. Sangtrash is a live example: a gemstone catalog the owner can run.',
+    stats: [
+      { value: 'Store', label: 'Owner can update' },
+      { value: 'Pay', label: 'Checkout ready' },
+      { value: 'D-12', label: 'Islamabad office' },
+    ],
+    benefits: [
+      {
+        title: 'A catalog that is easy to run',
+        detail: 'Products, prices, and photos should be editable by the business, not locked inside code.',
+      },
+      {
+        title: 'Checkout people finish',
+        detail: 'We keep the path from product to payment short, on the phone as well as the desktop.',
+      },
+      {
+        title: 'Local and overseas buyers',
+        detail: 'Stores can serve Pakistan customers and international shoppers when shipping and currency need it.',
+      },
+      {
+        title: 'A visit, not only a chat thread',
+        detail: 'Islamabad and Rawalpindi owners can review the store with us at Swiss Center, D-12 Markaz.',
+      },
+    ],
+    features: [
+      'Custom stores and Shopify or WooCommerce builds',
+      'Product pages, filters, and collections',
+      'Cart, checkout, and payment setup',
+      'Order and inventory screens for the owner',
+      'Search-friendly product URLs',
+      'A launch checklist for the first campaign',
+    ],
+    deliverables: [
+      'Store structure and page designs',
+      'A live shop on your domain',
+      'Payment and shipping setup',
+      'Training so daily edits do not need us',
+      'Notes for the first marketing push',
+    ],
+    process: [
+      { step: 'Catalog', detail: 'We learn how many products you have and how orders are fulfilled.' },
+      { step: 'Design', detail: 'Home, collection, and product pages are approved on a phone layout.' },
+      { step: 'Connect', detail: 'Payments, shipping, and the admin your staff will use.' },
+      { step: 'Open', detail: 'We test an order, then launch and watch the first sales with you.' },
+    ],
+    technologies: ['Shopify', 'WooCommerce', 'Next.js', 'Stripe', 'PayFast', 'GA4'],
+    faqs: [
+      {
+        q: 'Should my Islamabad store be custom or on Shopify?',
+        a: 'If you need a catalog, checkout, and simple marketing, a platform is usually faster. We build custom when the buying process does not fit a theme.',
+      },
+      {
+        q: 'Can you move an existing shop?',
+        a: 'Yes. We plan products, customers, and old links so the move does not throw away the traffic you already have.',
+      },
+      {
+        q: 'Do you have a store we can look at?',
+        a: 'Yes. The Sangtrash case study shows an ecommerce build from this team. It is linked on this page.',
+      },
+    ],
+    ctaTitle: 'Opening an online store from Islamabad?',
+    ctaLead: 'Tell us what you sell and how orders are packed. We will recommend the store setup.',
+  },
+  {
+    id: 'software-rwp',
+    slug: 'software-company-rawalpindi',
+    visual: 'software',
+    locationLabel: 'Rawalpindi · Meet us in D-12 Markaz',
+    title: 'Software Company for Rawalpindi',
+    metaTitle: 'Software Company in Rawalpindi | Visit D-12 Markaz, Islamabad | H&B',
+    metaDescription:
+      'Software company for Rawalpindi businesses. Meet H&B at Swiss Center, D-12 Markaz, Islamabad for websites, mobile apps, ecommerce, CRM, and AI.',
+    eyebrow: 'Software company · Rawalpindi',
+    headline: 'Software company for Rawalpindi businesses',
+    lead: 'Rawalpindi companies hire H&B for websites, apps, stores, and internal software. The office is a short visit away at Swiss Center, D-12 Markaz, Islamabad, and projects also run fully on calls.',
+    stats: [
+      { value: 'RWP', label: 'Clients welcome' },
+      { value: 'D-12', label: 'Nearby office' },
+      { value: 'Remote', label: 'Or onsite kickoff' },
+    ],
+    benefits: [
+      {
+        title: 'Close enough to meet',
+        detail: 'Bahria Town, DHA, PWD, Saddar, and the rest of Rawalpindi can sit with the team in D-12 instead of managing an overseas vendor.',
+      },
+      {
+        title: 'The same services as Islamabad',
+        detail: 'Websites, mobile apps, ecommerce, CRM and ERP, AI automation, and construction software.',
+      },
+      {
+        title: 'Urdu and English projects',
+        detail: 'We write the product in the language your customers use, including bilingual sites and apps.',
+      },
+      {
+        title: 'A quote without a long chase',
+        detail: 'WhatsApp +92 343 9024736 or email handbsoftwaresolutions@gmail.com with what you need built.',
+      },
+    ],
+    features: [
+      'Business websites for Rawalpindi companies',
+      'Android and iOS apps',
+      'Online stores and booking systems',
+      'CRM, ERP, and internal dashboards',
+      'AI chat and WhatsApp automation',
+      'Onsite kickoff at D-12 Markaz',
+    ],
+    deliverables: [
+      'A visit or a video call to scope the work',
+      'A written first release',
+      'Design and working software',
+      'Training for your Rawalpindi team',
+      'Support after go-live',
+    ],
+    process: [
+      { step: 'Reach', detail: 'Message us or book a time at Swiss Center.' },
+      { step: 'Scope', detail: 'We write what the first version includes for your Rawalpindi operation.' },
+      { step: 'Deliver', detail: 'You review working software, not only status emails.' },
+      { step: 'Handover', detail: 'Your team can run it, with us available for the next change.' },
+    ],
+    technologies: ['React', 'Flutter', 'Node.js', 'WordPress', 'PostgreSQL', 'WhatsApp API'],
+    faqs: [
+      {
+        q: 'Do you have an office in Rawalpindi?',
+        a: 'The office is in Islamabad, at Office number 256, 2nd Floor, Swiss Center, D-12 Markaz. Rawalpindi clients visit there or work remotely.',
+      },
+      {
+        q: 'Which Rawalpindi areas do you work with?',
+        a: 'Bahria Town, DHA, PWD, Saddar, and other Rawalpindi businesses. Location is not a limit once the project starts.',
+      },
+      {
+        q: 'What should I send for a quote?',
+        a: 'What the software must do, who will use it, and any example you like. A short voice note on WhatsApp is enough to start.',
+      },
+    ],
+    ctaTitle: 'Rawalpindi company, Islamabad software team',
+    ctaLead: 'Tell us the system you want. We will suggest a first version you can launch.',
+  },
+  {
+    id: 'uiux-isb',
+    slug: 'ui-ux-design-company-islamabad',
+    visual: 'web',
+    locationLabel: 'D-12 Markaz · Islamabad',
+    title: 'UI/UX Design Company in Islamabad',
+    metaTitle: 'UI/UX Design Company in Islamabad | Product Design | H&B',
+    metaDescription:
+      'UI/UX design company in Islamabad for apps and websites. H&B designs product screens at Swiss Center, D-12 Markaz, then builds them in the same team.',
+    eyebrow: 'UI/UX · Islamabad',
+    headline: 'UI/UX design company in Islamabad',
+    lead: 'H&B designs the screens people actually use: app flows, websites, and dashboards. Designers and developers share the D-12 Markaz office, so the file does not die in a handoff.',
+    stats: [
+      { value: 'UX', label: 'Before code' },
+      { value: 'UI', label: 'Phone and desktop' },
+      { value: 'Build', label: 'Same team ships it' },
+    ],
+    benefits: [
+      {
+        title: 'Flows, not only pretty frames',
+        detail: 'We map the task first: book, buy, listen, or train. Visual design follows that path.',
+      },
+      {
+        title: 'Seen in our case studies',
+        detail: 'Lumora, Moonlight, ROXCLUB, Sangtrash, and Pyncode AI each started as a designed product, not a theme.',
+      },
+      {
+        title: 'Design you can build',
+        detail: 'Screens are prepared for engineering. If you want, the same Islamabad team writes the code.',
+      },
+      {
+        title: 'Senior and growing design capacity',
+        detail: 'The studio hires UI/UX designers in D-12 Markaz and keeps product design inside client work.',
+      },
+    ],
+    features: [
+      'App UX for iOS and Android',
+      'Website and landing page design',
+      'Dashboards and admin UI',
+      'Design systems for ongoing products',
+      'Clickable prototypes for approval',
+      'Handoff into Flutter, React, or your team',
+    ],
+    deliverables: [
+      'User flows for the main tasks',
+      'High-fidelity screens',
+      'A prototype you can click',
+      'Notes for development',
+      'Optional build by the same team',
+    ],
+    process: [
+      { step: 'Tasks', detail: 'We list what a user must finish in the first version.' },
+      { step: 'Wire', detail: 'Structure comes before color, so the path is obvious.' },
+      { step: 'Visual', detail: 'You review a polished UI on the real screen size.' },
+      { step: 'Ship', detail: 'We build it here, or hand a clean file to your developers.' },
+    ],
+    technologies: ['Figma', 'Flutter', 'React', 'Design systems', 'Prototypes'],
+    faqs: [
+      {
+        q: 'Can you only design, without development?',
+        a: 'Yes. Many projects start with UX and UI. Development can stay with us or move to your team.',
+      },
+      {
+        q: 'Do you design in Figma?',
+        a: 'Yes. ROXCLUB, for example, was designed in Figma and then built by this team.',
+      },
+      {
+        q: 'Where do design reviews happen?',
+        a: 'At Office number 256, Swiss Center, D-12 Markaz, or on a call if you are outside Islamabad.',
+      },
+    ],
+    ctaTitle: 'Need product design in Islamabad?',
+    ctaLead: 'Share the app or site. We will propose the screens that belong in the first version.',
+  },
+  {
+    id: 'flutter-isb',
+    slug: 'flutter-app-development-islamabad',
+    visual: 'mobile',
+    locationLabel: 'D-12 Markaz · Islamabad, Pakistan',
+    title: 'Flutter App Development in Islamabad',
+    metaTitle: 'Flutter App Development Company in Islamabad | iOS & Android | H&B',
+    metaDescription:
+      'Flutter app development in Islamabad for iOS and Android. H&B Software Solutions at Swiss Center, D-12 Markaz built Lumora with Flutter and ships store-ready apps.',
+    eyebrow: 'Flutter · Islamabad',
+    headline: 'Flutter app development company in Islamabad',
+    lead: 'H&B uses Flutter when an Islamabad product should reach iPhone and Android without two separate codebases. Lumora is a Flutter app we designed and built for both stores.',
+    stats: [
+      { value: '1', label: 'Flutter codebase' },
+      { value: '2', label: 'Stores, iOS and Android' },
+      { value: 'D-12', label: 'Islamabad engineers' },
+    ],
+    benefits: [
+      {
+        title: 'Both stores from one build',
+        detail: 'Shared UI and logic keep the apps in step, with native pieces only where the phone requires them.',
+      },
+      {
+        title: 'A team that already ships Flutter',
+        detail: 'Lumora went from design to a store launch on Flutter. We also hire Flutter developers at the D-12 office.',
+      },
+      {
+        title: 'Product design included',
+        detail: 'Screens are designed for the app, then implemented. You are not bridging two vendors.',
+      },
+      {
+        title: 'Care after the store release',
+        detail: 'OS updates and the next feature set can stay with the same team.',
+      },
+    ],
+    features: [
+      'Flutter apps for iOS and Android',
+      'Firebase or custom backends',
+      'Accounts, media, and payments',
+      'Admin tools for content and users',
+      'Store builds and release support',
+      'Maintenance after launch',
+    ],
+    deliverables: [
+      'Flutter architecture for version one',
+      'Designed screens and a working app',
+      'Test builds on both platforms',
+      'Store submission support',
+      'Source code your company owns',
+    ],
+    process: [
+      { step: 'Fit', detail: 'We confirm Flutter is the right choice for the product.' },
+      { step: 'Design', detail: 'Shared components keep iOS and Android consistent.' },
+      { step: 'Develop', detail: 'Features land in testable builds on real phones.' },
+      { step: 'Release', detail: 'We prepare store listings and the first update plan.' },
+    ],
+    technologies: ['Flutter', 'Dart', 'Firebase', 'Node.js', 'App Store', 'Google Play'],
+    faqs: [
+      {
+        q: 'Why Flutter instead of two native apps?',
+        a: 'When the product is the same on both phones, one Flutter codebase is faster to build and easier to keep updated. We say so when native is the better fit.',
+      },
+      {
+        q: 'Have you launched a Flutter app?',
+        a: 'Yes. Lumora is a Flutter app for iOS and Android, designed and built by H&B. The case study is linked on this page.',
+      },
+      {
+        q: 'Can our own developer join the project?',
+        a: 'Yes. We can pair with your team or hand over a codebase that a Flutter developer can continue.',
+      },
+    ],
+    ctaTitle: 'Want a Flutter app built in Islamabad?',
+    ctaLead: 'Describe the app and the stores you need. We will outline the first Flutter release.',
+  },
+  {
+    id: 'saas-isb',
+    slug: 'saas-development-company-islamabad',
+    visual: 'software',
+    locationLabel: 'D-12 Markaz · Islamabad, Pakistan',
+    title: 'SaaS Development Company in Islamabad',
+    metaTitle: 'SaaS Development Company in Islamabad | H&B Software Solutions',
+    metaDescription:
+      'SaaS development company in Islamabad. H&B builds multi-tenant products, admin panels, and billing-ready web apps from Swiss Center, D-12 Markaz.',
+    eyebrow: 'SaaS company · Islamabad',
+    headline: 'SaaS development company in Islamabad',
+    lead: 'H&B builds software products other businesses log into: accounts, roles, billing-ready plans, and an admin side for the operator. Pyncode AI is one shape of that work, with a customer site plus restaurant and super-admin panels.',
+    stats: [
+      { value: 'SaaS', label: 'Product teams' },
+      { value: 'Admin', label: 'Operator tools' },
+      { value: 'D-12', label: 'Islamabad build' },
+    ],
+    benefits: [
+      {
+        title: 'A first version customers can pay for',
+        detail: 'We ship the core workflow, accounts, and a way to manage customers before extra modules.',
+      },
+      {
+        title: 'Separate admin and customer views',
+        detail: 'Operators need controls the end user should never see. We design both.',
+      },
+      {
+        title: 'Room to add tenants',
+        detail: 'The data model can grow from one customer to many without a rewrite of the first release.',
+      },
+      {
+        title: 'Built where you can visit the team',
+        detail: 'Product reviews happen at Swiss Center, D-12 Markaz, or on a working demo link.',
+      },
+    ],
+    features: [
+      'Multi-user SaaS web apps',
+      'Role-based admin panels',
+      'Customer dashboards',
+      'API access for integrations',
+      'Subscription-ready account structure',
+      'Deployment and handover',
+    ],
+    deliverables: [
+      'Product scope for version one',
+      'UX for customer and admin',
+      'A deployed web application',
+      'Documentation for your team',
+      'A backlog for version two',
+    ],
+    process: [
+      { step: 'Core', detail: 'We name the one job the product must do for a paying customer.' },
+      { step: 'Model', detail: 'Accounts, roles, and data are designed before the UI spreads.' },
+      { step: 'Demo', detail: 'You click through a hosted build, not a static mock alone.' },
+      { step: 'Launch', detail: 'The first customers get a stable release and you keep the code.' },
+    ],
+    technologies: ['React', 'Node.js', 'PostgreSQL', 'Python', 'AWS', 'Stripe'],
+    faqs: [
+      {
+        q: 'Can you build a SaaS if we only have an idea?',
+        a: 'Yes. We turn the idea into a small first product: who logs in, what they do, and how you administer it.',
+      },
+      {
+        q: 'Do you include payments?',
+        a: 'We can structure plans and connect a payment provider when charging is part of version one. If you are still validating demand, we can launch accounts first.',
+      },
+      {
+        q: 'Who owns the product?',
+        a: 'You do. Custom SaaS work includes source handover under the project agreement.',
+      },
+    ],
+    ctaTitle: 'Building a SaaS from Islamabad?',
+    ctaLead: 'Tell us the user and the job they hire the product to do. We will sketch version one.',
+  },
 ]
 
 export function getLandingServiceBySlug(slug: string): LandingService | undefined {
