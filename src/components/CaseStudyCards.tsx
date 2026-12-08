@@ -14,7 +14,7 @@ export function RelatedCaseStudies({ serviceSlug }: { serviceSlug: string }) {
       <div className="study-card-grid">
         {studies.map((study) => (
           <Link key={study.slug} to={ROUTES.caseStudy(study.slug)} className="study-card glass-panel">
-            <img src={study.cover} alt="" />
+            <img src={study.cover} alt={`${study.name}: ${study.headline}`} loading="lazy" decoding="async" />
             <div>
               <strong>{study.name}</strong>
               <span>{study.headline}</span>
@@ -32,7 +32,7 @@ export function CaseStudyCards() {
     <div className="study-card-grid">
       {CASE_STUDIES.map((study) => (
         <Link key={study.slug} to={ROUTES.caseStudy(study.slug)} className="study-card glass-panel">
-          <img src={study.cover} alt="" />
+          <img src={study.cover} alt={`${study.name}: ${study.headline}`} loading="lazy" decoding="async" />
           <div>
             <strong>{study.name}</strong>
             <span>{study.headline}</span>

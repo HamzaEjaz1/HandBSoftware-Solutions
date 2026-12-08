@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { ScrollManager } from './components/ScrollManager'
 import { MARKETS } from './data/markets'
 import { HomePage, SiteShell } from './pages/HomePage'
@@ -18,12 +18,10 @@ import {
   MarketIndustryPage,
   MarketServicePage,
 } from './pages/CoveragePages'
+import { NotFoundPage } from './pages/NotFoundPage'
 
-export default function App() {
+export function AppRoutes() {
   return (
-    <BrowserRouter>
-      <ScrollManager />
-      <SiteShell>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
@@ -49,8 +47,17 @@ export default function App() {
               />
             </Fragment>
           ))}
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
+  )
+}
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <ScrollManager />
+      <SiteShell>
+        <AppRoutes />
       </SiteShell>
     </BrowserRouter>
   )

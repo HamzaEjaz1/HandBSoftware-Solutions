@@ -206,7 +206,14 @@ export function Header() {
           <div className="container header-inner">
             <Link to={ROUTES.home} className="brand" aria-label="H&B Software Solutions home">
               <span className="brand-mark">
-                <img src="/logo.png" alt="" className="brand-logo" />
+                <img
+                  src="/logo.png"
+                  alt="H&B Software Solutions logo"
+                  className="brand-logo"
+                  loading="eager"
+                  decoding="async"
+                  fetchPriority="high"
+                />
               </span>
               <span className="brand-copy">
                 <span className="brand-text">H&amp;B</span>

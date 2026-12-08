@@ -1,0 +1,93 @@
+{
+  "path": "/industries/education/app-development",
+  "indexable": false,
+  "title": "App Development for Education | Remote | H&B",
+  "description": "App Development for education. Native & cross-platform mobile apps. Available remotely in the UAE, US, UK, GCC, and Australia. Call +923439024736.",
+  "eyebrow": "App Development · Education",
+  "headline": "App Development for Education",
+  "lead": "From concept to App Store, we build mobile applications that users love. Native iOS/Android or cross-platform React Native solutions tailored to your product goals and budget. For education teams, the work focuses on course sites, learning portals, admissions flows, and chat support for common questions.",
+  "sections": [
+    {
+      "heading": "Education focus",
+      "body": "Course sites, learning portals, admissions flows, and chat support for common questions."
+    },
+    {
+      "heading": "Included",
+      "body": "App wireframes & UI design. Production mobile application. Backend API (if required). Store listing assets & submission. Post-launch update support."
+    }
+  ],
+  "points": [
+    "iOS & Android native development",
+    "Cross-platform with React Native",
+    "Push notifications & offline mode",
+    "API integration & real-time features",
+    "App Store & Play Store submission",
+    "Analytics & crash reporting"
+  ],
+  "linksTitle": "This service in each market",
+  "links": [
+    {
+      "to": "/uae/app-development",
+      "label": "App Development · UAE",
+      "detail": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate."
+    },
+    {
+      "to": "/usa/app-development",
+      "label": "App Development · US",
+      "detail": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "to": "/uk/app-development",
+      "label": "App Development · UK",
+      "detail": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind."
+    },
+    {
+      "to": "/gcc/app-development",
+      "label": "App Development · GCC",
+      "detail": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "to": "/australia/app-development",
+      "label": "App Development · Australia",
+      "detail": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "to": "/remote/app-development",
+      "label": "App Development · Remote",
+      "detail": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is App Development offered remotely for education?",
+      "a": "Yes. Remote delivery is available for the UAE, the United States, the United Kingdom, the GCC, Australia, and other time zones we schedule with you."
+    },
+    {
+      "q": "What is included?",
+      "a": "App wireframes & UI design, Production mobile application, Backend API (if required), Store listing assets & submission, Post-launch update support."
+    },
+    {
+      "q": "How do we brief the team?",
+      "a": "Email handbsoftwaresolutions@gmail.com with your industry, market, and the outcome you want from app development."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/education",
+      "label": "Education"
+    },
+    {
+      "to": "/industries/education/app-development",
+      "label": "App Development"
+    }
+  ],
+  "updated": "2026-12-08"
+}

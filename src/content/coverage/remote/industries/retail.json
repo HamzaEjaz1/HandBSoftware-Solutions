@@ -1,0 +1,113 @@
+{
+  "path": "/remote/industries/retail",
+  "indexable": false,
+  "title": "Retail software in Remote | H&B",
+  "description": "Remote software for retail companies in Remote. Digital presence and tools for retailers that sell in-store, online, or both. H&B Software Solutions, Islamabad.",
+  "eyebrow": "Retail · Remote",
+  "headline": "Retail services in Remote",
+  "lead": "Digital presence and tools for retailers that sell in-store, online, or both. For Remote, Catalog sites, promotions, loyalty-ready customer records, and staff dashboards. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings.",
+  "sections": [
+    {
+      "heading": "Retail needs",
+      "body": "Catalog sites, promotions, loyalty-ready customer records, and staff dashboards."
+    },
+    {
+      "heading": "Remote delivery",
+      "body": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS: End-to-end product engineering, from architecture to deployment, built to scale globally.",
+    "AI Agents: Autonomous workflows that handle support, ops, and decision-making 24/7.",
+    "RAG Pipelines: Custom knowledge bases with retrieval-augmented generation for your domain data.",
+    "Web Development: Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA.",
+    "App Development: Native & cross-platform mobile apps.",
+    "Chatbots: Intelligent conversational AI for leads & support.",
+    "Digital Transformation: Modernize legacy systems with cloud, integration & automation.",
+    "UI/UX Design: Premium interfaces that convert.",
+    "Staff Augmentation: Extend your team with vetted engineers & designers.",
+    "Construction Tech: Estimation, BOQ & material takeoff for contractors worldwide."
+  ],
+  "linksTitle": "Every service for this industry",
+  "links": [
+    {
+      "to": "/industries/retail/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "AI Full-Stack SaaS for retail."
+    },
+    {
+      "to": "/industries/retail/ai-agents",
+      "label": "AI Agents",
+      "detail": "AI Agents for retail."
+    },
+    {
+      "to": "/industries/retail/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "RAG Pipelines for retail."
+    },
+    {
+      "to": "/industries/retail/web-development",
+      "label": "Web Development",
+      "detail": "Web Development for retail."
+    },
+    {
+      "to": "/industries/retail/app-development",
+      "label": "App Development",
+      "detail": "App Development for retail."
+    },
+    {
+      "to": "/industries/retail/chatbots",
+      "label": "Chatbots",
+      "detail": "Chatbots for retail."
+    },
+    {
+      "to": "/industries/retail/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Digital Transformation for retail."
+    },
+    {
+      "to": "/industries/retail/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "UI/UX Design for retail."
+    },
+    {
+      "to": "/industries/retail/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Staff Augmentation for retail."
+    },
+    {
+      "to": "/industries/retail/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Construction Tech for retail."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you serve retail companies in Remote?",
+      "a": "Yes. Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    },
+    {
+      "q": "Is the work remote?",
+      "a": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    },
+    {
+      "q": "Can we choose one service first?",
+      "a": "Yes. Most teams start with a website, an app, or one internal tool, then expand."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/remote",
+      "label": "Remote"
+    },
+    {
+      "to": "/remote/industries/retail",
+      "label": "Retail"
+    }
+  ],
+  "updated": "2026-12-08"
+}

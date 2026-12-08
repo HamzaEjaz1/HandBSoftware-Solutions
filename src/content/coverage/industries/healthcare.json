@@ -1,0 +1,109 @@
+{
+  "path": "/industries/healthcare",
+  "indexable": true,
+  "title": "Healthcare software services | H&B Software Solutions",
+  "description": "Digital tools for clinics, health brands, and care operations that need calm interfaces and careful data handling. Remote delivery for the UAE, US, UK, GCC.",
+  "eyebrow": "Healthcare",
+  "headline": "Software for Healthcare",
+  "lead": "Digital tools for clinics, health brands, and care operations that need calm interfaces and careful data handling. Booking sites, patient portals, internal tools, and assistants that stay within approved content.",
+  "sections": [
+    {
+      "heading": "Typical starting point",
+      "body": "Booking sites, patient portals, internal tools, and assistants that stay within approved content."
+    },
+    {
+      "heading": "Markets",
+      "body": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS",
+    "AI Agents",
+    "RAG Pipelines",
+    "Web Development",
+    "App Development",
+    "Chatbots",
+    "Digital Transformation",
+    "UI/UX Design",
+    "Staff Augmentation",
+    "Construction Tech"
+  ],
+  "linksTitle": "All services for Healthcare",
+  "links": [
+    {
+      "to": "/industries/healthcare/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+    },
+    {
+      "to": "/industries/healthcare/ai-agents",
+      "label": "AI Agents",
+      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+    },
+    {
+      "to": "/industries/healthcare/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+    },
+    {
+      "to": "/industries/healthcare/web-development",
+      "label": "Web Development",
+      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+    },
+    {
+      "to": "/industries/healthcare/app-development",
+      "label": "App Development",
+      "detail": "Native & cross-platform mobile apps."
+    },
+    {
+      "to": "/industries/healthcare/chatbots",
+      "label": "Chatbots",
+      "detail": "Intelligent conversational AI for leads & support."
+    },
+    {
+      "to": "/industries/healthcare/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Modernize legacy systems with cloud, integration & automation."
+    },
+    {
+      "to": "/industries/healthcare/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "Premium interfaces that convert."
+    },
+    {
+      "to": "/industries/healthcare/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Extend your team with vetted engineers & designers."
+    },
+    {
+      "to": "/industries/healthcare/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do healthcare teams usually need first?",
+      "a": "Booking sites, patient portals, internal tools, and assistants that stay within approved content."
+    },
+    {
+      "q": "Which countries do you cover?",
+      "a": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/healthcare",
+      "label": "Healthcare"
+    }
+  ],
+  "updated": "2026-12-08"
+}

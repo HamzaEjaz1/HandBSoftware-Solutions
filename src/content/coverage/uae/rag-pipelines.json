@@ -1,0 +1,104 @@
+{
+  "path": "/uae/rag-pipelines",
+  "indexable": false,
+  "title": "RAG Pipelines for UAE | Remote | H&B",
+  "description": "Remote RAG Pipelines for UAE. Custom knowledge bases with retrieval-augmented generation for your domain data. Delivered from D-12 Markaz, Islamabad.",
+  "eyebrow": "RAG Pipelines · UAE · Remote",
+  "headline": "RAG Pipelines for UAE",
+  "lead": "Turn your documents, manuals, and internal data into an intelligent knowledge system. Our RAG pipelines deliver accurate, context-aware answers grounded in your proprietary content. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+    },
+    {
+      "heading": "What you receive",
+      "body": "RAG architecture design. Ingestion pipeline for your data sources. Search & chat interface. Evaluation benchmarks & accuracy report. Maintenance & update guide."
+    }
+  ],
+  "points": [
+    "Document ingestion & chunking pipelines",
+    "Vector database setup & optimization",
+    "Hybrid search (semantic + keyword)",
+    "Citation & source traceability",
+    "Role-based access control",
+    "Continuous re-indexing & updates"
+  ],
+  "linksTitle": "RAG Pipelines across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/rag-pipelines",
+      "label": "Construction & Real Estate",
+      "detail": "RAG Pipelines for construction & real estate, available remotely in UAE."
+    },
+    {
+      "to": "/industries/ecommerce/rag-pipelines",
+      "label": "E-Commerce",
+      "detail": "RAG Pipelines for e-commerce, available remotely in UAE."
+    },
+    {
+      "to": "/industries/healthcare/rag-pipelines",
+      "label": "Healthcare",
+      "detail": "RAG Pipelines for healthcare, available remotely in UAE."
+    },
+    {
+      "to": "/industries/finance/rag-pipelines",
+      "label": "Finance & Professional Services",
+      "detail": "RAG Pipelines for finance & professional services, available remotely in UAE."
+    },
+    {
+      "to": "/industries/education/rag-pipelines",
+      "label": "Education",
+      "detail": "RAG Pipelines for education, available remotely in UAE."
+    },
+    {
+      "to": "/industries/logistics/rag-pipelines",
+      "label": "Logistics & Transportation",
+      "detail": "RAG Pipelines for logistics & transportation, available remotely in UAE."
+    },
+    {
+      "to": "/industries/retail/rag-pipelines",
+      "label": "Retail",
+      "detail": "RAG Pipelines for retail, available remotely in UAE."
+    },
+    {
+      "to": "/industries/startups/rag-pipelines",
+      "label": "Startups & Technology Companies",
+      "detail": "RAG Pipelines for startups & technology companies, available remotely in UAE."
+    },
+    {
+      "to": "/industries/smb/rag-pipelines",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "RAG Pipelines for small & medium-sized businesses, available remotely in UAE."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can UAE teams hire you for RAG Pipelines without a local office?",
+      "a": "Yes. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "RAG architecture design, Ingestion pipeline for your data sources, Search & chat interface, Evaluation benchmarks & accuracy report, Maintenance & update guide."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the UAE market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/uae",
+      "label": "UAE"
+    },
+    {
+      "to": "/uae/rag-pipelines",
+      "label": "RAG Pipelines"
+    }
+  ],
+  "updated": "2026-12-08"
+}

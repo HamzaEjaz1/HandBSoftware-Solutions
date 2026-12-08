@@ -1,0 +1,104 @@
+{
+  "path": "/usa/digital-transformation",
+  "indexable": false,
+  "title": "Digital Transformation for United States | Remote | H&B",
+  "description": "Remote Digital Transformation for United States. Modernize legacy systems with cloud, integration & automation. Delivered from D-12 Markaz, Islamabad.",
+  "eyebrow": "Digital Transformation · US · Remote",
+  "headline": "Digital Transformation for United States",
+  "lead": "We help businesses move from outdated processes to modern, automated, cloud-based operations. Strategy, technology selection, migration, and change management delivered end to end. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "heading": "What you receive",
+      "body": "Digital transformation roadmap. Modernized systems & integrations. Automation workflows. Migration documentation. Staff training sessions."
+    }
+  ],
+  "points": [
+    "Legacy system modernization",
+    "Cloud migration (AWS, Azure, GCP)",
+    "Process automation & workflow design",
+    "System integration & API development",
+    "Data migration & validation",
+    "Team training & change management"
+  ],
+  "linksTitle": "Digital Transformation across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/digital-transformation",
+      "label": "Construction & Real Estate",
+      "detail": "Digital Transformation for construction & real estate, available remotely in United States."
+    },
+    {
+      "to": "/industries/ecommerce/digital-transformation",
+      "label": "E-Commerce",
+      "detail": "Digital Transformation for e-commerce, available remotely in United States."
+    },
+    {
+      "to": "/industries/healthcare/digital-transformation",
+      "label": "Healthcare",
+      "detail": "Digital Transformation for healthcare, available remotely in United States."
+    },
+    {
+      "to": "/industries/finance/digital-transformation",
+      "label": "Finance & Professional Services",
+      "detail": "Digital Transformation for finance & professional services, available remotely in United States."
+    },
+    {
+      "to": "/industries/education/digital-transformation",
+      "label": "Education",
+      "detail": "Digital Transformation for education, available remotely in United States."
+    },
+    {
+      "to": "/industries/logistics/digital-transformation",
+      "label": "Logistics & Transportation",
+      "detail": "Digital Transformation for logistics & transportation, available remotely in United States."
+    },
+    {
+      "to": "/industries/retail/digital-transformation",
+      "label": "Retail",
+      "detail": "Digital Transformation for retail, available remotely in United States."
+    },
+    {
+      "to": "/industries/startups/digital-transformation",
+      "label": "Startups & Technology Companies",
+      "detail": "Digital Transformation for startups & technology companies, available remotely in United States."
+    },
+    {
+      "to": "/industries/smb/digital-transformation",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "Digital Transformation for small & medium-sized businesses, available remotely in United States."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can United States teams hire you for Digital Transformation without a local office?",
+      "a": "Yes. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "Digital transformation roadmap, Modernized systems & integrations, Automation workflows, Migration documentation, Staff training sessions."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United States market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/usa",
+      "label": "United States"
+    },
+    {
+      "to": "/usa/digital-transformation",
+      "label": "Digital Transformation"
+    }
+  ],
+  "updated": "2026-12-08"
+}

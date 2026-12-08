@@ -1,0 +1,104 @@
+{
+  "path": "/gcc/chatbots",
+  "indexable": false,
+  "title": "Chatbots for GCC | Remote | H&B",
+  "description": "Remote Chatbots for GCC. Intelligent conversational AI for leads & support. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "eyebrow": "Chatbots · GCC · Remote",
+  "headline": "Chatbots for GCC",
+  "lead": "Deploy smart chatbots on your website, WhatsApp, or social channels to capture leads, answer FAQs, and support customers around the clock without adding headcount. Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times."
+    },
+    {
+      "heading": "What you receive",
+      "body": "Conversation flow design. Trained chatbot deployment. Channel integrations (web, WhatsApp, etc.). Admin dashboard for monitoring. Training data & update guide."
+    }
+  ],
+  "points": [
+    "Website & WhatsApp chatbots",
+    "Lead qualification & CRM sync",
+    "FAQ automation & ticket routing",
+    "Multi-language support",
+    "Live agent handoff",
+    "Conversation analytics"
+  ],
+  "linksTitle": "Chatbots across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/chatbots",
+      "label": "Construction & Real Estate",
+      "detail": "Chatbots for construction & real estate, available remotely in GCC."
+    },
+    {
+      "to": "/industries/ecommerce/chatbots",
+      "label": "E-Commerce",
+      "detail": "Chatbots for e-commerce, available remotely in GCC."
+    },
+    {
+      "to": "/industries/healthcare/chatbots",
+      "label": "Healthcare",
+      "detail": "Chatbots for healthcare, available remotely in GCC."
+    },
+    {
+      "to": "/industries/finance/chatbots",
+      "label": "Finance & Professional Services",
+      "detail": "Chatbots for finance & professional services, available remotely in GCC."
+    },
+    {
+      "to": "/industries/education/chatbots",
+      "label": "Education",
+      "detail": "Chatbots for education, available remotely in GCC."
+    },
+    {
+      "to": "/industries/logistics/chatbots",
+      "label": "Logistics & Transportation",
+      "detail": "Chatbots for logistics & transportation, available remotely in GCC."
+    },
+    {
+      "to": "/industries/retail/chatbots",
+      "label": "Retail",
+      "detail": "Chatbots for retail, available remotely in GCC."
+    },
+    {
+      "to": "/industries/startups/chatbots",
+      "label": "Startups & Technology Companies",
+      "detail": "Chatbots for startups & technology companies, available remotely in GCC."
+    },
+    {
+      "to": "/industries/smb/chatbots",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "Chatbots for small & medium-sized businesses, available remotely in GCC."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can GCC teams hire you for Chatbots without a local office?",
+      "a": "Yes. Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "Conversation flow design, Trained chatbot deployment, Channel integrations (web, WhatsApp, etc.), Admin dashboard for monitoring, Training data & update guide."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the GCC market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/gcc",
+      "label": "GCC"
+    },
+    {
+      "to": "/gcc/chatbots",
+      "label": "Chatbots"
+    }
+  ],
+  "updated": "2026-12-08"
+}

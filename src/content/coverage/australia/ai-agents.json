@@ -1,0 +1,104 @@
+{
+  "path": "/australia/ai-agents",
+  "indexable": false,
+  "title": "AI Agents for Australia | Remote | H&B",
+  "description": "Remote AI Agents for Australia. Autonomous workflows that handle support, ops, and decision-making 24/7. Delivered from D-12 Markaz, Islamabad.",
+  "eyebrow": "AI Agents · Australia · Remote",
+  "headline": "AI Agents for Australia",
+  "lead": "Deploy intelligent AI agents that automate repetitive work, answer customer queries, process documents, and execute multi-step workflows. We build agents tailored to your business rules, tools, and data sources. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+    },
+    {
+      "heading": "What you receive",
+      "body": "Agent workflow blueprint. Trained & configured AI agents. Integration with your existing tools. Testing & quality assurance report. Operations playbook."
+    }
+  ],
+  "points": [
+    "Custom AI agent design & orchestration",
+    "CRM, ERP & tool integrations",
+    "Multi-channel deployment (web, WhatsApp, email)",
+    "Human-in-the-loop escalation",
+    "Performance monitoring & fine-tuning",
+    "Secure access to internal knowledge"
+  ],
+  "linksTitle": "AI Agents across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/ai-agents",
+      "label": "Construction & Real Estate",
+      "detail": "AI Agents for construction & real estate, available remotely in Australia."
+    },
+    {
+      "to": "/industries/ecommerce/ai-agents",
+      "label": "E-Commerce",
+      "detail": "AI Agents for e-commerce, available remotely in Australia."
+    },
+    {
+      "to": "/industries/healthcare/ai-agents",
+      "label": "Healthcare",
+      "detail": "AI Agents for healthcare, available remotely in Australia."
+    },
+    {
+      "to": "/industries/finance/ai-agents",
+      "label": "Finance & Professional Services",
+      "detail": "AI Agents for finance & professional services, available remotely in Australia."
+    },
+    {
+      "to": "/industries/education/ai-agents",
+      "label": "Education",
+      "detail": "AI Agents for education, available remotely in Australia."
+    },
+    {
+      "to": "/industries/logistics/ai-agents",
+      "label": "Logistics & Transportation",
+      "detail": "AI Agents for logistics & transportation, available remotely in Australia."
+    },
+    {
+      "to": "/industries/retail/ai-agents",
+      "label": "Retail",
+      "detail": "AI Agents for retail, available remotely in Australia."
+    },
+    {
+      "to": "/industries/startups/ai-agents",
+      "label": "Startups & Technology Companies",
+      "detail": "AI Agents for startups & technology companies, available remotely in Australia."
+    },
+    {
+      "to": "/industries/smb/ai-agents",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "AI Agents for small & medium-sized businesses, available remotely in Australia."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Australia teams hire you for AI Agents without a local office?",
+      "a": "Yes. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "Agent workflow blueprint, Trained & configured AI agents, Integration with your existing tools, Testing & quality assurance report, Operations playbook."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the Australia market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/australia",
+      "label": "Australia"
+    },
+    {
+      "to": "/australia/ai-agents",
+      "label": "AI Agents"
+    }
+  ],
+  "updated": "2026-12-08"
+}

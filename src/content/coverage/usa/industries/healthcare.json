@@ -1,0 +1,113 @@
+{
+  "path": "/usa/industries/healthcare",
+  "indexable": false,
+  "title": "Healthcare software in United States | H&B",
+  "description": "Remote software for healthcare companies in United States. Digital tools for clinics, health brands, and care operations that need calm interfaces and careful.",
+  "eyebrow": "Healthcare · United States",
+  "headline": "Healthcare services in United States",
+  "lead": "Digital tools for clinics, health brands, and care operations that need calm interfaces and careful data handling. For United States, Booking sites, patient portals, internal tools, and assistants that stay within approved content. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "sections": [
+    {
+      "heading": "Healthcare needs",
+      "body": "Booking sites, patient portals, internal tools, and assistants that stay within approved content."
+    },
+    {
+      "heading": "United States delivery",
+      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS: End-to-end product engineering, from architecture to deployment, built to scale globally.",
+    "AI Agents: Autonomous workflows that handle support, ops, and decision-making 24/7.",
+    "RAG Pipelines: Custom knowledge bases with retrieval-augmented generation for your domain data.",
+    "Web Development: Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA.",
+    "App Development: Native & cross-platform mobile apps.",
+    "Chatbots: Intelligent conversational AI for leads & support.",
+    "Digital Transformation: Modernize legacy systems with cloud, integration & automation.",
+    "UI/UX Design: Premium interfaces that convert.",
+    "Staff Augmentation: Extend your team with vetted engineers & designers.",
+    "Construction Tech: Estimation, BOQ & material takeoff for contractors worldwide."
+  ],
+  "linksTitle": "Every service for this industry",
+  "links": [
+    {
+      "to": "/industries/healthcare/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "AI Full-Stack SaaS for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/ai-agents",
+      "label": "AI Agents",
+      "detail": "AI Agents for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "RAG Pipelines for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/web-development",
+      "label": "Web Development",
+      "detail": "Web Development for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/app-development",
+      "label": "App Development",
+      "detail": "App Development for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/chatbots",
+      "label": "Chatbots",
+      "detail": "Chatbots for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Digital Transformation for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "UI/UX Design for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Staff Augmentation for healthcare."
+    },
+    {
+      "to": "/industries/healthcare/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Construction Tech for healthcare."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you serve healthcare companies in United States?",
+      "a": "Yes. Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "q": "Is the work remote?",
+      "a": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "q": "Can we choose one service first?",
+      "a": "Yes. Most teams start with a website, an app, or one internal tool, then expand."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/usa",
+      "label": "United States"
+    },
+    {
+      "to": "/usa/industries/healthcare",
+      "label": "Healthcare"
+    }
+  ],
+  "updated": "2026-12-08"
+}

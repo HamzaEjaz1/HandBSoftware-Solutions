@@ -1,0 +1,109 @@
+{
+  "path": "/industries/smb",
+  "indexable": true,
+  "title": "Small & Medium-Sized Businesses software services | H&B Software Solutions",
+  "description": "Practical websites and software for owner-led companies that need leads, operations, and a system they can run. Remote delivery for the UAE, US, UK, GCC.",
+  "eyebrow": "Small & Medium-Sized Businesses",
+  "headline": "Software for Small & Medium-Sized Businesses",
+  "lead": "Practical websites and software for owner-led companies that need leads, operations, and a system they can run. Business websites, simple CRMs, chat support, and tools that replace scattered spreadsheets.",
+  "sections": [
+    {
+      "heading": "Typical starting point",
+      "body": "Business websites, simple CRMs, chat support, and tools that replace scattered spreadsheets."
+    },
+    {
+      "heading": "Markets",
+      "body": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS",
+    "AI Agents",
+    "RAG Pipelines",
+    "Web Development",
+    "App Development",
+    "Chatbots",
+    "Digital Transformation",
+    "UI/UX Design",
+    "Staff Augmentation",
+    "Construction Tech"
+  ],
+  "linksTitle": "All services for Small & Medium-Sized Businesses",
+  "links": [
+    {
+      "to": "/industries/smb/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+    },
+    {
+      "to": "/industries/smb/ai-agents",
+      "label": "AI Agents",
+      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+    },
+    {
+      "to": "/industries/smb/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+    },
+    {
+      "to": "/industries/smb/web-development",
+      "label": "Web Development",
+      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+    },
+    {
+      "to": "/industries/smb/app-development",
+      "label": "App Development",
+      "detail": "Native & cross-platform mobile apps."
+    },
+    {
+      "to": "/industries/smb/chatbots",
+      "label": "Chatbots",
+      "detail": "Intelligent conversational AI for leads & support."
+    },
+    {
+      "to": "/industries/smb/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Modernize legacy systems with cloud, integration & automation."
+    },
+    {
+      "to": "/industries/smb/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "Premium interfaces that convert."
+    },
+    {
+      "to": "/industries/smb/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Extend your team with vetted engineers & designers."
+    },
+    {
+      "to": "/industries/smb/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do small & medium-sized businesses teams usually need first?",
+      "a": "Business websites, simple CRMs, chat support, and tools that replace scattered spreadsheets."
+    },
+    {
+      "q": "Which countries do you cover?",
+      "a": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/smb",
+      "label": "Small & Medium-Sized Businesses"
+    }
+  ],
+  "updated": "2026-12-08"
+}

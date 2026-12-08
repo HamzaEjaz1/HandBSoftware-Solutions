@@ -1,0 +1,93 @@
+{
+  "path": "/industries/education/staff-augmentation",
+  "indexable": false,
+  "title": "Staff Augmentation for Education | Remote | H&B",
+  "description": "Staff Augmentation for education. Extend your team with vetted engineers & designers. Available remotely in the UAE, US, UK, GCC, and Australia.",
+  "eyebrow": "Staff Augmentation · Education",
+  "headline": "Staff Augmentation for Education",
+  "lead": "Scale your team quickly with skilled developers, designers, QA engineers, and AI specialists who integrate seamlessly into your workflow and deliver from day one. For education teams, the work focuses on course sites, learning portals, admissions flows, and chat support for common questions.",
+  "sections": [
+    {
+      "heading": "Education focus",
+      "body": "Course sites, learning portals, admissions flows, and chat support for common questions."
+    },
+    {
+      "heading": "Included",
+      "body": "Candidate shortlist within 48 hours. Onboarded team member(s). Weekly progress reports. Replacement guarantee. Contract & compliance handled."
+    }
+  ],
+  "points": [
+    "Pre-vetted developers & designers",
+    "Flexible engagement (part-time to full-time)",
+    "Dedicated or shared resources",
+    "Agile integration with your team",
+    "Regular performance reviews",
+    "Easy scale-up or scale-down"
+  ],
+  "linksTitle": "This service in each market",
+  "links": [
+    {
+      "to": "/uae/staff-augmentation",
+      "label": "Staff Augmentation · UAE",
+      "detail": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate."
+    },
+    {
+      "to": "/usa/staff-augmentation",
+      "label": "Staff Augmentation · US",
+      "detail": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "to": "/uk/staff-augmentation",
+      "label": "Staff Augmentation · UK",
+      "detail": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind."
+    },
+    {
+      "to": "/gcc/staff-augmentation",
+      "label": "Staff Augmentation · GCC",
+      "detail": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "to": "/australia/staff-augmentation",
+      "label": "Staff Augmentation · Australia",
+      "detail": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "to": "/remote/staff-augmentation",
+      "label": "Staff Augmentation · Remote",
+      "detail": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Staff Augmentation offered remotely for education?",
+      "a": "Yes. Remote delivery is available for the UAE, the United States, the United Kingdom, the GCC, Australia, and other time zones we schedule with you."
+    },
+    {
+      "q": "What is included?",
+      "a": "Candidate shortlist within 48 hours, Onboarded team member(s), Weekly progress reports, Replacement guarantee, Contract & compliance handled."
+    },
+    {
+      "q": "How do we brief the team?",
+      "a": "Email handbsoftwaresolutions@gmail.com with your industry, market, and the outcome you want from staff augmentation."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/education",
+      "label": "Education"
+    },
+    {
+      "to": "/industries/education/staff-augmentation",
+      "label": "Staff Augmentation"
+    }
+  ],
+  "updated": "2026-12-08"
+}

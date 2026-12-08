@@ -7,7 +7,9 @@ import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
 import { BLOGS } from '../data/blogs'
 import { Seo } from '../components/Seo'
+import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
+import { breadcrumbJsonLd } from '../lib/jsonld'
 import '../components/BlogsSection.css'
 import '../components/BlogCover.css'
 import './BlogsPage.css'
@@ -20,16 +22,22 @@ export function BlogsPage() {
   return (
     <div className="blogs-page">
       <Seo
-        title="Blog | Software & AI Insights | H&B Software Solutions"
-        description="Software, AI, and product insights from H&B Software Solutions, based at Swiss Center, D-12 Markaz, Islamabad."
+        title="Blog | Software and AI insights | H&B Software Solutions"
+        description="Software, AI, and product notes from H&B Software Solutions, the team at Swiss Center, D-12 Markaz, Islamabad."
         path="/blogs"
-        jsonLd={{
-          '@context': 'https://schema.org',
-          '@type': 'Blog',
-          name: 'H&B Software Solutions Blog',
-          url: 'https://www.handbsoftwaresolutions.com/blogs',
-          publisher: { '@id': 'https://www.handbsoftwaresolutions.com/#business' },
-        }}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Blog',
+            name: 'H&B Software Solutions Blog',
+            url: absoluteUrl('/blogs'),
+            publisher: { '@id': `${SITE.url}/#business` },
+          },
+          breadcrumbJsonLd([
+            { name: 'Home', path: '/' },
+            { name: 'Blog', path: '/blogs' },
+          ]),
+        ]}
       />
       <SectionBackdrop variant="network" />
 

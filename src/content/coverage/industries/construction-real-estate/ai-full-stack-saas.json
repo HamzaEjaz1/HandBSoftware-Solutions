@@ -1,0 +1,93 @@
+{
+  "path": "/industries/construction-real-estate/ai-full-stack-saas",
+  "indexable": false,
+  "title": "AI Full-Stack SaaS for Construction & Real Estate | Remote | H&B",
+  "description": "AI Full-Stack SaaS for construction & real estate. End-to-end product engineering, from architecture to deployment, built to scale globally. Available remotely.",
+  "eyebrow": "AI Full-Stack SaaS · Construction & Real Estate",
+  "headline": "AI Full-Stack SaaS for Construction & Real Estate",
+  "lead": "We design and build production-ready SaaS platforms with AI at the core. From MVP to enterprise scale, our teams handle architecture, development, DevOps, and ongoing optimization so you can launch faster and grow with confidence. For construction & real estate teams, the work focuses on estimation tools, BOQ workflows, project portals, contractor websites, and client reporting.",
+  "sections": [
+    {
+      "heading": "Construction & Real Estate focus",
+      "body": "Estimation tools, BOQ workflows, project portals, contractor websites, and client reporting."
+    },
+    {
+      "heading": "Included",
+      "body": "Technical architecture document. Full-stack web application. Admin & customer portals. CI/CD pipeline & cloud deployment. Documentation & handover support."
+    }
+  ],
+  "points": [
+    "Multi-tenant SaaS architecture",
+    "AI-powered product features & APIs",
+    "Subscription billing & user management",
+    "Cloud-native deployment & auto-scaling",
+    "Analytics dashboards & admin panels",
+    "Security, compliance & performance tuning"
+  ],
+  "linksTitle": "This service in each market",
+  "links": [
+    {
+      "to": "/uae/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS · UAE",
+      "detail": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate."
+    },
+    {
+      "to": "/usa/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS · US",
+      "detail": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "to": "/uk/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS · UK",
+      "detail": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind."
+    },
+    {
+      "to": "/gcc/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS · GCC",
+      "detail": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "to": "/australia/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS · Australia",
+      "detail": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "to": "/remote/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS · Remote",
+      "detail": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is AI Full-Stack SaaS offered remotely for construction & real estate?",
+      "a": "Yes. Remote delivery is available for the UAE, the United States, the United Kingdom, the GCC, Australia, and other time zones we schedule with you."
+    },
+    {
+      "q": "What is included?",
+      "a": "Technical architecture document, Full-stack web application, Admin & customer portals, CI/CD pipeline & cloud deployment, Documentation & handover support."
+    },
+    {
+      "q": "How do we brief the team?",
+      "a": "Email handbsoftwaresolutions@gmail.com with your industry, market, and the outcome you want from ai full-stack saas."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/construction-real-estate",
+      "label": "Construction & Real Estate"
+    },
+    {
+      "to": "/industries/construction-real-estate/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS"
+    }
+  ],
+  "updated": "2026-12-08"
+}

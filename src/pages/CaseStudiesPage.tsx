@@ -4,6 +4,7 @@ import { CaseStudyCards } from '../components/CaseStudyCards'
 import { CaseStudyForm } from '../components/CaseStudyForm'
 import { SITE } from '../data/site'
 import { ROUTES } from '../lib/routes'
+import { breadcrumbJsonLd } from '../lib/jsonld'
 import './CaseStudies.css'
 
 export function CaseStudiesPage() {
@@ -11,8 +12,12 @@ export function CaseStudiesPage() {
     <article className="studies-page">
       <Seo
         title="Case Studies | Moonlight, Lumora, ROXCLUB, Sangtrash, Pyncode AI | H&B"
-        description="Case studies from H&B Software Solutions: Moonlight, Lumora, ROXCLUB, Sangtrash, and Pyncode AI. Book a free call for your app, website, or AI product."
+        description="Case studies from H&B Software Solutions: Moonlight, Lumora, ROXCLUB, Sangtrash, and Pyncode AI. Book a call for an app, website, or AI product."
         path="/case-studies"
+        jsonLd={breadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Case studies', path: '/case-studies' },
+        ])}
       />
       <div className="container">
         <p className="eyebrow">Case studies</p>

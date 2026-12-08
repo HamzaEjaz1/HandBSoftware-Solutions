@@ -1,0 +1,113 @@
+{
+  "path": "/australia/industries/logistics",
+  "indexable": false,
+  "title": "Logistics & Transportation software in Australia | H&B",
+  "description": "Remote software for logistics & transportation companies in Australia. Operations software for teams that move goods and need dispatch, tracking, and customer.",
+  "eyebrow": "Logistics & Transportation · Australia",
+  "headline": "Logistics & Transportation services in Australia",
+  "lead": "Operations software for teams that move goods and need dispatch, tracking, and customer updates in one place. For Australia, Dashboards, booking portals, status notifications, and internal tools for coordinators. Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap.",
+  "sections": [
+    {
+      "heading": "Logistics & Transportation needs",
+      "body": "Dashboards, booking portals, status notifications, and internal tools for coordinators."
+    },
+    {
+      "heading": "Australia delivery",
+      "body": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS: End-to-end product engineering, from architecture to deployment, built to scale globally.",
+    "AI Agents: Autonomous workflows that handle support, ops, and decision-making 24/7.",
+    "RAG Pipelines: Custom knowledge bases with retrieval-augmented generation for your domain data.",
+    "Web Development: Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA.",
+    "App Development: Native & cross-platform mobile apps.",
+    "Chatbots: Intelligent conversational AI for leads & support.",
+    "Digital Transformation: Modernize legacy systems with cloud, integration & automation.",
+    "UI/UX Design: Premium interfaces that convert.",
+    "Staff Augmentation: Extend your team with vetted engineers & designers.",
+    "Construction Tech: Estimation, BOQ & material takeoff for contractors worldwide."
+  ],
+  "linksTitle": "Every service for this industry",
+  "links": [
+    {
+      "to": "/industries/logistics/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "AI Full-Stack SaaS for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/ai-agents",
+      "label": "AI Agents",
+      "detail": "AI Agents for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "RAG Pipelines for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/web-development",
+      "label": "Web Development",
+      "detail": "Web Development for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/app-development",
+      "label": "App Development",
+      "detail": "App Development for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/chatbots",
+      "label": "Chatbots",
+      "detail": "Chatbots for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Digital Transformation for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "UI/UX Design for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Staff Augmentation for logistics & transportation."
+    },
+    {
+      "to": "/industries/logistics/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Construction Tech for logistics & transportation."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you serve logistics & transportation companies in Australia?",
+      "a": "Yes. Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "q": "Is the work remote?",
+      "a": "Delivery is remote from Islamabad, with calls placed for Australian morning or late-afternoon overlap."
+    },
+    {
+      "q": "Can we choose one service first?",
+      "a": "Yes. Most teams start with a website, an app, or one internal tool, then expand."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/australia",
+      "label": "Australia"
+    },
+    {
+      "to": "/australia/industries/logistics",
+      "label": "Logistics & Transportation"
+    }
+  ],
+  "updated": "2026-12-08"
+}

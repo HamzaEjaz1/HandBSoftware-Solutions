@@ -34,7 +34,13 @@ export function StudyGallery({ images }: { images: Shot[] }) {
             className="study-shot"
             onClick={() => setOpen(index)}
           >
-            <img src={image.src} alt={image.alt} />
+            <img
+              src={image.src}
+              alt={image.alt}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+              {...(index === 0 ? { fetchPriority: 'high' as const } : {})}
+            />
             <span>View</span>
           </button>
         ))}

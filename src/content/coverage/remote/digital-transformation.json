@@ -1,0 +1,104 @@
+{
+  "path": "/remote/digital-transformation",
+  "indexable": false,
+  "title": "Digital Transformation for Remote | Remote | H&B",
+  "description": "Remote Digital Transformation for Remote. Modernize legacy systems with cloud, integration & automation. Delivered from D-12 Markaz, Islamabad.",
+  "eyebrow": "Digital Transformation · Remote · Remote",
+  "headline": "Digital Transformation for Remote",
+  "lead": "We help businesses move from outdated processes to modern, automated, cloud-based operations. Strategy, technology selection, migration, and change management delivered end to end. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    },
+    {
+      "heading": "What you receive",
+      "body": "Digital transformation roadmap. Modernized systems & integrations. Automation workflows. Migration documentation. Staff training sessions."
+    }
+  ],
+  "points": [
+    "Legacy system modernization",
+    "Cloud migration (AWS, Azure, GCP)",
+    "Process automation & workflow design",
+    "System integration & API development",
+    "Data migration & validation",
+    "Team training & change management"
+  ],
+  "linksTitle": "Digital Transformation across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/digital-transformation",
+      "label": "Construction & Real Estate",
+      "detail": "Digital Transformation for construction & real estate, available remotely in Remote."
+    },
+    {
+      "to": "/industries/ecommerce/digital-transformation",
+      "label": "E-Commerce",
+      "detail": "Digital Transformation for e-commerce, available remotely in Remote."
+    },
+    {
+      "to": "/industries/healthcare/digital-transformation",
+      "label": "Healthcare",
+      "detail": "Digital Transformation for healthcare, available remotely in Remote."
+    },
+    {
+      "to": "/industries/finance/digital-transformation",
+      "label": "Finance & Professional Services",
+      "detail": "Digital Transformation for finance & professional services, available remotely in Remote."
+    },
+    {
+      "to": "/industries/education/digital-transformation",
+      "label": "Education",
+      "detail": "Digital Transformation for education, available remotely in Remote."
+    },
+    {
+      "to": "/industries/logistics/digital-transformation",
+      "label": "Logistics & Transportation",
+      "detail": "Digital Transformation for logistics & transportation, available remotely in Remote."
+    },
+    {
+      "to": "/industries/retail/digital-transformation",
+      "label": "Retail",
+      "detail": "Digital Transformation for retail, available remotely in Remote."
+    },
+    {
+      "to": "/industries/startups/digital-transformation",
+      "label": "Startups & Technology Companies",
+      "detail": "Digital Transformation for startups & technology companies, available remotely in Remote."
+    },
+    {
+      "to": "/industries/smb/digital-transformation",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "Digital Transformation for small & medium-sized businesses, available remotely in Remote."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Remote teams hire you for Digital Transformation without a local office?",
+      "a": "Yes. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "Digital transformation roadmap, Modernized systems & integrations, Automation workflows, Migration documentation, Staff training sessions."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the Remote market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/remote",
+      "label": "Remote"
+    },
+    {
+      "to": "/remote/digital-transformation",
+      "label": "Digital Transformation"
+    }
+  ],
+  "updated": "2026-12-08"
+}

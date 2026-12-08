@@ -1,0 +1,109 @@
+{
+  "path": "/industries/finance",
+  "indexable": true,
+  "title": "Finance & Professional Services software services | H&B Software Solutions",
+  "description": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices. Remote delivery for the UAE, US, UK, GCC, Australia, and.",
+  "eyebrow": "Finance & Professional Services",
+  "headline": "Software for Finance & Professional Services",
+  "lead": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices. Service sites, client portals, document workflows, and CRM that matches how partners sell.",
+  "sections": [
+    {
+      "heading": "Typical starting point",
+      "body": "Service sites, client portals, document workflows, and CRM that matches how partners sell."
+    },
+    {
+      "heading": "Markets",
+      "body": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS",
+    "AI Agents",
+    "RAG Pipelines",
+    "Web Development",
+    "App Development",
+    "Chatbots",
+    "Digital Transformation",
+    "UI/UX Design",
+    "Staff Augmentation",
+    "Construction Tech"
+  ],
+  "linksTitle": "All services for Finance & Professional Services",
+  "links": [
+    {
+      "to": "/industries/finance/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+    },
+    {
+      "to": "/industries/finance/ai-agents",
+      "label": "AI Agents",
+      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+    },
+    {
+      "to": "/industries/finance/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+    },
+    {
+      "to": "/industries/finance/web-development",
+      "label": "Web Development",
+      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+    },
+    {
+      "to": "/industries/finance/app-development",
+      "label": "App Development",
+      "detail": "Native & cross-platform mobile apps."
+    },
+    {
+      "to": "/industries/finance/chatbots",
+      "label": "Chatbots",
+      "detail": "Intelligent conversational AI for leads & support."
+    },
+    {
+      "to": "/industries/finance/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Modernize legacy systems with cloud, integration & automation."
+    },
+    {
+      "to": "/industries/finance/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "Premium interfaces that convert."
+    },
+    {
+      "to": "/industries/finance/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Extend your team with vetted engineers & designers."
+    },
+    {
+      "to": "/industries/finance/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do finance & professional services teams usually need first?",
+      "a": "Service sites, client portals, document workflows, and CRM that matches how partners sell."
+    },
+    {
+      "q": "Which countries do you cover?",
+      "a": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/finance",
+      "label": "Finance & Professional Services"
+    }
+  ],
+  "updated": "2026-12-08"
+}

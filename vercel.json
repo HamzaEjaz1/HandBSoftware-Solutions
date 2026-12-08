@@ -1,3 +1,43 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "trailingSlash": false,
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.handbsoftwaresolutions.com" }],
+      "destination": "https://handbsoftwaresolutions.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.handbsoftwaresolutions.com" }],
+      "destination": "https://handbsoftwaresolutions.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-software-company-islamabad",
+      "destination": "/services/software-development-islamabad",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-mobile-app-company-islamabad",
+      "destination": "/services/mobile-app-development-islamabad",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-web-development-company-islamabad",
+      "destination": "/services/web-development-islamabad",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-ai-company-islamabad",
+      "destination": "/services/ai-automation-islamabad",
+      "permanent": true
+    },
+    {
+      "source": "/services/best-ecommerce-company-islamabad",
+      "destination": "/services/ecommerce-development-islamabad",
+      "permanent": true
+    }
+  ]
 }

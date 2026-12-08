@@ -19,11 +19,13 @@ import { Reveal } from '../components/Reveal'
 import { MagneticButton } from '../components/MagneticButton'
 import { ServiceGraphic } from '../components/ServiceGraphics'
 import { getLandingServiceBySlug } from '../data/landingServices'
+import { redirectTarget } from '../data/redirects'
 import { getServiceBySlug, SERVICES } from '../data/services'
 import { RelatedCaseStudies } from '../components/CaseStudyCards'
 import { Seo } from '../components/Seo'
 import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
+import { NotFoundPage } from './NotFoundPage'
 import { LandingServicePage } from './LandingServicePage'
 import './ServiceDetailPage.css'
 
@@ -44,17 +46,22 @@ export function ServiceDetailPage() {
   const { slug } = useParams<{ slug: string }>()
   const landing = slug ? getLandingServiceBySlug(slug) : undefined
   const service = slug ? getServiceBySlug(slug) : undefined
+  const redirected = redirectTarget(slug)
 
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [slug])
+
+  if (redirected) {
+    return <Navigate to={ROUTES.service(redirected)} replace />
+  }
 
   if (landing) {
     return <LandingServicePage service={landing} />
   }
 
   if (!service) {
-    return <Navigate to="/" replace />
+    return <NotFoundPage />
   }
 
   const Icon = ICONS[service.id] ?? Code2

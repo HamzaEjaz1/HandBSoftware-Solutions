@@ -24,7 +24,7 @@ export function BlogImage({ src, alt, loading = 'lazy', className = '' }: Props)
   return (
     <img
       src={src}
-      alt=""
+      alt={alt}
       loading={loading}
       decoding="async"
       referrerPolicy="no-referrer"

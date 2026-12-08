@@ -1,0 +1,104 @@
+{
+  "path": "/uk/web-development",
+  "indexable": false,
+  "title": "Web Development for United Kingdom | Remote | H&B",
+  "description": "Remote Web Development for United Kingdom. Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA. Delivered from D-12 Markaz.",
+  "eyebrow": "Web Development · UK · Remote",
+  "headline": "Web Development for United Kingdom",
+  "lead": "We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+    },
+    {
+      "heading": "What you receive",
+      "body": "UI/UX design mockups. Fully responsive website. CMS setup & content migration. SEO configuration. Launch support & training."
+    }
+  ],
+  "points": [
+    "Responsive, mobile-first design",
+    "SEO & Core Web Vitals optimization",
+    "CMS integration (WordPress, headless CMS)",
+    "E-commerce & payment gateways",
+    "Analytics & conversion tracking",
+    "Security hardening & SSL"
+  ],
+  "linksTitle": "Web Development across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/web-development",
+      "label": "Construction & Real Estate",
+      "detail": "Web Development for construction & real estate, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/ecommerce/web-development",
+      "label": "E-Commerce",
+      "detail": "Web Development for e-commerce, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/healthcare/web-development",
+      "label": "Healthcare",
+      "detail": "Web Development for healthcare, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/finance/web-development",
+      "label": "Finance & Professional Services",
+      "detail": "Web Development for finance & professional services, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/education/web-development",
+      "label": "Education",
+      "detail": "Web Development for education, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/logistics/web-development",
+      "label": "Logistics & Transportation",
+      "detail": "Web Development for logistics & transportation, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/retail/web-development",
+      "label": "Retail",
+      "detail": "Web Development for retail, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/startups/web-development",
+      "label": "Startups & Technology Companies",
+      "detail": "Web Development for startups & technology companies, available remotely in United Kingdom."
+    },
+    {
+      "to": "/industries/smb/web-development",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "Web Development for small & medium-sized businesses, available remotely in United Kingdom."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can United Kingdom teams hire you for Web Development without a local office?",
+      "a": "Yes. Work is delivered remotely from Islamabad, with collaboration windows that match UK business hours."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "UI/UX design mockups, Fully responsive website, CMS setup & content migration, SEO configuration, Launch support & training."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United Kingdom market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/uk",
+      "label": "United Kingdom"
+    },
+    {
+      "to": "/uk/web-development",
+      "label": "Web Development"
+    }
+  ],
+  "updated": "2026-12-08"
+}

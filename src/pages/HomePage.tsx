@@ -19,9 +19,19 @@ import { BookCallBar } from '../components/BookCallBar'
 import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
 import { Seo } from '../components/Seo'
 import { HOME_SEO, SITE, absoluteUrl } from '../data/site'
+import { professionalServiceJsonLd } from '../lib/jsonld'
 import { ROUTES } from '../lib/routes'
 
 const homeJsonLd = [
+  professionalServiceJsonLd(),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE.url}/#website`,
+    url: absoluteUrl('/'),
+    name: SITE.name,
+    publisher: { '@id': `${SITE.url}/#business` },
+  },
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -50,7 +60,6 @@ export function HomePage() {
       <Seo
         title={HOME_SEO.title}
         description={HOME_SEO.description}
-        keywords={HOME_SEO.keywords}
         path="/"
         jsonLd={homeJsonLd}
       />

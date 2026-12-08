@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react'
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -15,8 +15,9 @@ import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
 import { BLOGS, getBlogBySlug, type BlogComment } from '../data/blogs'
 import { Seo } from '../components/Seo'
-import { absoluteUrl } from '../data/site'
+import { absoluteUrl, SITE } from '../data/site'
 import { ROUTES } from '../lib/routes'
+import { NotFoundPage } from './NotFoundPage'
 import '../components/BlogCover.css'
 import './BlogDetailPage.css'
 
@@ -46,7 +47,7 @@ export function BlogDetailPage() {
   }, [post])
 
   if (!post) {
-    return <Navigate to={ROUTES.blogs} replace />
+    return <NotFoundPage />
   }
 
   const related = BLOGS.filter((b) => b.id !== post.id).slice(0, 3)
@@ -94,7 +95,7 @@ export function BlogDetailPage() {
             description: post.excerpt,
             datePublished,
             author: { '@type': 'Person', name: post.author },
-            publisher: { '@id': 'https://www.handbsoftwaresolutions.com/#business' },
+            publisher: { '@id': `${SITE.url}/#business` },
             mainEntityOfPage: absoluteUrl(path),
             url: absoluteUrl(path),
             keywords: post.tags.join(', '),

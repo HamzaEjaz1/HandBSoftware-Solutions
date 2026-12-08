@@ -2,10 +2,11 @@ import { Careers } from '../components/Careers'
 import { Seo } from '../components/Seo'
 import { JOBS, CAREERS_EMAIL, CAREERS_LOCATION } from '../data/jobs'
 import { SITE, absoluteUrl } from '../data/site'
+import { breadcrumbJsonLd } from '../lib/jsonld'
 
 const title = 'Careers at H&B Software Solutions | Onsite D-12 Markaz Islamabad'
 const description =
-  'Hiring interns and experienced staff onsite at D-12 Markaz, Islamabad. Business development, full stack, mobile, UI/UX, AI, Flutter, and senior design roles. Send your resume to handbsoftwaresolutions@gmail.com.'
+  'Onsite jobs at H&B in D-12 Markaz, Islamabad. Internships and experienced roles in development, design, AI, and Flutter. Email your resume to us.'
 
 export function CareersPage() {
   return (
@@ -14,11 +15,12 @@ export function CareersPage() {
         title={title}
         description={description}
         path="/careers"
-        jsonLd={{
-          '@context': 'https://schema.org',
-          '@type': 'ItemList',
-          name: title,
-          itemListElement: JOBS.map((job, index) => ({
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            name: title,
+            itemListElement: JOBS.map((job, index) => ({
             '@type': 'ListItem',
             position: index + 1,
             item: {
@@ -44,7 +46,12 @@ export function CareersPage() {
               url: absoluteUrl('/careers'),
             },
           })),
-        }}
+          },
+          breadcrumbJsonLd([
+            { name: 'Home', path: '/' },
+            { name: 'Careers', path: '/careers' },
+          ]),
+        ]}
       />
       <Careers variant="page" />
     </>

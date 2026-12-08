@@ -55,18 +55,18 @@ export const CASE_STUDIES: CaseStudy[] = [
       'H&B turned our idea into a polished app in weeks. The design feels calm and premium, and subscriptions worked from day one.',
     quoteBy: 'Founder, Pyncode AI',
     cta: "Building a wellness or AI app? Book a free call and we'll map your first milestone.",
-    cover: '/case-studies/moonlight-hero.png',
+    cover: '/case-studies/moonlight-hero.webp',
     images: [
       {
-        src: '/case-studies/moonlight-home.jpg',
+        src: '/case-studies/moonlight-home.webp',
         alt: 'Moonlight home screen with daily manifestation stories and intentions',
       },
       {
-        src: '/case-studies/moonlight-read.jpg',
+        src: '/case-studies/moonlight-read.webp',
         alt: 'Moonlight story reader with a villa affirmation and photo',
       },
       {
-        src: '/case-studies/moonlight-listen.jpg',
+        src: '/case-studies/moonlight-listen.webp',
         alt: 'Moonlight audio player for an immersive evening story',
       },
     ],
@@ -115,22 +115,22 @@ export const CASE_STUDIES: CaseStudy[] = [
       'They understood exactly what our users needed. Lumora launched on time, and our store reviews say it all.',
     quoteBy: 'Product Lead, Pyncode AI',
     cta: 'Have a similar app in mind? Book a free call and get a clear plan and estimate.',
-    cover: '/case-studies/lumora-hero.jpg',
+    cover: '/case-studies/lumora-hero.webp',
     images: [
       {
-        src: '/case-studies/lumora-hero.jpg',
+        src: '/case-studies/lumora-hero.webp',
         alt: 'Lumora app screens for personal voice stories, frequencies, and Daylift on iOS and Android',
       },
       {
-        src: '/case-studies/lumora-features.png',
+        src: '/case-studies/lumora-features.webp',
         alt: 'Four Lumora features: stories in your own voice, five life categories, frequencies and Daylift, and Manifest Today',
       },
       {
-        src: '/case-studies/lumora-wish.jpg',
+        src: '/case-studies/lumora-wish.webp',
         alt: 'Lumora Manifest Today turning a written wish into a story played back in the user’s voice',
       },
       {
-        src: '/case-studies/lumora-split.jpg',
+        src: '/case-studies/lumora-split.webp',
         alt: 'Lumora product layout with voice recording, story playback, and the Daylift library',
       },
     ],
@@ -179,14 +179,14 @@ export const CASE_STUDIES: CaseStudy[] = [
       'The Arena changed everything. Our athletes keep coming back to race, and H&B built it exactly as we imagined.',
     quoteBy: 'Founder, ROXCLUB',
     cta: "Building a fitness or sports app? Book a free call and we'll show you how to launch and keep people engaged.",
-    cover: '/case-studies/roxclub-screens.png',
+    cover: '/case-studies/roxclub-screens.webp',
     images: [
       {
-        src: '/case-studies/roxclub-screens.png',
+        src: '/case-studies/roxclub-screens.webp',
         alt: 'ROXCLUB app screens from onboarding through the athlete avatar',
       },
       {
-        src: '/case-studies/roxclub-avatar.png',
+        src: '/case-studies/roxclub-avatar.webp',
         alt: 'ROXCLUB avatar builder and athlete ready screen',
       },
     ],
@@ -235,10 +235,10 @@ export const CASE_STUDIES: CaseStudy[] = [
       'We now add products and blog posts ourselves in minutes. Sales from Google have grown every month.',
     quoteBy: 'Owner, Sangtrash',
     cta: "Want an online store you can run yourself? Book a free call and we'll plan it with you.",
-    cover: '/case-studies/sangtrash.png',
+    cover: '/case-studies/sangtrash.webp',
     images: [
       {
-        src: '/case-studies/sangtrash.png',
+        src: '/case-studies/sangtrash.webp',
         alt: 'Sangtrash gemstone store homepage with product cards and checkout features',
       },
     ],
@@ -284,18 +284,18 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: 'Full site', label: 'Hero through pricing, proof, and contact' },
     ],
     cta: 'Building an AI product for a real business workflow? Book a free call and we will map the first milestone.',
-    cover: '/case-studies/pyncode-saas.png',
+    cover: '/case-studies/pyncode-saas.webp',
     images: [
       {
-        src: '/case-studies/pyncode-saas.png',
+        src: '/case-studies/pyncode-saas.webp',
         alt: 'Pyncode AI reservation dashboard with voice and WhatsApp booking',
       },
       {
-        src: '/case-studies/pyncode-landing.png',
+        src: '/case-studies/pyncode-landing.webp',
         alt: 'Pyncode AI landing page mockups built to turn visitors into leads',
       },
       {
-        src: '/case-studies/pyncode-sections.png',
+        src: '/case-studies/pyncode-sections.webp',
         alt: 'Every section of the Pyncode AI website, from hero to footer',
       },
     ],

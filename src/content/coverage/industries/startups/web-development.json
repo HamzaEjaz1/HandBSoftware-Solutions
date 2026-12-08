@@ -1,0 +1,93 @@
+{
+  "path": "/industries/startups/web-development",
+  "indexable": false,
+  "title": "Web Development for Startups & Technology Companies | Remote | H&B",
+  "description": "Web Development for startups & technology companies. Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA. Available remotely in.",
+  "eyebrow": "Web Development · Startups & Technology Companies",
+  "headline": "Web Development for Startups & Technology Companies",
+  "lead": "We build modern websites that load fast, rank well, and convert visitors into customers—website development for business in Islamabad, Dubai, UAE, Qatar, Saudi Arabia, and the USA. From corporate sites to complex web applications, every project is engineered for performance and growth. For startups & technology companies teams, the work focuses on saaS builds, mobile apps, AI features, and design systems that can grow past the first launch.",
+  "sections": [
+    {
+      "heading": "Startups & Technology Companies focus",
+      "body": "SaaS builds, mobile apps, AI features, and design systems that can grow past the first launch."
+    },
+    {
+      "heading": "Included",
+      "body": "UI/UX design mockups. Fully responsive website. CMS setup & content migration. SEO configuration. Launch support & training."
+    }
+  ],
+  "points": [
+    "Responsive, mobile-first design",
+    "SEO & Core Web Vitals optimization",
+    "CMS integration (WordPress, headless CMS)",
+    "E-commerce & payment gateways",
+    "Analytics & conversion tracking",
+    "Security hardening & SSL"
+  ],
+  "linksTitle": "This service in each market",
+  "links": [
+    {
+      "to": "/uae/web-development",
+      "label": "Web Development · UAE",
+      "detail": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate."
+    },
+    {
+      "to": "/usa/web-development",
+      "label": "Web Development · US",
+      "detail": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "to": "/uk/web-development",
+      "label": "Web Development · UK",
+      "detail": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind."
+    },
+    {
+      "to": "/gcc/web-development",
+      "label": "Web Development · GCC",
+      "detail": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "to": "/australia/web-development",
+      "label": "Web Development · Australia",
+      "detail": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "to": "/remote/web-development",
+      "label": "Web Development · Remote",
+      "detail": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Web Development offered remotely for startups & technology companies?",
+      "a": "Yes. Remote delivery is available for the UAE, the United States, the United Kingdom, the GCC, Australia, and other time zones we schedule with you."
+    },
+    {
+      "q": "What is included?",
+      "a": "UI/UX design mockups, Fully responsive website, CMS setup & content migration, SEO configuration, Launch support & training."
+    },
+    {
+      "q": "How do we brief the team?",
+      "a": "Email handbsoftwaresolutions@gmail.com with your industry, market, and the outcome you want from web development."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/startups",
+      "label": "Startups & Technology Companies"
+    },
+    {
+      "to": "/industries/startups/web-development",
+      "label": "Web Development"
+    }
+  ],
+  "updated": "2026-12-08"
+}

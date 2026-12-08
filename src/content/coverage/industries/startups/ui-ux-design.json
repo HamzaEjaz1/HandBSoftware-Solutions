@@ -1,0 +1,93 @@
+{
+  "path": "/industries/startups/ui-ux-design",
+  "indexable": false,
+  "title": "UI/UX Design for Startups & Technology Companies | Remote | H&B",
+  "description": "UI/UX Design for startups & technology companies. Premium interfaces that convert. Available remotely in the UAE, US, UK, GCC, and Australia.",
+  "eyebrow": "UI/UX Design · Startups & Technology Companies",
+  "headline": "UI/UX Design for Startups & Technology Companies",
+  "lead": "User-centered design that balances aesthetics with usability. We create wireframes, prototypes, and production-ready design systems that make your product intuitive and memorable. For startups & technology companies teams, the work focuses on saaS builds, mobile apps, AI features, and design systems that can grow past the first launch.",
+  "sections": [
+    {
+      "heading": "Startups & Technology Companies focus",
+      "body": "SaaS builds, mobile apps, AI features, and design systems that can grow past the first launch."
+    },
+    {
+      "heading": "Included",
+      "body": "Research summary & user personas. Wireframes & clickable prototype. High-fidelity UI designs. Design system & component library. Figma files with dev specs."
+    }
+  ],
+  "points": [
+    "User research & persona development",
+    "Wireframing & interactive prototypes",
+    "Visual design & design systems",
+    "Usability testing & iteration",
+    "Mobile & web responsive layouts",
+    "Developer-ready Figma handoff"
+  ],
+  "linksTitle": "This service in each market",
+  "links": [
+    {
+      "to": "/uae/ui-ux-design",
+      "label": "UI/UX Design · UAE",
+      "detail": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate."
+    },
+    {
+      "to": "/usa/ui-ux-design",
+      "label": "UI/UX Design · US",
+      "detail": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "to": "/uk/ui-ux-design",
+      "label": "UI/UX Design · UK",
+      "detail": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind."
+    },
+    {
+      "to": "/gcc/ui-ux-design",
+      "label": "UI/UX Design · GCC",
+      "detail": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "to": "/australia/ui-ux-design",
+      "label": "UI/UX Design · Australia",
+      "detail": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "to": "/remote/ui-ux-design",
+      "label": "UI/UX Design · Remote",
+      "detail": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is UI/UX Design offered remotely for startups & technology companies?",
+      "a": "Yes. Remote delivery is available for the UAE, the United States, the United Kingdom, the GCC, Australia, and other time zones we schedule with you."
+    },
+    {
+      "q": "What is included?",
+      "a": "Research summary & user personas, Wireframes & clickable prototype, High-fidelity UI designs, Design system & component library, Figma files with dev specs."
+    },
+    {
+      "q": "How do we brief the team?",
+      "a": "Email handbsoftwaresolutions@gmail.com with your industry, market, and the outcome you want from ui/ux design."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/startups",
+      "label": "Startups & Technology Companies"
+    },
+    {
+      "to": "/industries/startups/ui-ux-design",
+      "label": "UI/UX Design"
+    }
+  ],
+  "updated": "2026-12-08"
+}

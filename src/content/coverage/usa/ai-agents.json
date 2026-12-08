@@ -1,0 +1,104 @@
+{
+  "path": "/usa/ai-agents",
+  "indexable": false,
+  "title": "AI Agents for United States | Remote | H&B",
+  "description": "Remote AI Agents for United States. Autonomous workflows that handle support, ops, and decision-making 24/7. Delivered from D-12 Markaz, Islamabad.",
+  "eyebrow": "AI Agents · US · Remote",
+  "headline": "AI Agents for United States",
+  "lead": "Deploy intelligent AI agents that automate repetitive work, answer customer queries, process documents, and execute multi-step workflows. We build agents tailored to your business rules, tools, and data sources. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "heading": "What you receive",
+      "body": "Agent workflow blueprint. Trained & configured AI agents. Integration with your existing tools. Testing & quality assurance report. Operations playbook."
+    }
+  ],
+  "points": [
+    "Custom AI agent design & orchestration",
+    "CRM, ERP & tool integrations",
+    "Multi-channel deployment (web, WhatsApp, email)",
+    "Human-in-the-loop escalation",
+    "Performance monitoring & fine-tuning",
+    "Secure access to internal knowledge"
+  ],
+  "linksTitle": "AI Agents across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/ai-agents",
+      "label": "Construction & Real Estate",
+      "detail": "AI Agents for construction & real estate, available remotely in United States."
+    },
+    {
+      "to": "/industries/ecommerce/ai-agents",
+      "label": "E-Commerce",
+      "detail": "AI Agents for e-commerce, available remotely in United States."
+    },
+    {
+      "to": "/industries/healthcare/ai-agents",
+      "label": "Healthcare",
+      "detail": "AI Agents for healthcare, available remotely in United States."
+    },
+    {
+      "to": "/industries/finance/ai-agents",
+      "label": "Finance & Professional Services",
+      "detail": "AI Agents for finance & professional services, available remotely in United States."
+    },
+    {
+      "to": "/industries/education/ai-agents",
+      "label": "Education",
+      "detail": "AI Agents for education, available remotely in United States."
+    },
+    {
+      "to": "/industries/logistics/ai-agents",
+      "label": "Logistics & Transportation",
+      "detail": "AI Agents for logistics & transportation, available remotely in United States."
+    },
+    {
+      "to": "/industries/retail/ai-agents",
+      "label": "Retail",
+      "detail": "AI Agents for retail, available remotely in United States."
+    },
+    {
+      "to": "/industries/startups/ai-agents",
+      "label": "Startups & Technology Companies",
+      "detail": "AI Agents for startups & technology companies, available remotely in United States."
+    },
+    {
+      "to": "/industries/smb/ai-agents",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "AI Agents for small & medium-sized businesses, available remotely in United States."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can United States teams hire you for AI Agents without a local office?",
+      "a": "Yes. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "Agent workflow blueprint, Trained & configured AI agents, Integration with your existing tools, Testing & quality assurance report, Operations playbook."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United States market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/usa",
+      "label": "United States"
+    },
+    {
+      "to": "/usa/ai-agents",
+      "label": "AI Agents"
+    }
+  ],
+  "updated": "2026-12-08"
+}

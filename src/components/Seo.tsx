@@ -1,5 +1,6 @@
-import { useEffect } from 'react'
-import { absoluteUrl } from '../data/site'
+import type { ReactNode } from 'react'
+import { SITE, absoluteUrl } from '../data/site'
+import { clampMetaDescription } from '../lib/meta'
 
 type JsonLd = Record<string, unknown>
 
@@ -7,70 +8,45 @@ type SeoProps = {
   title: string
   description: string
   path?: string
-  keywords?: string
   type?: 'website' | 'article'
   jsonLd?: JsonLd | JsonLd[]
-}
-
-function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
-  const selector = `meta[${attr}="${key}"]`
-  let el = document.head.querySelector(selector)
-  if (!el) {
-    el = document.createElement('meta')
-    el.setAttribute(attr, key)
-    document.head.appendChild(el)
-  }
-  el.setAttribute('content', content)
-}
-
-function upsertCanonical(href: string) {
-  let el = document.head.querySelector('link[rel="canonical"]')
-  if (!el) {
-    el = document.createElement('link')
-    el.setAttribute('rel', 'canonical')
-    document.head.appendChild(el)
-  }
-  el.setAttribute('href', href)
+  indexable?: boolean
+  canonical?: boolean
+  children?: ReactNode
 }
 
 export function Seo({
   title,
   description,
   path = '/',
-  keywords,
   type = 'website',
   jsonLd,
+  indexable = true,
+  canonical = true,
 }: SeoProps) {
-  const json = jsonLd ? JSON.stringify(jsonLd) : ''
+  const url = absoluteUrl(path)
+  const meta = clampMetaDescription(description)
+  const blocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
+  const json = JSON.stringify(blocks).replace(/</g, '\\u003c')
 
-  useEffect(() => {
-    const url = absoluteUrl(path)
-    document.title = title
-    upsertMeta('name', 'description', description)
-    if (keywords) upsertMeta('name', 'keywords', keywords)
-    upsertMeta('property', 'og:title', title)
-    upsertMeta('property', 'og:description', description)
-    upsertMeta('property', 'og:url', url)
-    upsertMeta('property', 'og:type', type === 'article' ? 'article' : 'website')
-    upsertMeta('name', 'twitter:title', title)
-    upsertMeta('name', 'twitter:description', description)
-    upsertCanonical(url)
-
-    const existing = document.getElementById('route-jsonld')
-    existing?.remove()
-
-    if (!json) return
-
-    const script = document.createElement('script')
-    script.id = 'route-jsonld'
-    script.type = 'application/ld+json'
-    script.text = json
-    document.head.appendChild(script)
-
-    return () => {
-      script.remove()
-    }
-  }, [title, description, path, keywords, type, json])
-
-  return null
+  return (
+    <>
+      <title>{title}</title>
+      <meta name="description" content={meta} />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={meta} />
+      <meta property="og:url" content={url} />
+      <meta property="og:type" content={type === 'article' ? 'article' : 'website'} />
+      <meta property="og:image" content={SITE.logo} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={title} />
+      <meta name="twitter:description" content={meta} />
+      <meta name="twitter:image" content={SITE.logo} />
+      {canonical ? <link rel="canonical" href={url} /> : null}
+      <meta name="robots" content={indexable ? 'index,follow' : 'noindex,follow'} />
+      {blocks.length > 0 ? (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
+      ) : null}
+    </>
+  )
 }

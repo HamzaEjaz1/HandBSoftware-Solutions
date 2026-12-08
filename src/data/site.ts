@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://www.handbsoftwaresolutions.com'
+export const SITE_URL = 'https://handbsoftwaresolutions.com'
 
 export const SITE = {
   name: 'H&B Software Solutions',
@@ -10,8 +10,8 @@ export const SITE = {
   logo: `${SITE_URL}/logo.png`,
   locale: 'en_PK',
   address: {
-    line: 'Office number 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan',
-    street: 'Office number 256, 2nd Floor, Swiss Center, D-12 Markaz',
+    line: 'Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan',
+    street: 'Office 256, 2nd Floor, Swiss Center, D-12 Markaz',
     locality: 'Islamabad',
     region: 'Islamabad Capital Territory',
     postalCode: '44000',
@@ -31,9 +31,7 @@ export const SITE = {
 export const HOME_SEO = {
   title: 'Software Company in D-12 Markaz, Islamabad & Rawalpindi | H&B',
   description:
-    'H&B Software Solutions builds websites, apps, and AI software from Office number 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad. Serving businesses across Islamabad and Rawalpindi.',
-  keywords:
-    'software company D-12 Markaz, software company Islamabad, software company Rawalpindi, web development Islamabad, web development Rawalpindi, website development D-12 Markaz, app development Islamabad, AI automation Islamabad, IT company Swiss Center D-12, H&B Software Solutions',
+    'H&B Software Solutions builds websites, apps, and AI from Office 256, Swiss Center, D-12 Markaz, Islamabad, for local and remote clients.',
 } as const
 
 export const SOCIAL_LINKS = [

@@ -1,16 +1,18 @@
-import { Link, Navigate, useParams } from 'react-router-dom'
+import { Link, useParams } from 'react-router-dom'
 import { Seo } from '../components/Seo'
 import { StudyGallery } from '../components/StudyGallery'
 import { CaseStudyForm } from '../components/CaseStudyForm'
 import { getCaseStudy, CASE_STUDIES } from '../data/caseStudies'
-import { SITE } from '../data/site'
+import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
+import { breadcrumbJsonLd } from '../lib/jsonld'
+import { NotFoundPage } from './NotFoundPage'
 import './CaseStudies.css'
 
 export function CaseStudyPage() {
   const { slug } = useParams<{ slug: string }>()
   const study = getCaseStudy(slug)
-  if (!study) return <Navigate to="/case-studies" replace />
+  if (!study) return <NotFoundPage />
 
   const path = `/case-studies/${study.slug}`
   const others = CASE_STUDIES.filter((item) => item.slug !== study.slug)
@@ -22,16 +24,23 @@ export function CaseStudyPage() {
         description={study.summary}
         path={path}
         type="article"
-        jsonLd={{
-          '@context': 'https://schema.org',
-          '@type': 'Article',
-          headline: `${study.name}: ${study.headline}`,
-          description: study.summary,
-          image: `${SITE.url}${study.cover}`,
-          author: { '@id': `${SITE.url}/#business` },
-          publisher: { '@id': `${SITE.url}/#business` },
-          mainEntityOfPage: `${SITE.url}${path}`,
-        }}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: `${study.name}: ${study.headline}`,
+            description: study.summary,
+            image: `${SITE.url}${study.cover}`,
+            author: { '@id': `${SITE.url}/#business` },
+            publisher: { '@id': `${SITE.url}/#business` },
+            mainEntityOfPage: absoluteUrl(path),
+          },
+          breadcrumbJsonLd([
+            { name: 'Home', path: '/' },
+            { name: 'Case studies', path: '/case-studies' },
+            { name: study.name, path },
+          ]),
+        ]}
       />
       <div className="container">
         <p className="study-crumbs">
@@ -136,7 +145,7 @@ export function CaseStudyPage() {
           <div className="study-card-grid">
             {others.map((item) => (
               <Link key={item.slug} to={ROUTES.caseStudy(item.slug)} className="study-card glass-panel">
-                <img src={item.cover} alt="" />
+                <img src={item.cover} alt={`${item.name}: ${item.headline}`} loading="lazy" decoding="async" />
                 <div>
                   <strong>{item.name}</strong>
                   <span>{item.headline}</span>

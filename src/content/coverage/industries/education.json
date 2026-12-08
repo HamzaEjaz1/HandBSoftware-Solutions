@@ -1,0 +1,109 @@
+{
+  "path": "/industries/education",
+  "indexable": true,
+  "title": "Education software services | H&B Software Solutions",
+  "description": "Platforms for institutes, trainers, and education companies that need enrollment, content, and student communication. Remote delivery for the UAE, US, UK, GCC.",
+  "eyebrow": "Education",
+  "headline": "Software for Education",
+  "lead": "Platforms for institutes, trainers, and education companies that need enrollment, content, and student communication. Course sites, learning portals, admissions flows, and chat support for common questions.",
+  "sections": [
+    {
+      "heading": "Typical starting point",
+      "body": "Course sites, learning portals, admissions flows, and chat support for common questions."
+    },
+    {
+      "heading": "Markets",
+      "body": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS",
+    "AI Agents",
+    "RAG Pipelines",
+    "Web Development",
+    "App Development",
+    "Chatbots",
+    "Digital Transformation",
+    "UI/UX Design",
+    "Staff Augmentation",
+    "Construction Tech"
+  ],
+  "linksTitle": "All services for Education",
+  "links": [
+    {
+      "to": "/industries/education/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+    },
+    {
+      "to": "/industries/education/ai-agents",
+      "label": "AI Agents",
+      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+    },
+    {
+      "to": "/industries/education/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+    },
+    {
+      "to": "/industries/education/web-development",
+      "label": "Web Development",
+      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+    },
+    {
+      "to": "/industries/education/app-development",
+      "label": "App Development",
+      "detail": "Native & cross-platform mobile apps."
+    },
+    {
+      "to": "/industries/education/chatbots",
+      "label": "Chatbots",
+      "detail": "Intelligent conversational AI for leads & support."
+    },
+    {
+      "to": "/industries/education/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Modernize legacy systems with cloud, integration & automation."
+    },
+    {
+      "to": "/industries/education/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "Premium interfaces that convert."
+    },
+    {
+      "to": "/industries/education/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Extend your team with vetted engineers & designers."
+    },
+    {
+      "to": "/industries/education/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do education teams usually need first?",
+      "a": "Course sites, learning portals, admissions flows, and chat support for common questions."
+    },
+    {
+      "q": "Which countries do you cover?",
+      "a": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/education",
+      "label": "Education"
+    }
+  ],
+  "updated": "2026-12-08"
+}

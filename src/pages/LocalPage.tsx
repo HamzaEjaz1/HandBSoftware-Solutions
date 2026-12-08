@@ -1,10 +1,10 @@
 import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
 import { Seo } from '../components/Seo'
-import { HOME_SEO, SITE, absoluteUrl } from '../data/site'
+import { SITE, absoluteUrl } from '../data/site'
 
 const title = 'Software Company in D-12 Markaz Islamabad & Rawalpindi | H&B'
 const description =
-  'Visit H&B Software Solutions at Office number 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad. Web, app, and AI development for Islamabad and Rawalpindi.'
+  'Visit H&B Software Solutions at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad. Websites, apps, and AI for Islamabad and Rawalpindi companies.'
 
 const jsonLd = [
   {
@@ -57,7 +57,6 @@ export function LocalPage() {
       <Seo
         title={title}
         description={description}
-        keywords={HOME_SEO.keywords}
         path={SITE.localPath}
         jsonLd={jsonLd}
       />

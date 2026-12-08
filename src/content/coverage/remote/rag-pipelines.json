@@ -1,0 +1,104 @@
+{
+  "path": "/remote/rag-pipelines",
+  "indexable": false,
+  "title": "RAG Pipelines for Remote | Remote | H&B",
+  "description": "Remote RAG Pipelines for Remote. Custom knowledge bases with retrieval-augmented generation for your domain data. Delivered from D-12 Markaz, Islamabad.",
+  "eyebrow": "RAG Pipelines · Remote · Remote",
+  "headline": "RAG Pipelines for Remote",
+  "lead": "Turn your documents, manuals, and internal data into an intelligent knowledge system. Our RAG pipelines deliver accurate, context-aware answers grounded in your proprietary content. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    },
+    {
+      "heading": "What you receive",
+      "body": "RAG architecture design. Ingestion pipeline for your data sources. Search & chat interface. Evaluation benchmarks & accuracy report. Maintenance & update guide."
+    }
+  ],
+  "points": [
+    "Document ingestion & chunking pipelines",
+    "Vector database setup & optimization",
+    "Hybrid search (semantic + keyword)",
+    "Citation & source traceability",
+    "Role-based access control",
+    "Continuous re-indexing & updates"
+  ],
+  "linksTitle": "RAG Pipelines across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/rag-pipelines",
+      "label": "Construction & Real Estate",
+      "detail": "RAG Pipelines for construction & real estate, available remotely in Remote."
+    },
+    {
+      "to": "/industries/ecommerce/rag-pipelines",
+      "label": "E-Commerce",
+      "detail": "RAG Pipelines for e-commerce, available remotely in Remote."
+    },
+    {
+      "to": "/industries/healthcare/rag-pipelines",
+      "label": "Healthcare",
+      "detail": "RAG Pipelines for healthcare, available remotely in Remote."
+    },
+    {
+      "to": "/industries/finance/rag-pipelines",
+      "label": "Finance & Professional Services",
+      "detail": "RAG Pipelines for finance & professional services, available remotely in Remote."
+    },
+    {
+      "to": "/industries/education/rag-pipelines",
+      "label": "Education",
+      "detail": "RAG Pipelines for education, available remotely in Remote."
+    },
+    {
+      "to": "/industries/logistics/rag-pipelines",
+      "label": "Logistics & Transportation",
+      "detail": "RAG Pipelines for logistics & transportation, available remotely in Remote."
+    },
+    {
+      "to": "/industries/retail/rag-pipelines",
+      "label": "Retail",
+      "detail": "RAG Pipelines for retail, available remotely in Remote."
+    },
+    {
+      "to": "/industries/startups/rag-pipelines",
+      "label": "Startups & Technology Companies",
+      "detail": "RAG Pipelines for startups & technology companies, available remotely in Remote."
+    },
+    {
+      "to": "/industries/smb/rag-pipelines",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "RAG Pipelines for small & medium-sized businesses, available remotely in Remote."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Remote teams hire you for RAG Pipelines without a local office?",
+      "a": "Yes. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "RAG architecture design, Ingestion pipeline for your data sources, Search & chat interface, Evaluation benchmarks & accuracy report, Maintenance & update guide."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the Remote market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/remote",
+      "label": "Remote"
+    },
+    {
+      "to": "/remote/rag-pipelines",
+      "label": "RAG Pipelines"
+    }
+  ],
+  "updated": "2026-12-08"
+}

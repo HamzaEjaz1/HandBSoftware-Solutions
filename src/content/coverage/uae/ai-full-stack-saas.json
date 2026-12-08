@@ -1,0 +1,104 @@
+{
+  "path": "/uae/ai-full-stack-saas",
+  "indexable": false,
+  "title": "AI Full-Stack SaaS for UAE | Remote | H&B",
+  "description": "Remote AI Full-Stack SaaS for UAE. End-to-end product engineering, from architecture to deployment, built to scale globally. Delivered from D-12 Markaz.",
+  "eyebrow": "AI Full-Stack SaaS · UAE · Remote",
+  "headline": "AI Full-Stack SaaS for UAE",
+  "lead": "We design and build production-ready SaaS platforms with AI at the core. From MVP to enterprise scale, our teams handle architecture, development, DevOps, and ongoing optimization so you can launch faster and grow with confidence. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+    },
+    {
+      "heading": "What you receive",
+      "body": "Technical architecture document. Full-stack web application. Admin & customer portals. CI/CD pipeline & cloud deployment. Documentation & handover support."
+    }
+  ],
+  "points": [
+    "Multi-tenant SaaS architecture",
+    "AI-powered product features & APIs",
+    "Subscription billing & user management",
+    "Cloud-native deployment & auto-scaling",
+    "Analytics dashboards & admin panels",
+    "Security, compliance & performance tuning"
+  ],
+  "linksTitle": "AI Full-Stack SaaS across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/ai-full-stack-saas",
+      "label": "Construction & Real Estate",
+      "detail": "AI Full-Stack SaaS for construction & real estate, available remotely in UAE."
+    },
+    {
+      "to": "/industries/ecommerce/ai-full-stack-saas",
+      "label": "E-Commerce",
+      "detail": "AI Full-Stack SaaS for e-commerce, available remotely in UAE."
+    },
+    {
+      "to": "/industries/healthcare/ai-full-stack-saas",
+      "label": "Healthcare",
+      "detail": "AI Full-Stack SaaS for healthcare, available remotely in UAE."
+    },
+    {
+      "to": "/industries/finance/ai-full-stack-saas",
+      "label": "Finance & Professional Services",
+      "detail": "AI Full-Stack SaaS for finance & professional services, available remotely in UAE."
+    },
+    {
+      "to": "/industries/education/ai-full-stack-saas",
+      "label": "Education",
+      "detail": "AI Full-Stack SaaS for education, available remotely in UAE."
+    },
+    {
+      "to": "/industries/logistics/ai-full-stack-saas",
+      "label": "Logistics & Transportation",
+      "detail": "AI Full-Stack SaaS for logistics & transportation, available remotely in UAE."
+    },
+    {
+      "to": "/industries/retail/ai-full-stack-saas",
+      "label": "Retail",
+      "detail": "AI Full-Stack SaaS for retail, available remotely in UAE."
+    },
+    {
+      "to": "/industries/startups/ai-full-stack-saas",
+      "label": "Startups & Technology Companies",
+      "detail": "AI Full-Stack SaaS for startups & technology companies, available remotely in UAE."
+    },
+    {
+      "to": "/industries/smb/ai-full-stack-saas",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "AI Full-Stack SaaS for small & medium-sized businesses, available remotely in UAE."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can UAE teams hire you for AI Full-Stack SaaS without a local office?",
+      "a": "Yes. Projects run remotely from our D-12 Markaz office, with calls that overlap UAE morning and afternoon hours."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "Technical architecture document, Full-stack web application, Admin & customer portals, CI/CD pipeline & cloud deployment, Documentation & handover support."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the UAE market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/uae",
+      "label": "UAE"
+    },
+    {
+      "to": "/uae/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS"
+    }
+  ],
+  "updated": "2026-12-08"
+}

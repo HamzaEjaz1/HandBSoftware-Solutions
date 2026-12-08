@@ -1,0 +1,95 @@
+{
+  "path": "/industries",
+  "indexable": true,
+  "title": "Software services by industry | H&B Software Solutions",
+  "description": "Remote software, websites, apps, and AI for construction, ecommerce, healthcare, finance, education, logistics, retail, startups, and small businesses.",
+  "eyebrow": "Industries",
+  "headline": "All services, for every industry we serve",
+  "lead": "Each industry has its own page, and each service has a page inside that industry. Delivery is remote from our D-12 Markaz office, including for the UAE, the US, the UK, the GCC, and Australia.",
+  "sections": [
+    {
+      "heading": "Where the work is delivered",
+      "body": "Remote from Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. The same services are offered to the UAE, the United States, the United Kingdom, the GCC, and Australia."
+    }
+  ],
+  "points": [
+    "Construction & Real Estate: Estimation tools, BOQ workflows, project portals, contractor websites, and client reporting.",
+    "E-Commerce: Storefronts, product search, payments, inventory views, and support automation.",
+    "Healthcare: Booking sites, patient portals, internal tools, and assistants that stay within approved content.",
+    "Finance & Professional Services: Service sites, client portals, document workflows, and CRM that matches how partners sell.",
+    "Education: Course sites, learning portals, admissions flows, and chat support for common questions.",
+    "Logistics & Transportation: Dashboards, booking portals, status notifications, and internal tools for coordinators.",
+    "Retail: Catalog sites, promotions, loyalty-ready customer records, and staff dashboards.",
+    "Startups & Technology Companies: SaaS builds, mobile apps, AI features, and design systems that can grow past the first launch.",
+    "Small & Medium-Sized Businesses: Business websites, simple CRMs, chat support, and tools that replace scattered spreadsheets."
+  ],
+  "linksTitle": "Industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate",
+      "label": "Construction & Real Estate",
+      "detail": "Software for contractors, developers, and property teams that live in drawings, estimates, and site updates."
+    },
+    {
+      "to": "/industries/ecommerce",
+      "label": "E-Commerce",
+      "detail": "Stores and commerce platforms that need fast pages, clear catalogs, and checkout that actually completes."
+    },
+    {
+      "to": "/industries/healthcare",
+      "label": "Healthcare",
+      "detail": "Digital tools for clinics, health brands, and care operations that need calm interfaces and careful data handling."
+    },
+    {
+      "to": "/industries/finance",
+      "label": "Finance & Professional Services",
+      "detail": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices."
+    },
+    {
+      "to": "/industries/education",
+      "label": "Education",
+      "detail": "Platforms for institutes, trainers, and education companies that need enrollment, content, and student communication."
+    },
+    {
+      "to": "/industries/logistics",
+      "label": "Logistics & Transportation",
+      "detail": "Operations software for teams that move goods and need dispatch, tracking, and customer updates in one place."
+    },
+    {
+      "to": "/industries/retail",
+      "label": "Retail",
+      "detail": "Digital presence and tools for retailers that sell in-store, online, or both."
+    },
+    {
+      "to": "/industries/startups",
+      "label": "Startups & Technology Companies",
+      "detail": "Product engineering for founders who need an MVP, a sharper product, or a team that can ship the next release."
+    },
+    {
+      "to": "/industries/smb",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "Practical websites and software for owner-led companies that need leads, operations, and a system they can run."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are industry pages only for Pakistan?",
+      "a": "No. The same services are offered remotely to the UAE, the United States, the United Kingdom, the GCC, and Australia."
+    },
+    {
+      "q": "Where do we meet if we are in Islamabad?",
+      "a": "Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan"
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    }
+  ],
+  "updated": "2026-12-08"
+}

@@ -9,6 +9,8 @@ export function About() {
             src="/logo.png"
             alt="H&B Software Solutions"
             className="about-logo"
+            loading="lazy"
+            decoding="async"
           />
         </div>
 

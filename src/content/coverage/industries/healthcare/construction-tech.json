@@ -1,0 +1,93 @@
+{
+  "path": "/industries/healthcare/construction-tech",
+  "indexable": false,
+  "title": "Construction Tech for Healthcare | Remote | H&B",
+  "description": "Construction Tech for healthcare. Estimation, BOQ & material takeoff for contractors worldwide. Available remotely in the UAE, US, UK, GCC, and Australia.",
+  "eyebrow": "Construction Tech · Healthcare",
+  "headline": "Construction Tech for Healthcare",
+  "lead": "Professional construction estimation and quantity surveying for contractors, builders, developers, and project owners. Accurate BOQs, material takeoffs, and cost estimates you can trust. For healthcare teams, the work focuses on booking sites, patient portals, internal tools, and assistants that stay within approved content.",
+  "sections": [
+    {
+      "heading": "Healthcare focus",
+      "body": "Booking sites, patient portals, internal tools, and assistants that stay within approved content."
+    },
+    {
+      "heading": "Included",
+      "body": "Detailed cost estimate report. Trade-wise BOQ document. Material quantity schedules. Excel/PDF formatted outputs. Revision support during tender."
+    }
+  ],
+  "points": [
+    "Construction cost estimation",
+    "Bill of Quantities (BOQ) preparation",
+    "Material takeoff from drawings",
+    "Tender & bid support",
+    "Trade-wise quantity breakdowns",
+    "Budget analysis & cost review"
+  ],
+  "linksTitle": "This service in each market",
+  "links": [
+    {
+      "to": "/uae/construction-tech",
+      "label": "Construction Tech · UAE",
+      "detail": "Remote software delivery for companies in Dubai, Abu Dhabi, Sharjah, and the wider UAE. We plan around Gulf business hours and build websites, apps, and AI systems that fit how UAE teams sell and operate."
+    },
+    {
+      "to": "/usa/construction-tech",
+      "label": "Construction Tech · US",
+      "detail": "Remote product engineering for US startups and established companies. We build SaaS, websites, mobile apps, and AI workflows with written updates that suit US time zones."
+    },
+    {
+      "to": "/uk/construction-tech",
+      "label": "Construction Tech · UK",
+      "detail": "Remote software services for businesses across England, Scotland, Wales, and Northern Ireland. We design and build products with UK audiences, privacy expectations, and working hours in mind."
+    },
+    {
+      "to": "/gcc/construction-tech",
+      "label": "Construction Tech · GCC",
+      "detail": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "to": "/australia/construction-tech",
+      "label": "Construction Tech · Australia",
+      "detail": "Remote software, websites, apps, and construction technology for Australian businesses. We support Sydney, Melbourne, Brisbane, Perth, and teams that need estimation, web, and product engineering without a local hire."
+    },
+    {
+      "to": "/remote/construction-tech",
+      "label": "Construction Tech · Remote",
+      "detail": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Construction Tech offered remotely for healthcare?",
+      "a": "Yes. Remote delivery is available for the UAE, the United States, the United Kingdom, the GCC, Australia, and other time zones we schedule with you."
+    },
+    {
+      "q": "What is included?",
+      "a": "Detailed cost estimate report, Trade-wise BOQ document, Material quantity schedules, Excel/PDF formatted outputs, Revision support during tender."
+    },
+    {
+      "q": "How do we brief the team?",
+      "a": "Email handbsoftwaresolutions@gmail.com with your industry, market, and the outcome you want from construction tech."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/industries",
+      "label": "Industries"
+    },
+    {
+      "to": "/industries/healthcare",
+      "label": "Healthcare"
+    },
+    {
+      "to": "/industries/healthcare/construction-tech",
+      "label": "Construction Tech"
+    }
+  ],
+  "updated": "2026-12-08"
+}

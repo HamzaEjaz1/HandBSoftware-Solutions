@@ -1,0 +1,154 @@
+{
+  "path": "/remote",
+  "indexable": true,
+  "title": "Software services for Remote | Remote from Islamabad | H&B",
+  "description": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without.",
+  "eyebrow": "Remote delivery · Worldwide",
+  "headline": "Software services for Remote",
+  "lead": "Every H&B service is available as a remote engagement. You get the same Islamabad engineering team, shared project tracking, and scheduled calls, without needing an on-site visit. Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings.",
+  "sections": [
+    {
+      "heading": "How Remote projects run",
+      "body": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings."
+    },
+    {
+      "heading": "Hours",
+      "body": "Scheduled to your time zone"
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS",
+    "AI Agents",
+    "RAG Pipelines",
+    "Web Development",
+    "App Development",
+    "Chatbots",
+    "Digital Transformation",
+    "UI/UX Design",
+    "Staff Augmentation",
+    "Construction Tech"
+  ],
+  "linksTitle": "All services and industries for Remote",
+  "links": [
+    {
+      "to": "/remote/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+    },
+    {
+      "to": "/remote/ai-agents",
+      "label": "AI Agents",
+      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+    },
+    {
+      "to": "/remote/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+    },
+    {
+      "to": "/remote/web-development",
+      "label": "Web Development",
+      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+    },
+    {
+      "to": "/remote/app-development",
+      "label": "App Development",
+      "detail": "Native & cross-platform mobile apps."
+    },
+    {
+      "to": "/remote/chatbots",
+      "label": "Chatbots",
+      "detail": "Intelligent conversational AI for leads & support."
+    },
+    {
+      "to": "/remote/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Modernize legacy systems with cloud, integration & automation."
+    },
+    {
+      "to": "/remote/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "Premium interfaces that convert."
+    },
+    {
+      "to": "/remote/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Extend your team with vetted engineers & designers."
+    },
+    {
+      "to": "/remote/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+    },
+    {
+      "to": "/remote/industries/construction-real-estate",
+      "label": "Construction & Real Estate · Remote",
+      "detail": "Software for contractors, developers, and property teams that live in drawings, estimates, and site updates."
+    },
+    {
+      "to": "/remote/industries/ecommerce",
+      "label": "E-Commerce · Remote",
+      "detail": "Stores and commerce platforms that need fast pages, clear catalogs, and checkout that actually completes."
+    },
+    {
+      "to": "/remote/industries/healthcare",
+      "label": "Healthcare · Remote",
+      "detail": "Digital tools for clinics, health brands, and care operations that need calm interfaces and careful data handling."
+    },
+    {
+      "to": "/remote/industries/finance",
+      "label": "Finance & Professional Services · Remote",
+      "detail": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices."
+    },
+    {
+      "to": "/remote/industries/education",
+      "label": "Education · Remote",
+      "detail": "Platforms for institutes, trainers, and education companies that need enrollment, content, and student communication."
+    },
+    {
+      "to": "/remote/industries/logistics",
+      "label": "Logistics & Transportation · Remote",
+      "detail": "Operations software for teams that move goods and need dispatch, tracking, and customer updates in one place."
+    },
+    {
+      "to": "/remote/industries/retail",
+      "label": "Retail · Remote",
+      "detail": "Digital presence and tools for retailers that sell in-store, online, or both."
+    },
+    {
+      "to": "/remote/industries/startups",
+      "label": "Startups & Technology Companies · Remote",
+      "detail": "Product engineering for founders who need an MVP, a sharper product, or a team that can ship the next release."
+    },
+    {
+      "to": "/remote/industries/smb",
+      "label": "Small & Medium-Sized Businesses · Remote",
+      "detail": "Practical websites and software for owner-led companies that need leads, operations, and a system they can run."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you work with Remote clients remotely?",
+      "a": "Remote clients work with us by video, chat, and shared boards. The office at Swiss Center, D-12 Markaz remains available for Islamabad and Rawalpindi meetings. Scheduled to your time zone."
+    },
+    {
+      "q": "Which services are available?",
+      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+    },
+    {
+      "q": "Where is the team based?",
+      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. Remote work is delivered remotely."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/remote",
+      "label": "Remote"
+    }
+  ],
+  "updated": "2026-12-08"
+}

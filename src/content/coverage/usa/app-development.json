@@ -1,0 +1,104 @@
+{
+  "path": "/usa/app-development",
+  "indexable": false,
+  "title": "App Development for United States | Remote | H&B",
+  "description": "Remote App Development for United States. Native & cross-platform mobile apps. Delivered from D-12 Markaz, Islamabad. Team based at D-12 Markaz, Islamabad.",
+  "eyebrow": "App Development · US · Remote",
+  "headline": "App Development for United States",
+  "lead": "From concept to App Store, we build mobile applications that users love. Native iOS/Android or cross-platform React Native solutions tailored to your product goals and budget. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap.",
+  "sections": [
+    {
+      "heading": "Delivery",
+      "body": "Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "heading": "What you receive",
+      "body": "App wireframes & UI design. Production mobile application. Backend API (if required). Store listing assets & submission. Post-launch update support."
+    }
+  ],
+  "points": [
+    "iOS & Android native development",
+    "Cross-platform with React Native",
+    "Push notifications & offline mode",
+    "API integration & real-time features",
+    "App Store & Play Store submission",
+    "Analytics & crash reporting"
+  ],
+  "linksTitle": "App Development across industries",
+  "links": [
+    {
+      "to": "/industries/construction-real-estate/app-development",
+      "label": "Construction & Real Estate",
+      "detail": "App Development for construction & real estate, available remotely in United States."
+    },
+    {
+      "to": "/industries/ecommerce/app-development",
+      "label": "E-Commerce",
+      "detail": "App Development for e-commerce, available remotely in United States."
+    },
+    {
+      "to": "/industries/healthcare/app-development",
+      "label": "Healthcare",
+      "detail": "App Development for healthcare, available remotely in United States."
+    },
+    {
+      "to": "/industries/finance/app-development",
+      "label": "Finance & Professional Services",
+      "detail": "App Development for finance & professional services, available remotely in United States."
+    },
+    {
+      "to": "/industries/education/app-development",
+      "label": "Education",
+      "detail": "App Development for education, available remotely in United States."
+    },
+    {
+      "to": "/industries/logistics/app-development",
+      "label": "Logistics & Transportation",
+      "detail": "App Development for logistics & transportation, available remotely in United States."
+    },
+    {
+      "to": "/industries/retail/app-development",
+      "label": "Retail",
+      "detail": "App Development for retail, available remotely in United States."
+    },
+    {
+      "to": "/industries/startups/app-development",
+      "label": "Startups & Technology Companies",
+      "detail": "App Development for startups & technology companies, available remotely in United States."
+    },
+    {
+      "to": "/industries/smb/app-development",
+      "label": "Small & Medium-Sized Businesses",
+      "detail": "App Development for small & medium-sized businesses, available remotely in United States."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can United States teams hire you for App Development without a local office?",
+      "a": "Yes. Delivery is fully remote. Standups and reviews are scheduled for US East or West Coast overlap."
+    },
+    {
+      "q": "What do we receive?",
+      "a": "App wireframes & UI design, Production mobile application, Backend API (if required), Store listing assets & submission, Post-launch update support."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Email handbsoftwaresolutions@gmail.com or use the contact form. Share the United States market, timeline, and what the product needs to do."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/usa",
+      "label": "United States"
+    },
+    {
+      "to": "/usa/app-development",
+      "label": "App Development"
+    }
+  ],
+  "updated": "2026-12-08"
+}

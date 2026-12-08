@@ -104,7 +104,7 @@ export function Footer() {
       <div className="container footer-grid">
         <div className="footer-brand-col">
           <Link to={ROUTES.home} className="footer-brand">
-            <img src="/logo.png" alt="H&B Software Solutions" />
+            <img src="/logo.png" alt="H&B Software Solutions logo" loading="lazy" decoding="async" />
           </Link>
           <p className="footer-tagline mono">// Build. Automate. Scale.</p>
           <p className="footer-desc">

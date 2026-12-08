@@ -1,0 +1,154 @@
+{
+  "path": "/gcc",
+  "indexable": true,
+  "title": "Software services for GCC | Remote from Islamabad | H&B",
+  "description": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic.",
+  "eyebrow": "GCC · Saudi · Qatar · UAE · Kuwait · Bahrain · Oman",
+  "headline": "Software services for GCC",
+  "lead": "Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies. Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times.",
+  "sections": [
+    {
+      "heading": "How GCC projects run",
+      "body": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times."
+    },
+    {
+      "heading": "Hours",
+      "body": "Overlap with Gulf business hours"
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS",
+    "AI Agents",
+    "RAG Pipelines",
+    "Web Development",
+    "App Development",
+    "Chatbots",
+    "Digital Transformation",
+    "UI/UX Design",
+    "Staff Augmentation",
+    "Construction Tech"
+  ],
+  "linksTitle": "All services and industries for GCC",
+  "links": [
+    {
+      "to": "/gcc/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+    },
+    {
+      "to": "/gcc/ai-agents",
+      "label": "AI Agents",
+      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+    },
+    {
+      "to": "/gcc/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+    },
+    {
+      "to": "/gcc/web-development",
+      "label": "Web Development",
+      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+    },
+    {
+      "to": "/gcc/app-development",
+      "label": "App Development",
+      "detail": "Native & cross-platform mobile apps."
+    },
+    {
+      "to": "/gcc/chatbots",
+      "label": "Chatbots",
+      "detail": "Intelligent conversational AI for leads & support."
+    },
+    {
+      "to": "/gcc/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Modernize legacy systems with cloud, integration & automation."
+    },
+    {
+      "to": "/gcc/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "Premium interfaces that convert."
+    },
+    {
+      "to": "/gcc/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Extend your team with vetted engineers & designers."
+    },
+    {
+      "to": "/gcc/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+    },
+    {
+      "to": "/gcc/industries/construction-real-estate",
+      "label": "Construction & Real Estate · GCC",
+      "detail": "Software for contractors, developers, and property teams that live in drawings, estimates, and site updates."
+    },
+    {
+      "to": "/gcc/industries/ecommerce",
+      "label": "E-Commerce · GCC",
+      "detail": "Stores and commerce platforms that need fast pages, clear catalogs, and checkout that actually completes."
+    },
+    {
+      "to": "/gcc/industries/healthcare",
+      "label": "Healthcare · GCC",
+      "detail": "Digital tools for clinics, health brands, and care operations that need calm interfaces and careful data handling."
+    },
+    {
+      "to": "/gcc/industries/finance",
+      "label": "Finance & Professional Services · GCC",
+      "detail": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices."
+    },
+    {
+      "to": "/gcc/industries/education",
+      "label": "Education · GCC",
+      "detail": "Platforms for institutes, trainers, and education companies that need enrollment, content, and student communication."
+    },
+    {
+      "to": "/gcc/industries/logistics",
+      "label": "Logistics & Transportation · GCC",
+      "detail": "Operations software for teams that move goods and need dispatch, tracking, and customer updates in one place."
+    },
+    {
+      "to": "/gcc/industries/retail",
+      "label": "Retail · GCC",
+      "detail": "Digital presence and tools for retailers that sell in-store, online, or both."
+    },
+    {
+      "to": "/gcc/industries/startups",
+      "label": "Startups & Technology Companies · GCC",
+      "detail": "Product engineering for founders who need an MVP, a sharper product, or a team that can ship the next release."
+    },
+    {
+      "to": "/gcc/industries/smb",
+      "label": "Small & Medium-Sized Businesses · GCC",
+      "detail": "Practical websites and software for owner-led companies that need leads, operations, and a system they can run."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you work with GCC clients remotely?",
+      "a": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times. Overlap with Gulf business hours."
+    },
+    {
+      "q": "Which services are available?",
+      "a": "Web development, apps, AI agents, chatbots, SaaS, UI/UX, staff augmentation, digital transformation, RAG pipelines, and construction technology."
+    },
+    {
+      "q": "Where is the team based?",
+      "a": "H&B Software Solutions is based at Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad, Pakistan. GCC work is delivered remotely."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/gcc",
+      "label": "GCC"
+    }
+  ],
+  "updated": "2026-12-08"
+}

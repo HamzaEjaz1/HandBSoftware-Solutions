@@ -27,6 +27,9 @@ type Props = {
   links: OfferLink[]
   faqs: { q: string; a: string }[]
   crumbs: Crumb[]
+  sections?: { heading: string; body: string }[]
+  indexable?: boolean
+  updated?: string
 }
 
 export function OfferPage({
@@ -41,6 +44,8 @@ export function OfferPage({
   links,
   faqs,
   crumbs,
+  sections = [],
+  indexable = true,
 }: Props) {
   const url = absoluteUrl(path)
   const jsonLd = [
@@ -63,15 +68,19 @@ export function OfferPage({
         item: absoluteUrl(crumb.to),
       })),
     },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: faqs.map((faq) => ({
-        '@type': 'Question',
-        name: faq.q,
-        acceptedAnswer: { '@type': 'Answer', text: faq.a },
-      })),
-    },
+    ...(faqs.length
+      ? [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.q,
+              acceptedAnswer: { '@type': 'Answer', text: faq.a },
+            })),
+          },
+        ]
+      : []),
     {
       '@context': 'https://schema.org',
       '@type': 'Service',
@@ -80,20 +89,18 @@ export function OfferPage({
       url,
       provider: { '@id': `${SITE.url}/#business` },
       areaServed: headline,
-      availableChannel: {
-        '@type': 'ServiceChannel',
-        serviceUrl: absoluteUrl('/remote'),
-        serviceLocation: {
-          '@type': 'Place',
-          name: 'Remote delivery from D-12 Markaz, Islamabad',
-        },
-      },
     },
   ]
 
   return (
     <article className="offer-page">
-      <Seo title={title} description={description} path={path} jsonLd={jsonLd} />
+      <Seo
+        title={title}
+        description={description}
+        path={path}
+        jsonLd={jsonLd}
+        indexable={indexable}
+      />
       <div className="container">
         <nav className="offer-crumbs" aria-label="Breadcrumb">
           {crumbs.map((crumb, index) => (
@@ -115,6 +122,12 @@ export function OfferPage({
           <p className="offer-note">
             Delivered remotely by {SITE.name}. Office: {SITE.address.line}.
           </p>
+          {sections.map((section) => (
+            <section key={section.heading}>
+              <h2>{section.heading}</h2>
+              <p>{section.body}</p>
+            </section>
+          ))}
           <div className="btn-row">
             <MagneticButton as="a" to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
               Start a project <ArrowUpRight size={18} />

@@ -1,0 +1,113 @@
+{
+  "path": "/gcc/industries/ecommerce",
+  "indexable": false,
+  "title": "E-Commerce software in GCC | H&B",
+  "description": "Remote software for e-commerce companies in GCC. Stores and commerce platforms that need fast pages, clear catalogs, and checkout that actually completes.",
+  "eyebrow": "E-Commerce · GCC",
+  "headline": "E-Commerce services in GCC",
+  "lead": "Stores and commerce platforms that need fast pages, clear catalogs, and checkout that actually completes. For GCC, Storefronts, product search, payments, inventory views, and support automation. Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times.",
+  "sections": [
+    {
+      "heading": "E-Commerce needs",
+      "body": "Storefronts, product search, payments, inventory views, and support automation."
+    },
+    {
+      "heading": "GCC delivery",
+      "body": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times."
+    }
+  ],
+  "points": [
+    "AI Full-Stack SaaS: End-to-end product engineering, from architecture to deployment, built to scale globally.",
+    "AI Agents: Autonomous workflows that handle support, ops, and decision-making 24/7.",
+    "RAG Pipelines: Custom knowledge bases with retrieval-augmented generation for your domain data.",
+    "Web Development: Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA.",
+    "App Development: Native & cross-platform mobile apps.",
+    "Chatbots: Intelligent conversational AI for leads & support.",
+    "Digital Transformation: Modernize legacy systems with cloud, integration & automation.",
+    "UI/UX Design: Premium interfaces that convert.",
+    "Staff Augmentation: Extend your team with vetted engineers & designers.",
+    "Construction Tech: Estimation, BOQ & material takeoff for contractors worldwide."
+  ],
+  "linksTitle": "Every service for this industry",
+  "links": [
+    {
+      "to": "/industries/ecommerce/ai-full-stack-saas",
+      "label": "AI Full-Stack SaaS",
+      "detail": "AI Full-Stack SaaS for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/ai-agents",
+      "label": "AI Agents",
+      "detail": "AI Agents for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/rag-pipelines",
+      "label": "RAG Pipelines",
+      "detail": "RAG Pipelines for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/web-development",
+      "label": "Web Development",
+      "detail": "Web Development for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/app-development",
+      "label": "App Development",
+      "detail": "App Development for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/chatbots",
+      "label": "Chatbots",
+      "detail": "Chatbots for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/digital-transformation",
+      "label": "Digital Transformation",
+      "detail": "Digital Transformation for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/ui-ux-design",
+      "label": "UI/UX Design",
+      "detail": "UI/UX Design for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/staff-augmentation",
+      "label": "Staff Augmentation",
+      "detail": "Staff Augmentation for e-commerce."
+    },
+    {
+      "to": "/industries/ecommerce/construction-tech",
+      "label": "Construction Tech",
+      "detail": "Construction Tech for e-commerce."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you serve e-commerce companies in GCC?",
+      "a": "Yes. Remote software delivery across the Gulf Cooperation Council, including Saudi Arabia, Qatar, the UAE, Kuwait, Bahrain, and Oman. One team can support Arabic and English products for regional companies."
+    },
+    {
+      "q": "Is the work remote?",
+      "a": "Engagements are remote, coordinated from D-12 Markaz, Islamabad, with Gulf-friendly meeting times."
+    },
+    {
+      "q": "Can we choose one service first?",
+      "a": "Yes. Most teams start with a website, an app, or one internal tool, then expand."
+    }
+  ],
+  "crumbs": [
+    {
+      "to": "/",
+      "label": "Home"
+    },
+    {
+      "to": "/gcc",
+      "label": "GCC"
+    },
+    {
+      "to": "/gcc/industries/ecommerce",
+      "label": "E-Commerce"
+    }
+  ],
+  "updated": "2026-12-08"
+}
