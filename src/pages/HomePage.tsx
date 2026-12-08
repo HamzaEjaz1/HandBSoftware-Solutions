@@ -16,6 +16,7 @@ import { CTA } from '../components/CTA'
 import { Contact } from '../components/Contact'
 import { Footer } from '../components/Footer'
 import { BookCallBar } from '../components/BookCallBar'
+import { WhatsAppButton } from '../components/WhatsAppButton'
 import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
 import { Seo } from '../components/Seo'
 import { PageGuide } from '../components/PageGuide'
@@ -98,6 +99,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <main>{children}</main>
       <Footer />
       <BookCallBar />
+      <WhatsAppButton />
     </>
   )
 }
