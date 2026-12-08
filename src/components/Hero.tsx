@@ -5,9 +5,9 @@ import {
   ArrowUpRight,
   Bot,
   Building2,
-  MapPin,
   MonitorSmartphone,
   Phone,
+  Smartphone,
   Sparkles,
 } from 'lucide-react'
 import { MagneticButton } from './MagneticButton'
@@ -20,56 +20,50 @@ import './Hero.css'
 const services = [
   {
     id: 'websites',
-    label: 'Website development',
+    label: 'Business websites',
     short: 'Websites',
     icon: MonitorSmartphone,
     to: '/services/web-development-islamabad',
-    outcome: 'A fast business site that brings Islamabad and Rawalpindi inquiries.',
+    sells: 'A site that explains what you sell and sends you the inquiry.',
+    outcome: 'Company sites, service pages, and landing pages, with a contact path that reaches you.',
   },
   {
     id: 'apps',
-    label: 'Web & mobile apps',
+    label: 'Mobile apps',
     short: 'Apps',
-    icon: MonitorSmartphone,
+    icon: Smartphone,
     to: '/services/mobile-app-development-islamabad',
-    outcome: 'An iOS, Android, or web app your customers can actually use.',
+    sells: 'An iOS and Android app your customers open, usually from one Flutter build.',
+    outcome: 'Store-ready iOS and Android apps, plus the admin tools behind them.',
   },
   {
     id: 'ai',
-    label: 'AI agents & automation',
+    label: 'AI agents',
     short: 'AI agents',
     icon: Bot,
     to: '/services/ai-automation-islamabad',
-    outcome: 'Agents and workflows that take repetitive work off your team.',
+    sells: 'A bot that answers, books, or qualifies leads on your site or WhatsApp.',
+    outcome: 'Agents and chatbots that handle one repetitive job, then hand off to a person.',
   },
   {
     id: 'saas',
-    label: 'Full-stack SaaS',
+    label: 'SaaS products',
     short: 'SaaS',
     icon: Sparkles,
     to: '/services/software-development-islamabad',
-    outcome: 'A product you own, from the first release through scale.',
+    sells: 'Software your customers log into, with an admin side your team controls.',
+    outcome: 'A first version you own: accounts, the main workflow, and an admin panel.',
   },
   {
     id: 'construction',
-    label: 'Construction tech',
+    label: 'Construction software',
     short: 'Construction',
     icon: Building2,
     to: '/services/construction-estimation-software',
-    outcome: 'Estimation, BOQ, and takeoff tools for construction teams.',
+    sells: 'Estimates, bills of quantities, and material takeoff for contractors.',
+    outcome: 'Estimation and BOQ tools that replace the spreadsheet your estimators fight with.',
   },
 ] as const
-
-const markets = [
-  { label: 'Islamabad', to: SITE.localPath },
-  { label: 'Rawalpindi', to: SITE.localPath },
-  { label: 'UAE', to: '/uae' },
-  { label: 'USA', to: '/usa' },
-  { label: 'UK', to: '/uk' },
-  { label: 'GCC', to: '/gcc' },
-  { label: 'Australia', to: '/australia' },
-  { label: 'Remote', to: '/remote' },
-]
 
 function HeroStat({
   end,
@@ -131,34 +125,43 @@ export function Hero() {
       <div className="container hero-layout">
         <Stagger className="hero-copy" stagger={0.08} delay={0.05}>
           <StaggerItem>
-            <p className="eyebrow">D-12 Markaz · Islamabad &amp; Rawalpindi</p>
+            <p className="eyebrow">What we build</p>
           </StaggerItem>
 
           <StaggerItem>
             <h1 id="hero-heading" className="hero-title">
-              Software company in{' '}
-              <span className="gradient-text">D-12 Markaz, Islamabad</span>
+              Websites, apps, and{' '}
+              <span className="gradient-text">AI software</span>
             </h1>
           </StaggerItem>
 
           <StaggerItem>
             <p className="hero-lead">
-              H&amp;B Software Solutions builds websites, mobile apps, AI agents, SaaS
-              platforms, and construction technology from Office 256, Swiss Center,
-              D-12 Markaz. We take onsite meetings in Islamabad and Rawalpindi, and we
-              deliver the same work remotely for the UAE, USA, UK, GCC, and Australia.
+              Pick the product. We design it, build it, and hand over something your
+              team can run.
             </p>
           </StaggerItem>
 
           <StaggerItem>
-            <nav className="hero-markets" aria-label="Places we serve">
-              <MapPin size={14} aria-hidden="true" />
-              {markets.map((market) => (
-                <Link key={market.label} to={market.to}>
-                  {market.label}
-                </Link>
-              ))}
-            </nav>
+            <ul className="hero-offers" aria-label="Services we sell">
+              {services.map((service) => {
+                const Icon = service.icon
+                return (
+                  <li key={service.id}>
+                    <Link
+                      to={service.to}
+                      className={service.id === activeId ? 'is-active' : undefined}
+                      onMouseEnter={() => setActiveId(service.id)}
+                      onFocus={() => setActiveId(service.id)}
+                    >
+                      <Icon size={18} aria-hidden="true" />
+                      <strong>{service.label}</strong>
+                      <span>{service.sells}</span>
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
           </StaggerItem>
 
           <StaggerItem>
@@ -173,24 +176,9 @@ export function Hero() {
           </StaggerItem>
 
           <StaggerItem>
-            <ul className="hero-services" aria-label="Services">
-              {services.map((service) => {
-                const Icon = service.icon
-                return (
-                  <li key={service.id}>
-                    <Link
-                      to={service.to}
-                      className={service.id === activeId ? 'is-active' : undefined}
-                      onMouseEnter={() => setActiveId(service.id)}
-                      onFocus={() => setActiveId(service.id)}
-                    >
-                      <Icon size={15} aria-hidden="true" />
-                      {service.label}
-                    </Link>
-                  </li>
-                )
-              })}
-            </ul>
+            <p className="hero-place">
+              Office 256, Swiss Center, D-12 Markaz. Onsite in Islamabad and Rawalpindi.
+            </p>
           </StaggerItem>
 
           <StaggerItem>
@@ -271,8 +259,7 @@ export function Hero() {
               Send quote on WhatsApp <ArrowUpRight size={18} />
             </button>
             <p className="hero-form-note">
-              Onsite at Swiss Center, D-12 Markaz, or fully remote. No spam, just a reply
-              with the next step.
+              We reply with the next step for the service you picked. No spam.
             </p>
           </form>
         </motion.div>
