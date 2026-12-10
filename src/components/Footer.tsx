@@ -1,16 +1,22 @@
+import { useEffect, useState, type ReactNode } from 'react'
 import {
+  ArrowUpRight,
   Building2,
+  ChevronDown,
+  ChevronUp,
+  Globe2,
   Layers,
   Link2,
   Mail,
   MapPin,
   Phone,
 } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { Link, type To } from 'react-router-dom'
 import { MARKETS } from '../data/markets'
 import { SERVICES } from '../data/services'
 import { SITE, SOCIAL_LINKS } from '../data/site'
 import { ROUTES } from '../lib/routes'
+import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import './Footer.css'
 
 export const socialLinks = SOCIAL_LINKS
@@ -73,7 +79,7 @@ function SocialIcon({ type }: { type: (typeof socialLinks)[number]['icon'] }) {
   )
 }
 
-const quickLinks = [
+const exploreLinks = [
   { to: ROUTES.homeSections.home, label: 'Home' },
   { to: ROUTES.caseStudies, label: 'Work' },
   { to: ROUTES.homeSections.services, label: 'Services' },
@@ -85,13 +91,88 @@ const quickLinks = [
   { to: ROUTES.industries, label: 'Industries' },
   { to: ROUTES.local, label: 'D-12 Markaz' },
   { to: ROUTES.contact, label: 'Contact' },
-  ...MARKETS.map((market) => ({
-    to: `/${market.slug}`,
-    label: `Remote services for ${market.name}`,
-  })),
 ]
 
+const marketLinks = MARKETS.map((market) => ({
+  to: `/${market.slug}`,
+  label: market.name,
+  detail: market.eyebrow,
+}))
+
+function FooterLink({ to, label }: { to: To; label: string }) {
+  return (
+    <li>
+      <Link to={to} className="footer-link-row">
+        <span>{label}</span>
+        <ArrowUpRight size={14} className="footer-link-arrow" aria-hidden="true" />
+      </Link>
+    </li>
+  )
+}
+
+function FooterPanel({
+  id,
+  title,
+  icon,
+  open,
+  onToggle,
+  children,
+}: {
+  id: string
+  title: string
+  icon: React.ReactNode
+  open: boolean
+  onToggle: () => void
+  children: ReactNode
+}) {
+  return (
+    <section className={`footer-panel glass-panel${open ? ' is-open' : ''}`}>
+      <button
+        type="button"
+        id={`${id}-head`}
+        className="footer-panel-head"
+        aria-expanded={open}
+        aria-controls={`${id}-body`}
+        onClick={onToggle}
+      >
+        <span className="footer-panel-title">
+          {icon}
+          {title}
+        </span>
+        <ChevronDown size={18} className="footer-panel-chevron" aria-hidden="true" />
+      </button>
+      <div id={`${id}-body`} className="footer-panel-body" hidden={!open}>
+        {children}
+      </div>
+    </section>
+  )
+}
+
 export function Footer() {
+  const reduced = usePrefersReducedMotion()
+  const [linksTab, setLinksTab] = useState<'explore' | 'markets'>('explore')
+  const [panels, setPanels] = useState({ links: true, services: false, contact: false })
+
+  useEffect(() => {
+    const wide = window.matchMedia('(min-width: 900px)')
+    const sync = () => {
+      if (wide.matches) setPanels({ links: true, services: true, contact: true })
+      else setPanels({ links: true, services: false, contact: false })
+    }
+    sync()
+    wide.addEventListener('change', sync)
+    return () => wide.removeEventListener('change', sync)
+  }, [])
+
+  const scrollTop = () => {
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
+  }
+
+  const togglePanel = (key: keyof typeof panels) => {
+    if (window.matchMedia('(min-width: 900px)').matches) return
+    setPanels((prev) => ({ ...prev, [key]: !prev[key] }))
+  }
+
   return (
     <footer className="site-footer">
       <div className="footer-marquee" aria-hidden="true">
@@ -101,6 +182,32 @@ export function Footer() {
               Let&apos;s build the future · H&amp;B Software Solutions · Build. Automate. Scale. ·{' '}
             </span>
           ))}
+        </div>
+      </div>
+
+      <div className="container footer-cta glass-panel">
+        <div className="footer-cta-copy">
+          <p className="eyebrow">Islamabad studio · global delivery</p>
+          <p className="footer-cta-title">Get a free quote in 24 hours</p>
+          <p className="footer-cta-lead">
+            Tell us what you are building. We reply with the next step — no spam.
+          </p>
+        </div>
+        <div className="footer-cta-actions">
+          <Link to={ROUTES.homeSections.contact} className="btn btn-primary glow-btn">
+            Start a project <ArrowUpRight size={18} />
+          </Link>
+          <a
+            href={`https://wa.me/${SITE.whatsapp}`}
+            className="btn btn-ghost"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp the studio
+          </a>
+          <a href={`tel:${SITE.phoneTel}`} className="btn btn-ghost footer-cta-phone">
+            <Phone size={16} /> {SITE.phoneDisplay}
+          </a>
         </div>
       </div>
 
@@ -126,10 +233,8 @@ export function Footer() {
             Office 256, 2nd Floor, Swiss Center, D-12 Markaz
             <br />
             Islamabad 44000, Pakistan
-            <br />
-            <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
           </address>
-          <ul className="footer-social">
+          <ul className="footer-social" aria-label="Social profiles">
             {socialLinks.map((item) => (
               <li key={item.id}>
                 <a
@@ -139,6 +244,9 @@ export function Footer() {
                   rel="me noopener noreferrer"
                 >
                   <SocialIcon type={item.icon} />
+                  <span className="footer-social-tip" aria-hidden="true">
+                    {item.label}
+                  </span>
                   <span className="sr-only">{item.label}</span>
                 </a>
               </li>
@@ -146,62 +254,115 @@ export function Footer() {
           </ul>
         </div>
 
-        <div>
-          <h3>
-            <Link2 size={16} aria-hidden="true" />
-            Links
-          </h3>
-          <ul>
-            {quickLinks.map((l) => (
-              <li key={l.label}>
-                <Link to={l.to}>{l.label}</Link>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <FooterPanel
+          id="footer-links"
+          title="Links"
+          icon={<Link2 size={16} aria-hidden="true" />}
+          open={panels.links}
+          onToggle={() => togglePanel('links')}
+        >
+          <div className="footer-link-tabs" role="tablist" aria-label="Footer link groups">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={linksTab === 'explore'}
+              className={linksTab === 'explore' ? 'is-active' : undefined}
+              onClick={() => setLinksTab('explore')}
+            >
+              Explore
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={linksTab === 'markets'}
+              className={linksTab === 'markets' ? 'is-active' : undefined}
+              onClick={() => setLinksTab('markets')}
+            >
+              <Globe2 size={14} aria-hidden="true" /> Markets
+            </button>
+          </div>
+          {linksTab === 'explore' ? (
+            <ul role="tabpanel" className="footer-link-list">
+              {exploreLinks.map((l) => (
+                <FooterLink key={l.label} to={l.to} label={l.label} />
+              ))}
+            </ul>
+          ) : (
+            <ul role="tabpanel" className="footer-link-list footer-market-list">
+              {marketLinks.map((m) => (
+                <li key={m.to}>
+                  <Link to={m.to} className="footer-link-row footer-market-row">
+                    <span>
+                      <strong>{m.label}</strong>
+                      <small>{m.detail}</small>
+                    </span>
+                    <ArrowUpRight size={14} className="footer-link-arrow" aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </FooterPanel>
 
-        <div>
-          <h3>
-            <Layers size={16} aria-hidden="true" />
-            Services
-          </h3>
-          <ul>
+        <FooterPanel
+          id="footer-services"
+          title="Services"
+          icon={<Layers size={16} aria-hidden="true" />}
+          open={panels.services}
+          onToggle={() => togglePanel('services')}
+        >
+          <ul className="footer-link-list">
             {SERVICES.map((s) => (
-              <li key={s.id}>
-                <Link to={ROUTES.service(s.slug)}>{s.title}</Link>
-              </li>
+              <FooterLink key={s.id} to={ROUTES.service(s.slug)} label={s.title} />
             ))}
-            <li>
-              <Link to={ROUTES.homeSections.services}>View all services</Link>
-            </li>
+            <FooterLink to={ROUTES.homeSections.services} label="View all services" />
           </ul>
-        </div>
+        </FooterPanel>
 
-        <div>
-          <h3>
-            <Building2 size={16} aria-hidden="true" />
-            Contact
-          </h3>
+        <FooterPanel
+          id="footer-contact"
+          title="Contact"
+          icon={<Building2 size={16} aria-hidden="true" />}
+          open={panels.contact}
+          onToggle={() => togglePanel('contact')}
+        >
           <div className="footer-contact">
-            <a href="tel:+923439024736" className="footer-contact-item">
+            <a href={`tel:${SITE.phoneTel}`} className="footer-contact-item glass-panel">
               <Phone size={16} aria-hidden="true" />
-              <span>+92 343 9024736</span>
+              <span>
+                <strong>Call</strong>
+                {SITE.phoneDisplay}
+              </span>
             </a>
-            <a href="mailto:handbsoftwaresolutions@gmail.com" className="footer-contact-item">
+            <a href={`mailto:${SITE.email}`} className="footer-contact-item glass-panel">
               <Mail size={16} aria-hidden="true" />
-              <span>handbsoftwaresolutions@gmail.com</span>
+              <span>
+                <strong>Email</strong>
+                {SITE.email}
+              </span>
             </a>
-            <a href={SITE.mapsUrl} className="footer-contact-item" target="_blank" rel="noopener noreferrer">
+            <a
+              href={SITE.mapsUrl}
+              className="footer-contact-item glass-panel"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <MapPin size={16} aria-hidden="true" />
-              <span>{SITE.address.line}</span>
+              <span>
+                <strong>Office map</strong>
+                {SITE.address.line}
+              </span>
             </a>
           </div>
-        </div>
+        </FooterPanel>
       </div>
 
       <div className="footer-bottom">
-        <div className="container">
-          © 2026 H&amp;B Software Solutions. All rights reserved.
+        <div className="container footer-bottom-inner">
+          <span>© 2026 H&amp;B Software Solutions. All rights reserved.</span>
+          <button type="button" className="footer-top-btn" onClick={scrollTop}>
+            <ChevronUp size={16} aria-hidden="true" /> Back to top
+          </button>
         </div>
       </div>
     </footer>

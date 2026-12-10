@@ -34,6 +34,12 @@
   --glow-blue: rgba(59, 130, 246, 0.45);
   --glow-purple: rgba(139, 92, 246, 0.35);
 
+  --scrollbar-size: 10px;
+  --scrollbar-track: #0a0a0a;
+  --scrollbar-thumb: #3b82f6;
+  --scrollbar-thumb-hover: #60a5fa;
+  --scrollbar-thumb-active: #8b5cf6;
+
   color-scheme: dark;
 }
 
@@ -48,6 +54,85 @@ html {
   scroll-padding-top: calc(var(--header-h) + 1rem);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+html::-webkit-scrollbar {
+  width: var(--scrollbar-size);
+  height: var(--scrollbar-size);
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-left: 1px solid var(--glass-border);
+}
+
+html::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    var(--electric) 0%,
+    #6366f1 45%,
+    var(--purple) 100%
+  );
+  border-radius: 999px;
+  border: 2px solid var(--scrollbar-track);
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.15);
+  transition:
+    background 0.25s var(--ease),
+    box-shadow 0.25s var(--ease),
+    border-color 0.25s var(--ease);
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--scrollbar-thumb-hover) 0%, var(--purple) 100%);
+  box-shadow:
+    0 0 12px var(--glow-blue),
+    0 0 20px var(--glow-purple);
+  border-color: rgba(59, 130, 246, 0.25);
+}
+
+html::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(180deg, var(--purple) 0%, var(--electric) 100%);
+}
+
+html::-webkit-scrollbar-corner {
+  background: var(--void);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(10, 10, 10, 0.85);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--electric), var(--purple));
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition:
+    box-shadow 0.2s var(--ease),
+    filter 0.2s var(--ease);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  box-shadow: 0 0 10px var(--glow-blue);
+  filter: brightness(1.12);
+}
+
+*::-webkit-scrollbar-thumb:active {
+  filter: brightness(1.2);
+  box-shadow: 0 0 14px var(--glow-purple);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -61,6 +146,12 @@ html {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  html::-webkit-scrollbar-thumb,
+  *::-webkit-scrollbar-thumb {
+    box-shadow: none;
+    transition: none;
   }
 }
 
