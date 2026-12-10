@@ -1,5 +1,8 @@
+import { useEffect, useMemo, useState } from 'react'
 import { Mail, MapPin } from 'lucide-react'
-import { CAREERS_EMAIL, CAREERS_LOCATION, JOBS } from '../data/jobs'
+import { CAREERS_EMAIL, CAREERS_LOCATION, JOBS, type JobOpening } from '../data/jobs'
+import { CRM_ENABLED } from '../lib/crm'
+import { CareerApplyForm } from './CareerApplyForm'
 import { Reveal } from './Reveal'
 import './Careers.css'
 
@@ -9,8 +12,30 @@ type Props = {
 
 export function Careers({ variant = 'section' }: Props) {
   const TitleTag = variant === 'page' ? 'h1' : 'h2'
-  const interns = JOBS.filter((job) => job.level === 'Internship')
-  const experienced = JOBS.filter((job) => job.level === 'Experienced')
+  const [remote, setRemote] = useState<JobOpening[]>([])
+
+  useEffect(() => {
+    if (!CRM_ENABLED) return
+    fetch('/api/jobs')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: { jobs?: { id: string; title: string; level: string; summary: string }[] } | null) => {
+        if (!data?.jobs?.length) return
+        setRemote(
+          data.jobs.map((j) => ({
+            id: j.id,
+            title: j.title,
+            level: j.level as JobOpening['level'],
+            experience: `${j.level} · onsite`,
+            summary: j.summary,
+          })),
+        )
+      })
+      .catch(() => undefined)
+  }, [])
+
+  const allJobs = useMemo(() => (remote.length ? remote : JOBS), [remote])
+  const interns = allJobs.filter((job) => job.level === 'Internship')
+  const experienced = allJobs.filter((job) => job.level === 'Experienced')
 
   return (
     <section
@@ -67,9 +92,13 @@ function JobGroup({
             <p className="mono careers-level">{job.experience}</p>
             <h3>{job.title}</h3>
             <p>{job.summary}</p>
-            <a href={`mailto:${CAREERS_EMAIL}?subject=${encodeURIComponent(job.title + ' application')}`}>
+            <a
+              href={`mailto:${CAREERS_EMAIL}?subject=${encodeURIComponent(job.title + ' application')}`}
+              data-track={`careers-email-${job.id}`}
+            >
               Send resume
             </a>
+            <CareerApplyForm jobId={job.id.startsWith('bd-') ? undefined : job.id} jobTitle={job.title} />
           </article>
         ))}
       </div>

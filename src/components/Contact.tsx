@@ -13,6 +13,7 @@ import {
 } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { SITE } from '../data/site'
+import { submitLead } from '../lib/crm'
 import { Reveal } from './Reveal'
 import { SectionBackdrop } from './SectionBackdrop'
 import './Contact.css'
@@ -139,6 +140,18 @@ export function Contact({ heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
     setStatus('loading')
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(preview)}`
     setWhatsappUrl(url)
+
+    void submitLead({
+      name: form.name,
+      email: form.email,
+      phone: form.phone || undefined,
+      company: form.company || undefined,
+      service: form.service,
+      budget: form.budget,
+      timeline: form.timeline,
+      details: form.details,
+      source: 'contact_form',
+    })
 
     window.setTimeout(() => {
       window.open(url, '_blank', 'noopener,noreferrer')

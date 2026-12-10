@@ -1,0 +1,49 @@
+.career-apply-form {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.career-apply-title {
+  font-size: 0.82rem;
+  color: var(--text-muted, #9aa3cf);
+  margin: 0 0 0.65rem;
+}
+
+.career-apply-grid {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .career-apply-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .career-apply-grid input:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.career-apply-form input,
+.career-apply-form textarea {
+  width: 100%;
+  padding: 0.55rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.2);
+  color: inherit;
+  font: inherit;
+}
+
+.career-apply-success {
+  color: #86efac;
+  font-size: 0.85rem;
+  margin: 0.5rem 0 0;
+}
+
+.career-apply-error {
+  color: #fca5a5;
+  font-size: 0.85rem;
+  margin: 0.5rem 0 0;
+}

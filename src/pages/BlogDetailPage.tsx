@@ -14,8 +14,11 @@ import { MagneticButton } from '../components/MagneticButton'
 import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
 import { BLOGS, getBlogBySlug, type BlogComment } from '../data/blogs'
+import { ShareButtons } from '../components/ShareButtons'
 import { Seo } from '../components/Seo'
 import { absoluteUrl, SITE } from '../data/site'
+import { CRM_ENABLED, fetchApprovedComments, postComment } from '../lib/crm'
+import { useCmsBlog } from '../hooks/useCmsBlogs'
 import { ROUTES } from '../lib/routes'
 import { NotFoundPage } from './NotFoundPage'
 import '../components/BlogCover.css'
@@ -32,19 +35,50 @@ function initials(name: string) {
 
 export function BlogDetailPage() {
   const { slug } = useParams<{ slug: string }>()
-  const post = slug ? getBlogBySlug(slug) : undefined
+  const staticPost = slug ? getBlogBySlug(slug) : undefined
+  const cmsPost = useCmsBlog(slug)
+  const post = staticPost ?? cmsPost ?? undefined
   const [comments, setComments] = useState<BlogComment[]>([])
   const [name, setName] = useState('')
   const [comment, setComment] = useState('')
   const [submitted, setSubmitted] = useState(false)
+  const [submitMessage, setSubmitMessage] = useState('')
 
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [slug])
 
   useEffect(() => {
-    if (post) setComments(post.comments)
-  }, [post])
+    if (!post || !slug) return
+    if (!CRM_ENABLED) {
+      setComments(post.comments)
+      return
+    }
+    let cancelled = false
+    void fetchApprovedComments(slug).then((apiComments) => {
+      if (cancelled) return
+      if (apiComments.length > 0) {
+        setComments(
+          apiComments.map((c) => ({
+            id: c.id,
+            author: c.author_name,
+            role: 'Reader',
+            date: new Date(c.created_at).toLocaleDateString('en-US', {
+              month: 'short',
+              day: 'numeric',
+              year: 'numeric',
+            }),
+            text: c.body,
+          })),
+        )
+      } else {
+        setComments(post.comments)
+      }
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [post, slug])
 
   if (!post) {
     return <NotFoundPage />
@@ -57,9 +91,19 @@ export function BlogDetailPage() {
     ? undefined
     : published.toISOString().slice(0, 10)
 
-  const onSubmit = (event: FormEvent) => {
+  const onSubmit = async (event: FormEvent) => {
     event.preventDefault()
-    if (!name.trim() || !comment.trim()) return
+    if (!name.trim() || !comment.trim() || !slug) return
+
+    if (CRM_ENABLED) {
+      const result = await postComment(slug, name.trim(), comment.trim())
+      setSubmitMessage(result.message)
+      setSubmitted(true)
+      setName('')
+      setComment('')
+      window.setTimeout(() => setSubmitted(false), 5000)
+      return
+    }
 
     const newComment: BlogComment = {
       id: `user-${Date.now()}`,
@@ -77,6 +121,7 @@ export function BlogDetailPage() {
     setName('')
     setComment('')
     setSubmitted(true)
+    setSubmitMessage('Comment posted. Thank you for joining the discussion.')
     window.setTimeout(() => setSubmitted(false), 3000)
   }
 
@@ -156,6 +201,8 @@ export function BlogDetailPage() {
           ))}
         </div>
 
+        <ShareButtons url={absoluteUrl(path)} title={post.title} className="glass-panel" />
+
         <section className="blog-comments glass-panel" aria-labelledby="blog-comments-title">
           <div className="blog-comments-head">
             <h2 id="blog-comments-title">
@@ -212,7 +259,7 @@ export function BlogDetailPage() {
             </button>
             {submitted && (
               <p className="blog-comment-success" role="status">
-                Comment posted. Thank you for joining the discussion.
+                {submitMessage}
               </p>
             )}
           </form>

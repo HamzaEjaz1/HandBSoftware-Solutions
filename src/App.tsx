@@ -1,6 +1,7 @@
 import { Fragment, Suspense, lazy } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { ScrollManager } from './components/ScrollManager'
+import { AnalyticsProvider } from './components/AnalyticsProvider'
 import { MARKETS } from './data/markets'
 import { HomePage, SiteShell } from './pages/HomePage'
 
@@ -39,6 +40,7 @@ const MarketIndustryPage = lazy(() =>
 const MarketServicePage = lazy(() =>
   import('./pages/CoveragePages').then((m) => ({ default: m.MarketServicePage })),
 )
+const AdminApp = lazy(() => import('./admin/AdminApp').then((m) => ({ default: m.AdminApp })))
 
 export function AppRoutes() {
   return (
@@ -79,9 +81,19 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollManager />
-      <SiteShell>
-        <AppRoutes />
-      </SiteShell>
+      <AnalyticsProvider>
+        <Routes>
+          <Route path="/admin/*" element={<AdminApp />} />
+          <Route
+            path="*"
+            element={
+              <SiteShell>
+                <AppRoutes />
+              </SiteShell>
+            }
+          />
+        </Routes>
+      </AnalyticsProvider>
     </BrowserRouter>
   )
 }

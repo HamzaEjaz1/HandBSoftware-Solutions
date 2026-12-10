@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Calendar, Clock, MapPin, MessageCircle } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
@@ -6,6 +6,7 @@ import { Stagger, StaggerItem } from '../components/Stagger'
 import { SectionBackdrop } from '../components/SectionBackdrop'
 import { BlogCover } from '../components/BlogCover'
 import { publishedBlogs } from '../data/blogs'
+import { useCmsBlogList } from '../hooks/useCmsBlogs'
 import { Seo } from '../components/Seo'
 import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
@@ -15,6 +16,13 @@ import '../components/BlogCover.css'
 import './BlogsPage.css'
 
 export function BlogsPage() {
+  const cmsPosts = useCmsBlogList()
+  const blogs = useMemo(() => {
+    const map = new Map(publishedBlogs().map((b) => [b.slug, b]))
+    for (const p of cmsPosts) map.set(p.slug, p)
+    return [...map.values()]
+  }, [cmsPosts])
+
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [])
@@ -52,7 +60,7 @@ export function BlogsPage() {
         </Reveal>
 
         <Stagger className="blogs-page-grid" stagger={0.06}>
-          {publishedBlogs().map((post) => (
+          {blogs.map((post) => (
             <StaggerItem key={post.id}>
               <Link to={ROUTES.blog(post.slug)} className="blog-card glass-panel">
                 <div className="blog-card-image">
