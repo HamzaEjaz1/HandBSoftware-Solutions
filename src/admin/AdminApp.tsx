@@ -29,7 +29,7 @@ export function AdminApp() {
           <Route path="comments" element={<AdminCommentsPage />} />
           <Route path="jobs" element={<AdminJobsPage />} />
         </Route>
-        <Route path="*" element={<Navigate to="/admin" replace />} />
+        <Route path="*" element={<Navigate to="/admin/login" replace />} />
       </Routes>
     </Suspense>
   )
