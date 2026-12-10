@@ -43,14 +43,19 @@ Add `data-track="unique-label"` on buttons or links. Clicks appear under **Admin
 
 ## 6. Local full-stack dev
 
-Analytics and forms call `/api/*`. Use:
+`npm run dev` starts **both**:
 
-```bash
-npm install
-npx vercel dev
-```
+1. Local CRM API on port `3999` (reads `.env.local`, stores data in `.data/crm.json`)
+2. Vite on `http://localhost:5173` (proxies `/api` to the CRM API)
 
-Plain `npm run dev` still works for UI; CRM APIs will return 503 until `vercel dev` or production is used.
+Required in `.env.local` for admin login:
+
+- `CRM_ADMIN_PASSWORD`
+- `CRM_ADMIN_TOKEN`
+
+Then open **http://localhost:5173/admin/login**.
+
+Alternative: `npx vercel dev` when testing production-like serverless routes.
 
 ## Notes
 

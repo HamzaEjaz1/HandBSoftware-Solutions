@@ -1,4 +1,5 @@
-export const CRM_ENABLED = Boolean(import.meta.env.VITE_SUPABASE_URL)
+/** Local dev uses file CRM via server/crm-dev-server.mjs; production uses Supabase when configured. */
+export const CRM_ENABLED = import.meta.env.DEV || Boolean(import.meta.env.VITE_SUPABASE_URL)
 
 const SESSION_KEY = 'hb_crm_session'
 

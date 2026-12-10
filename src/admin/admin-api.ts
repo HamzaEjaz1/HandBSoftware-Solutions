@@ -27,13 +27,27 @@ async function adminFetch<T>(path: string, init?: RequestInit): Promise<T> {
   return data
 }
 
+async function parseJsonResponse(res: Response) {
+  const text = await res.text()
+  if (!text.trim()) {
+    throw new Error(
+      'CRM API returned an empty response. Run npm run dev (with local API) or deploy with Vercel env vars.',
+    )
+  }
+  try {
+    return JSON.parse(text) as Record<string, unknown>
+  } catch {
+    throw new Error('CRM API returned invalid JSON. Check that /api routes are running.')
+  }
+}
+
 export async function adminLogin(password: string) {
   const res = await fetch('/api/admin/login', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ password }),
   })
-  const data = (await res.json()) as { token?: string; error?: string }
+  const data = (await parseJsonResponse(res)) as { token?: string; error?: string }
   if (!res.ok || !data.token) throw new Error(data.error ?? 'Login failed')
   setAdminToken(data.token)
 }

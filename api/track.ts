@@ -1,4 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
+import { fileInsert, useFileCrm } from './_lib/crm-fallback.js'
 import { supabaseAnon } from './_lib/supabase.js'
 import { geoFromRequest, readJson } from './_lib/request.js'
 
@@ -19,7 +20,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' })
 
   const db = supabaseAnon()
-  if (!db) return res.status(503).json({ error: 'CRM not configured' })
+  const fileMode = useFileCrm()
+  if (!db && !fileMode) return res.status(503).json({ error: 'CRM not configured' })
 
   let body: Body
   try {
@@ -33,7 +35,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   const { country, city } = geoFromRequest(req)
-  const { error } = await db.from('crm_events').insert({
+  const row = {
     event_type: body.event_type,
     path: body.path?.slice(0, 500) ?? null,
     label: body.label?.slice(0, 500) ?? null,
@@ -42,7 +44,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     country,
     city,
     metadata: body.metadata ?? {},
-  })
+  }
+
+  if (fileMode && !db) {
+    fileInsert('events', row)
+    return res.status(201).json({ ok: true })
+  }
+
+  const { error } = await db!.from('crm_events').insert(row)
 
   if (error) return res.status(500).json({ error: error.message })
   return res.status(201).json({ ok: true })
