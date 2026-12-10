@@ -45,14 +45,12 @@ export function Reveal({
         x: offset.x,
         y: offset.y,
         scale: offset.scale,
-        filter: direction === 'up' ? 'blur(6px)' : 'blur(0px)',
       }}
       whileInView={{
         opacity: 1,
         x: 0,
         y: 0,
         scale: 1,
-        filter: 'blur(0px)',
       }}
       viewport={{ once, amount: 0.2 }}
       transition={{

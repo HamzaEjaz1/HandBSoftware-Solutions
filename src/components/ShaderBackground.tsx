@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion'
 import './ShaderBackground.css'
 
@@ -81,9 +81,17 @@ export function ShaderBackground() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const mouse = useRef({ x: 0.5, y: 0.5 })
   const reduced = usePrefersReducedMotion()
+  const [active, setActive] = useState(false)
 
   useEffect(() => {
     if (reduced) return
+    const start = () => setActive(true)
+    window.addEventListener('pointerdown', start, { once: true, passive: true })
+    return () => window.removeEventListener('pointerdown', start)
+  }, [reduced])
+
+  useEffect(() => {
+    if (reduced || !active) return
     const canvas = canvasRef.current
     if (!canvas) return
     const gl = canvas.getContext('webgl', { antialias: false, alpha: false })
@@ -116,14 +124,15 @@ export function ShaderBackground() {
     let w = 0
     let h = 0
     let raf = 0
+    let last = 0
+    let started = false
     const start = performance.now()
 
     const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
       w = window.innerWidth
       h = window.innerHeight
-      canvas.width = w * dpr
-      canvas.height = h * dpr
+      canvas.width = w
+      canvas.height = h
       canvas.style.width = `${w}px`
       canvas.style.height = `${h}px`
       gl.viewport(0, 0, canvas.width, canvas.height)
@@ -133,22 +142,30 @@ export function ShaderBackground() {
       mouse.current = { x: e.clientX / w, y: 1 - e.clientY / h }
     }
 
-    const draw = () => {
+    const draw = (now: number) => {
+      raf = requestAnimationFrame(draw)
+      if (document.hidden || now - last < 32) return
+      last = now
       gl.useProgram(program)
       gl.bindBuffer(gl.ARRAY_BUFFER, buffer)
       gl.enableVertexAttribArray(posLoc)
       gl.vertexAttribPointer(posLoc, 2, gl.FLOAT, false, 0, 0)
       gl.uniform2f(resLoc, canvas.width, canvas.height)
       gl.uniform2f(mouseLoc, mouse.current.x, mouse.current.y)
-      gl.uniform1f(timeLoc, (performance.now() - start) / 1000)
+      gl.uniform1f(timeLoc, (now - start) / 1000)
       gl.drawArrays(gl.TRIANGLES, 0, 6)
+    }
+
+    const begin = () => {
+      if (started) return
+      started = true
+      resize()
+      window.addEventListener('resize', resize)
+      window.addEventListener('mousemove', onMove, { passive: true })
       raf = requestAnimationFrame(draw)
     }
 
-    resize()
-    window.addEventListener('resize', resize)
-    window.addEventListener('mousemove', onMove, { passive: true })
-    raf = requestAnimationFrame(draw)
+    begin()
 
     return () => {
       cancelAnimationFrame(raf)
@@ -158,9 +175,9 @@ export function ShaderBackground() {
       gl.deleteShader(vs)
       gl.deleteShader(fs)
     }
-  }, [reduced])
+  }, [reduced, active])
 
-  if (reduced) {
+  if (reduced || !active) {
     return <div className="shader-fallback" aria-hidden="true" />
   }
 

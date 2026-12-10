@@ -198,7 +198,7 @@ export function Contact({ heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
               <div>
                 <strong>Office</strong>
                 <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
-                  <address>{SITE.address.line}</address>
+                  {SITE.address.line}
                 </a>
               </div>
             </li>

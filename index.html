@@ -1,25 +1,10 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D03SV7DTXC"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-D03SV7DTXC');
-    </script>
-
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="preload" as="image" href="/logo-128.webp" type="image/webp" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <link rel="preload" href="/fonts/dm-sans-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
 
     <!--seo-->
     <title>Software Company in Islamabad | H&amp;B</title>
@@ -49,6 +34,29 @@
   </head>
   <body>
     <div id="root"></div>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      function loadAnalytics(){
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-D03SV7DTXC';
+        s.onload = function () {
+          gtag('js', new Date());
+          gtag('config', 'G-D03SV7DTXC');
+        };
+        document.head.appendChild(s);
+      }
+      function scheduleAnalytics() {
+        var idle = window.requestIdleCallback || function (cb) { setTimeout(cb, 1); };
+        idle(loadAnalytics, { timeout: 8000 });
+      }
+      window.addEventListener('pointerdown', scheduleAnalytics, { once: true, passive: true });
+      window.addEventListener('keydown', scheduleAnalytics, { once: true });
+      window.addEventListener('scroll', scheduleAnalytics, { once: true, passive: true });
+      window.addEventListener('load', function () { setTimeout(scheduleAnalytics, 8000); });
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

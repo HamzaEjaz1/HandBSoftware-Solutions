@@ -1,56 +1,41 @@
-import { Link } from 'react-router-dom'
 import type { MoneyGuide } from '../content/moneyGuides'
+import { InteractiveFaqList } from './InteractiveFaqList'
+import { InteractiveLinkGrid } from './InteractiveLinkGrid'
+import { InteractiveSections } from './InteractiveSections'
 import { QuoteActions } from './QuoteActions'
 import './PageGuide.css'
 
 export function PageGuide({ guide }: { guide: MoneyGuide }) {
   return (
     <div className="page-guide">
-      {guide.sections.map((section) => (
-        <section key={section.heading} className="page-guide-block">
-          <h2>{section.heading}</h2>
-          {section.body.split('\n\n').map((paragraph) => (
-            <p key={paragraph.slice(0, 48)}>{paragraph}</p>
-          ))}
-        </section>
-      ))}
+      <InteractiveSections sections={guide.sections} defaultOpenCount={2} />
 
-      <section className="page-guide-block">
-        <h2>Selected work</h2>
-        <ul className="page-guide-links">
-          {guide.studies.map((study) => (
-            <li key={study.to}>
-              <Link to={study.to}>{study.label}</Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <InteractiveLinkGrid
+        title="Selected work"
+        links={guide.studies.map((study) => ({
+          to: study.to,
+          label: study.label,
+          detail: 'Case study from the Islamabad studio.',
+        }))}
+      />
 
-      <section className="page-guide-block">
-        <h2>Related services</h2>
-        <ul className="page-guide-links">
-          {guide.related.map((item) => (
-            <li key={item.to}>
-              <Link to={item.to}>{item.label}</Link>
-            </li>
-          ))}
-          <li>
-            <Link to="/contact">Contact the Islamabad studio</Link>
-          </li>
-        </ul>
-      </section>
+      <InteractiveLinkGrid
+        title="Related services"
+        links={[
+          ...guide.related.map((item) => ({
+            to: item.to,
+            label: item.label,
+            detail: 'Open the service page.',
+          })),
+          {
+            to: '/contact',
+            label: 'Contact the Islamabad studio',
+            detail: 'Share your brief and get a reply within 24 hours.',
+          },
+        ]}
+      />
 
-      {guide.faqs.length > 0 && (
-        <section className="page-guide-block">
-          <h2>Questions</h2>
-          {guide.faqs.map((faq) => (
-            <details key={faq.q} className="glass-panel page-guide-faq">
-              <summary>{faq.q}</summary>
-              <p>{faq.a}</p>
-            </details>
-          ))}
-        </section>
-      )}
+      {guide.faqs.length > 0 && <InteractiveFaqList faqs={guide.faqs} />}
 
       <section className="page-guide-block">
         <h2>Get a free quote in 24 hours</h2>

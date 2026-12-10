@@ -1,29 +1,52 @@
-import type { ReactNode } from 'react'
+import { Suspense, lazy, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { ShaderBackground } from '../components/ShaderBackground'
 import { Header } from '../components/Header'
 import { Hero } from '../components/Hero'
-import { ClientSuccess } from '../components/ClientSuccess'
-import { ServicesBento } from '../components/ServicesBento'
-import { LandingServicesStrip } from '../components/LandingServicesStrip'
-import { WhyUsCompare } from '../components/WhyUsCompare'
-import { GlobalPresence } from '../components/GlobalPresence'
-import { CoverageStrip } from '../components/CoverageStrip'
-import { Construction } from '../components/Construction'
-import { Careers } from '../components/Careers'
-import { BlogsSection } from '../components/BlogsSection'
-import { CTA } from '../components/CTA'
-import { Contact } from '../components/Contact'
+import { ShaderBackground } from '../components/ShaderBackground'
 import { Footer } from '../components/Footer'
-import { BookCallBar } from '../components/BookCallBar'
-import { WhatsAppButton } from '../components/WhatsAppButton'
-import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
 import { Seo } from '../components/Seo'
-import { PageGuide } from '../components/PageGuide'
 import { getMoneyGuide } from '../content/moneyGuides'
 import { HOME_SEO, SITE, absoluteUrl } from '../data/site'
 import { professionalServiceJsonLd } from '../lib/jsonld'
 import { ROUTES } from '../lib/routes'
+import { LOCAL_FAQS } from '../data/localFaqs'
+
+const ClientSuccess = lazy(() =>
+  import('../components/ClientSuccess').then((m) => ({ default: m.ClientSuccess })),
+)
+const ServicesBento = lazy(() =>
+  import('../components/ServicesBento').then((m) => ({ default: m.ServicesBento })),
+)
+const LandingServicesStrip = lazy(() =>
+  import('../components/LandingServicesStrip').then((m) => ({ default: m.LandingServicesStrip })),
+)
+const WhyUsCompare = lazy(() =>
+  import('../components/WhyUsCompare').then((m) => ({ default: m.WhyUsCompare })),
+)
+const GlobalPresence = lazy(() =>
+  import('../components/GlobalPresence').then((m) => ({ default: m.GlobalPresence })),
+)
+const CoverageStrip = lazy(() =>
+  import('../components/CoverageStrip').then((m) => ({ default: m.CoverageStrip })),
+)
+const LocalPresence = lazy(() =>
+  import('../components/LocalPresence').then((m) => ({ default: m.LocalPresence })),
+)
+const Construction = lazy(() => import('../components/Construction').then((m) => ({ default: m.Construction })))
+const BlogsSection = lazy(() =>
+  import('../components/BlogsSection').then((m) => ({ default: m.BlogsSection })),
+)
+const Careers = lazy(() => import('../components/Careers').then((m) => ({ default: m.Careers })))
+const PageGuide = lazy(() => import('../components/PageGuide').then((m) => ({ default: m.PageGuide })))
+const CTA = lazy(() => import('../components/CTA').then((m) => ({ default: m.CTA })))
+const Contact = lazy(() => import('../components/Contact').then((m) => ({ default: m.Contact })))
+
+const BookCallBar = lazy(() =>
+  import('../components/BookCallBar').then((m) => ({ default: m.BookCallBar })),
+)
+const WhatsAppButton = lazy(() =>
+  import('../components/WhatsAppButton').then((m) => ({ default: m.WhatsAppButton })),
+)
 
 const homeJsonLd = [
   professionalServiceJsonLd(),
@@ -67,23 +90,25 @@ export function HomePage() {
         jsonLd={homeJsonLd}
       />
       <Hero />
-      <ClientSuccess />
-      <ServicesBento />
-      <LandingServicesStrip />
-      <WhyUsCompare />
-      <GlobalPresence />
-      <CoverageStrip />
-      <LocalPresence />
-      <Construction />
-      <BlogsSection />
-      <Careers />
-      <section className="section">
-        <div className="container">
-          <PageGuide guide={getMoneyGuide('/')!} />
-        </div>
-      </section>
-      <CTA />
-      <Contact />
+      <Suspense fallback={null}>
+        <ClientSuccess />
+        <ServicesBento />
+        <LandingServicesStrip />
+        <WhyUsCompare />
+        <GlobalPresence />
+        <CoverageStrip />
+        <LocalPresence />
+        <Construction />
+        <BlogsSection />
+        <Careers />
+        <section className="section">
+          <div className="container">
+            <PageGuide guide={getMoneyGuide('/')!} />
+          </div>
+        </section>
+        <CTA />
+        <Contact />
+      </Suspense>
     </>
   )
 }
@@ -98,8 +123,10 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <Header />
       <main>{children}</main>
       <Footer />
-      <BookCallBar />
-      <WhatsAppButton />
+      <Suspense fallback={null}>
+        <BookCallBar />
+        <WhatsAppButton />
+      </Suspense>
     </>
   )
 }

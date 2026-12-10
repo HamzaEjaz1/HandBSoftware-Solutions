@@ -6,9 +6,11 @@ export function About() {
       <div className="container about-grid">
         <div className="about-logo-wrap">
           <img
-            src="/logo.png"
+            src="/logo-320.webp"
             alt="H&B Software Solutions"
             className="about-logo"
+            width={320}
+            height={320}
             loading="lazy"
             decoding="async"
           />

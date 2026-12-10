@@ -207,9 +207,11 @@ export function Header() {
             <Link to={ROUTES.home} className="brand" aria-label="H&B Software Solutions home">
               <span className="brand-mark">
                 <img
-                  src="/logo.png"
+                  src="/logo-128.webp"
                   alt="H&B Software Solutions logo"
                   className="brand-logo"
+                  width={128}
+                  height={128}
                   loading="eager"
                   decoding="async"
                   fetchPriority="high"

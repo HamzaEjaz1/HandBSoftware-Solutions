@@ -1,10 +1,10 @@
-import type { ReactNode } from 'react'
+import { useLayoutEffect, type ReactNode } from 'react'
 import { SITE, absoluteUrl } from '../data/site'
 import { clampMetaDescription } from '../lib/meta'
 
 type JsonLd = Record<string, unknown>
 
-type SeoProps = {
+export type SeoProps = {
   title: string
   description: string
   path?: string
@@ -15,7 +15,73 @@ type SeoProps = {
   children?: ReactNode
 }
 
-export function Seo({
+function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
+  let el = document.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`)
+  if (!el) {
+    el = document.createElement('meta')
+    el.setAttribute(attr, key)
+    document.head.appendChild(el)
+  }
+  el.content = content
+}
+
+function upsertLink(rel: string, href: string) {
+  let el = document.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`)
+  if (!el) {
+    el = document.createElement('link')
+    el.rel = rel
+    document.head.appendChild(el)
+  }
+  el.href = href
+}
+
+function upsertJsonLd(blocks: JsonLd[]) {
+  const id = 'page-jsonld'
+  let el = document.getElementById(id) as HTMLScriptElement | null
+  const json = JSON.stringify(blocks).replace(/</g, '\\u003c')
+  if (blocks.length === 0) {
+    el?.remove()
+    return
+  }
+  if (!el) {
+    el = document.createElement('script')
+    el.id = id
+    el.type = 'application/ld+json'
+    document.head.appendChild(el)
+  }
+  el.textContent = json
+}
+
+function applyPageSeo({
+  title,
+  description,
+  path = '/',
+  type = 'website',
+  jsonLd,
+  indexable = true,
+  canonical = true,
+}: SeoProps) {
+  const url = absoluteUrl(path)
+  const meta = clampMetaDescription(description)
+  const blocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
+
+  document.title = title
+  upsertMeta('name', 'description', meta)
+  upsertMeta('property', 'og:title', title)
+  upsertMeta('property', 'og:description', meta)
+  upsertMeta('property', 'og:url', url)
+  upsertMeta('property', 'og:type', type === 'article' ? 'article' : 'website')
+  upsertMeta('property', 'og:image', SITE.logo)
+  upsertMeta('name', 'twitter:card', 'summary_large_image')
+  upsertMeta('name', 'twitter:title', title)
+  upsertMeta('name', 'twitter:description', meta)
+  upsertMeta('name', 'twitter:image', SITE.logo)
+  upsertMeta('name', 'robots', indexable ? 'index,follow' : 'noindex,follow')
+  if (canonical) upsertLink('canonical', url)
+  upsertJsonLd(blocks)
+}
+
+export function SeoTags({
   title,
   description,
   path = '/',
@@ -49,4 +115,36 @@ export function Seo({
       ) : null}
     </>
   )
+}
+
+export function Seo({
+  title,
+  description,
+  path = '/',
+  type = 'website',
+  jsonLd,
+  indexable = true,
+  canonical = true,
+}: SeoProps) {
+  const isServer = typeof window === 'undefined'
+
+  useLayoutEffect(() => {
+    applyPageSeo({ title, description, path, type, jsonLd, indexable, canonical })
+  }, [title, description, path, type, jsonLd, indexable, canonical])
+
+  if (isServer) {
+    return (
+      <SeoTags
+        title={title}
+        description={description}
+        path={path}
+        type={type}
+        jsonLd={jsonLd}
+        indexable={indexable}
+        canonical={canonical}
+      />
+    )
+  }
+
+  return null
 }

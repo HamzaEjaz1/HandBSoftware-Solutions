@@ -1,0 +1,50 @@
+.interactive-faqs h2 {
+  font-size: clamp(1.4rem, 1rem + 1.4vw, 2rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+
+.interactive-faq-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.interactive-faq {
+  padding: 0;
+  overflow: hidden;
+}
+
+.interactive-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 600;
+  padding: 1rem 1.05rem;
+  list-style: none;
+}
+
+.interactive-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.interactive-faq summary svg {
+  flex-shrink: 0;
+  color: var(--text-soft);
+  transition: transform 0.25s var(--ease);
+}
+
+.interactive-faq[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.interactive-faq p {
+  margin: 0;
+  padding: 0 1.05rem 1rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  border-top: 1px solid var(--glass-border);
+  padding-top: 0.85rem;
+}

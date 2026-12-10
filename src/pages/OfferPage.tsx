@@ -1,5 +1,8 @@
 import { Link } from 'react-router-dom'
 import { CheckCircle2 } from 'lucide-react'
+import { InteractiveFaqList } from '../components/InteractiveFaqList'
+import { InteractiveLinkGrid } from '../components/InteractiveLinkGrid'
+import { InteractiveSections, LeadHighlights } from '../components/InteractiveSections'
 import { Seo } from '../components/Seo'
 import { QuoteActions } from '../components/QuoteActions'
 import { Reveal } from '../components/Reveal'
@@ -117,18 +120,19 @@ export function OfferPage({
         <Reveal>
           <p className="eyebrow">{eyebrow}</p>
           <h1 className="section-title section-title-wide">{headline}</h1>
-          <p className="section-lead offer-lead">{lead}</p>
+          <LeadHighlights lead={lead} />
           <p className="offer-note">
             Delivered remotely by {SITE.name}. Office: {SITE.address.line}.
           </p>
-          {sections.map((section) => (
-            <section key={section.heading}>
-              <h2>{section.heading}</h2>
-              {section.body.split('\n\n').map((paragraph) => (
-                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-              ))}
-            </section>
-          ))}
+        </Reveal>
+
+        {sections.length > 0 && (
+          <Reveal>
+            <InteractiveSections sections={sections} defaultOpenCount={2} />
+          </Reveal>
+        )}
+
+        <Reveal>
           <QuoteActions />
         </Reveal>
 
@@ -145,25 +149,11 @@ export function OfferPage({
         </Reveal>
 
         <Reveal className="offer-links">
-          <h2>{linksTitle}</h2>
-          <div className="offer-link-grid">
-            {links.map((link) => (
-              <Link key={link.to} to={link.to} className="glass-panel">
-                <strong>{link.label}</strong>
-                <span>{link.detail}</span>
-              </Link>
-            ))}
-          </div>
+          <InteractiveLinkGrid title={linksTitle} links={links} />
         </Reveal>
 
         <Reveal className="offer-faqs">
-          <h2>Questions</h2>
-          {faqs.map((faq) => (
-            <details key={faq.q} className="glass-panel">
-              <summary>{faq.q}</summary>
-              <p>{faq.a}</p>
-            </details>
-          ))}
+          <InteractiveFaqList faqs={faqs} />
         </Reveal>
       </div>
     </article>

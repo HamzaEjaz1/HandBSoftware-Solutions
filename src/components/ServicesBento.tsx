@@ -67,7 +67,7 @@ export function ServicesBento() {
                   <h3>{tile.title}</h3>
                   <p>{tile.shortDescription}</p>
                   <Link to={ROUTES.service(tile.slug)} className="bento-link">
-                    Learn more <ArrowUpRight size={16} />
+                    {tile.title} <ArrowUpRight size={16} aria-hidden="true" />
                   </Link>
                 </TiltCard>
               </StaggerItem>

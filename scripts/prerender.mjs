@@ -145,11 +145,20 @@ function extractHead(markup) {
   return { tags: tags.join('\n    '), body }
 }
 
-function pageHtml(pathname) {
-  const rendered = renderPath(pathname)
+function inlineStyles(html) {
+  return html.replace(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/g, (tag, href) => {
+    const file = path.join(dist, href.slice(1))
+    if (!fs.existsSync(file)) return tag
+    const css = fs.readFileSync(file, 'utf8').replace(/<\/style/gi, '<\\/style')
+    return `<style>${css}</style>`
+  })
+}
+
+async function pageHtml(pathname) {
+  const rendered = await renderPath(pathname)
   const { tags, body } = extractHead(rendered)
   const withHead = originalTemplate.replace(/<!--seo-->[\s\S]*?<!--\/seo-->/, `<!--seo-->\n    ${tags}\n    <!--/seo-->`)
-  return withHead.replace('<div id="root"></div>', `<div id="root">${body}</div>`)
+  return inlineStyles(withHead.replace('<div id="root"></div>', `<div id="root">${body}</div>`))
 }
 
 function writeRoute(pathname, html) {
@@ -164,7 +173,7 @@ function writeRoute(pathname, html) {
 
 const failures = []
 for (const route of allRoutes) {
-  const html = pageHtml(route.path)
+  const html = await pageHtml(route.path)
   writeRoute(route.path, html)
   const title = decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim() ?? '')
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1] ?? ''
@@ -186,7 +195,7 @@ for (const route of allRoutes) {
   if (og !== title || twitter !== title) failures.push(`${route.path} title mismatch`)
 }
 
-const notFound = pageHtml('/this-page-does-not-exist')
+const notFound = await pageHtml('/this-page-does-not-exist')
 fs.writeFileSync(path.join(dist, '404.html'), notFound)
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap)
 fs.writeFileSync(path.join(dist, 'robots.txt'), fs.readFileSync(path.join(root, 'public', 'robots.txt')))

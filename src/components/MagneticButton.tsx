@@ -35,12 +35,17 @@ export function MagneticButton({
   'aria-label': ariaLabel,
 }: Props) {
   const ref = useRef<HTMLElement>(null)
+  const box = useRef<DOMRect | null>(null)
   const reduced = usePrefersReducedMotion()
+
+  const onEnter = useCallback(() => {
+    if (ref.current) box.current = ref.current.getBoundingClientRect()
+  }, [])
 
   const onMove = useCallback(
     (e: MouseEvent) => {
-      if (reduced || !ref.current) return
-      const rect = ref.current.getBoundingClientRect()
+      if (reduced || !ref.current || !box.current) return
+      const rect = box.current
       const x = e.clientX - rect.left - rect.width / 2
       const y = e.clientY - rect.top - rect.height / 2
       ref.current.style.transform = `translate(${x * 0.18}px, ${y * 0.18}px)`
@@ -57,6 +62,7 @@ export function MagneticButton({
     ref: ref as never,
     className,
     style: { transition: 'transform 0.25s cubic-bezier(0.22,1,0.36,1)', ...style },
+    onMouseEnter: onEnter,
     onMouseMove: onMove,
     onMouseLeave: onLeave,
     onClick,

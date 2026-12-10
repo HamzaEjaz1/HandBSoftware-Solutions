@@ -61,20 +61,17 @@ export function GlobalPresence() {
           </div>
         </Reveal>
 
-        <div className="flags-grid" role="list" aria-label="Countries we serve">
+        <ul className="flags-grid" aria-label="Countries we serve">
           {REGIONS.map((region, i) => (
-            <Reveal
-              key={region.id}
-              delay={0.04 * i}
-              className="flag-card glass-panel"
-              role="listitem"
-            >
-              <CountryFlag id={region.id} title={region.name} />
-              <span className="flag-card-name">{region.name}</span>
-              {region.hq && <span className="flag-card-hq mono">HQ</span>}
-            </Reveal>
+            <li key={region.id}>
+              <Reveal delay={0.04 * i} className="flag-card glass-panel">
+                <CountryFlag id={region.id} title={region.name} />
+                <span className="flag-card-name">{region.name}</span>
+                {region.hq && <span className="flag-card-hq mono">HQ</span>}
+              </Reveal>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   )

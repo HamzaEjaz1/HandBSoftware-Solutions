@@ -2,7 +2,7 @@
   font-family: 'DM Sans';
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url('/fonts/dm-sans-400.woff2') format('woff2');
 }
 
@@ -21,9 +21,9 @@
   --text-muted: #999999;
   --text-soft: #7c7c7c;
 
-  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-display: system-ui, sans-serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-mono: ui-monospace, monospace;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --radius: 20px;
@@ -240,27 +240,37 @@ p {
 }
 
 .glow-btn {
+  position: relative;
+  box-shadow:
+    0 0 0 1px rgba(59, 130, 246, 0.4),
+    0 0 32px rgba(59, 130, 246, 0.35),
+    0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.glow-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 48px rgba(139, 92, 246, 0.45);
+  opacity: 0.35;
   animation: glowPulse 3s ease-in-out infinite;
+  pointer-events: none;
 }
 
 @keyframes glowPulse {
   0%,
   100% {
-    box-shadow:
-      0 0 0 1px rgba(59, 130, 246, 0.4),
-      0 0 32px rgba(59, 130, 246, 0.35),
-      0 12px 40px rgba(0, 0, 0, 0.45);
+    opacity: 0.35;
   }
   50% {
-    box-shadow:
-      0 0 0 1px rgba(139, 92, 246, 0.55),
-      0 0 48px rgba(139, 92, 246, 0.4),
-      0 12px 40px rgba(0, 0, 0, 0.45);
+    opacity: 1;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .glow-btn {
+  .glow-btn,
+  .glow-btn::after {
     animation: none !important;
   }
 }

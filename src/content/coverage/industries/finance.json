@@ -1,19 +1,27 @@
 {
   "path": "/industries/finance",
   "indexable": true,
-  "title": "Finance & Professional Services software services | H&B Software Solutions",
-  "description": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices. Remote delivery for the UAE, US, UK, GCC, Australia, and.",
+  "title": "Finance Software Company in Islamabad | H&B",
+  "description": "Websites, client portals, and document workflows for finance, legal, and advisory firms. Built in Islamabad, delivered remotely. Get a free quote in 24 hours.",
   "eyebrow": "Finance & Professional Services",
-  "headline": "Software for Finance & Professional Services",
-  "lead": "Websites and systems for firms that sell trust: finance, legal, consulting, and advisory practices. Service sites, client portals, document workflows, and CRM that matches how partners sell.",
+  "headline": "Software for finance and professional firms",
+  "lead": "Finance, legal, consulting, and advisory firms sell trust before they sell a product. The website has to say who the work is for, what the engagement includes, and how a serious client makes contact. H&B builds that from D-12 Markaz, and the same team can add a client portal when email folders stop being enough.",
   "sections": [
     {
-      "heading": "Typical starting point",
-      "body": "Service sites, client portals, document workflows, and CRM that matches how partners sell."
+      "heading": "What these firms usually need first",
+      "body": "Most practices do not need a trading platform. They need a clear service site, a way to collect the right documents, and a record of which partner owns the relationship. We start there. A homepage that lists every service in the same size is less useful than a page for the one offer that brings the right client.\n\nA portal comes second, and only if the staff will actually use it. If the firm still wants proposals in email, we will not sell a portal to look modern. If associates already chase the same files every week, the portal is the job: a place for the client to upload, and a place for the partner to see what is missing."
     },
     {
-      "heading": "Markets",
-      "body": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+      "heading": "How a finance project runs",
+      "body": "The brief names the buyer. A Karachi family office, a Dubai advisory, and a Rawalpindi law firm do not share a tone, even if the software shape is similar. We write the pages in the language that buyer expects. We do not invent licences, assets under management, or awards. If you cannot show a proof, the page does not claim it.\n\nReviews happen at Swiss Center when the partners are in Islamabad, or on a call for UAE, UK, US, and Australian firms. The build is React or Next.js for the public site, and Node.js or Python if the portal needs an API. You own the repository and the hosting account."
+    },
+    {
+      "heading": "What affects the cost",
+      "body": "The number of practices, the languages, client logins, and document rules change the quote. A five-page site for one advisory offer is smaller than a multi-partner site with a secure upload area. There is no fee table on this page. Describe the client and the first action they should take. Get a free quote in 24 hours on WhatsApp +923439024736 or the contact form.\n\nWe will not index a separate thin page for every tool inside finance. The useful next pages are the website service, the SaaS service if you are building a product rather than a firm site, and the contact page."
+    },
+    {
+      "heading": "A brief that gets a useful reply",
+      "body": "Tell us the kind of client you want, the service they buy, and what happens after they enquire. If partners need a shared view of documents, say which documents and who is allowed to see them. If the public site is the only job, say that too. A short true brief is better than a catalogue of every feature a larger firm uses.\n\nWe reply within 24 hours with the first milestone and what is left out on purpose. The meeting can be at D-12 Markaz or on a call."
     }
   ],
   "points": [
@@ -28,67 +36,54 @@
     "Staff Augmentation",
     "Construction Tech"
   ],
-  "linksTitle": "All services for Finance & Professional Services",
+  "linksTitle": "Where to go next",
   "links": [
     {
-      "to": "/industries/finance/ai-full-stack-saas",
-      "label": "AI Full-Stack SaaS",
-      "detail": "End-to-end product engineering, from architecture to deployment, built to scale globally."
+      "to": "/services/web-development-islamabad",
+      "label": "Website development",
+      "detail": "The usual first build for a professional firm."
     },
     {
-      "to": "/industries/finance/ai-agents",
-      "label": "AI Agents",
-      "detail": "Autonomous workflows that handle support, ops, and decision-making 24/7."
+      "to": "/services/saas-development-company-islamabad",
+      "label": "SaaS development",
+      "detail": "If you are building a product your clients log into."
     },
     {
-      "to": "/industries/finance/rag-pipelines",
-      "label": "RAG Pipelines",
-      "detail": "Custom knowledge bases with retrieval-augmented generation for your domain data."
+      "to": "/services/ui-ux-design-company-islamabad",
+      "label": "UI and UX design",
+      "detail": "When the pages must feel as careful as the advice."
     },
     {
-      "to": "/industries/finance/web-development",
-      "label": "Web Development",
-      "detail": "Website development for business across Islamabad, Dubai, UAE, Qatar, Saudi & USA."
+      "to": "/industries",
+      "label": "All industries",
+      "detail": "The map of the other sectors we build for."
     },
     {
-      "to": "/industries/finance/app-development",
-      "label": "App Development",
-      "detail": "Native & cross-platform mobile apps."
-    },
-    {
-      "to": "/industries/finance/chatbots",
-      "label": "Chatbots",
-      "detail": "Intelligent conversational AI for leads & support."
-    },
-    {
-      "to": "/industries/finance/digital-transformation",
-      "label": "Digital Transformation",
-      "detail": "Modernize legacy systems with cloud, integration & automation."
-    },
-    {
-      "to": "/industries/finance/ui-ux-design",
-      "label": "UI/UX Design",
-      "detail": "Premium interfaces that convert."
-    },
-    {
-      "to": "/industries/finance/staff-augmentation",
-      "label": "Staff Augmentation",
-      "detail": "Extend your team with vetted engineers & designers."
-    },
-    {
-      "to": "/industries/finance/construction-tech",
-      "label": "Construction Tech",
-      "detail": "Estimation, BOQ & material takeoff for contractors worldwide."
+      "to": "/contact",
+      "label": "Contact",
+      "detail": "Name the firm and the first client action."
     }
   ],
   "faqs": [
     {
-      "q": "What do finance & professional services teams usually need first?",
-      "a": "Service sites, client portals, document workflows, and CRM that matches how partners sell."
+      "q": "Do you build core banking or trading systems?",
+      "a": "No. We build the sites, portals, and workflow tools a professional firm uses to win and serve clients."
     },
     {
-      "q": "Which countries do you cover?",
-      "a": "UAE, United States, United Kingdom, GCC, Australia, Remote, plus Islamabad and Rawalpindi."
+      "q": "Can a UAE or UK firm hire you?",
+      "a": "Yes. Delivery is remote from Islamabad, with calls in your working hours."
+    },
+    {
+      "q": "Will the site claim results we have not approved?",
+      "a": "No. We do not invent performance figures, rankings, or testimonials."
+    },
+    {
+      "q": "Where is the studio?",
+      "a": "Office 256, 2nd Floor, Swiss Center, D-12 Markaz, Islamabad 44000."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Send the offer you want the site to explain. We reply within 24 hours with the next step, not a rate card."
     }
   ],
   "crumbs": [
@@ -105,5 +100,5 @@
       "label": "Finance & Professional Services"
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-10"
 }

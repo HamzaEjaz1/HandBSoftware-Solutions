@@ -1,4 +1,5 @@
-import { LOCAL_FAQS, LocalPresence } from '../components/LocalPresence'
+import { LocalPresence } from '../components/LocalPresence'
+import { LOCAL_FAQS } from '../data/localFaqs'
 import { PageGuide } from '../components/PageGuide'
 import { getMoneyGuide } from '../content/moneyGuides'
 import { Seo } from '../components/Seo'

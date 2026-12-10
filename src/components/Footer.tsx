@@ -85,7 +85,10 @@ const quickLinks = [
   { to: ROUTES.industries, label: 'Industries' },
   { to: ROUTES.local, label: 'D-12 Markaz' },
   { to: ROUTES.contact, label: 'Contact' },
-  ...MARKETS.map((market) => ({ to: `/${market.slug}`, label: market.short })),
+  ...MARKETS.map((market) => ({
+    to: `/${market.slug}`,
+    label: `Remote services for ${market.name}`,
+  })),
 ]
 
 export function Footer() {
@@ -104,7 +107,15 @@ export function Footer() {
       <div className="container footer-grid">
         <div className="footer-brand-col">
           <Link to={ROUTES.home} className="footer-brand">
-            <img src="/logo.png" alt="H&B Software Solutions logo" loading="lazy" decoding="async" />
+            <img
+              src="/logo-128.webp"
+              alt=""
+              width={128}
+              height={128}
+              loading="lazy"
+              decoding="async"
+            />
+            <span className="sr-only">H&amp;B Software Solutions home</span>
           </Link>
           <p className="footer-tagline mono">// Build. Automate. Scale.</p>
           <address className="footer-desc">
@@ -118,21 +129,21 @@ export function Footer() {
             <br />
             <a href={`tel:${SITE.phoneTel}`}>{SITE.phoneDisplay}</a>
           </address>
-          <div className="footer-social" role="list">
+          <ul className="footer-social">
             {socialLinks.map((item) => (
-              <a
-                key={item.id}
-                href={item.href}
-                className="footer-social-btn"
-                aria-label={item.label}
-                target="_blank"
-                rel="me noopener noreferrer"
-                role="listitem"
-              >
-                <SocialIcon type={item.icon} />
-              </a>
+              <li key={item.id}>
+                <a
+                  href={item.href}
+                  className="footer-social-btn"
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                >
+                  <SocialIcon type={item.icon} />
+                  <span className="sr-only">{item.label}</span>
+                </a>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
 
         <div>
@@ -182,7 +193,7 @@ export function Footer() {
             </a>
             <a href={SITE.mapsUrl} className="footer-contact-item" target="_blank" rel="noopener noreferrer">
               <MapPin size={16} aria-hidden="true" />
-              <address>{SITE.address.line}</address>
+              <span>{SITE.address.line}</span>
             </a>
           </div>
         </div>

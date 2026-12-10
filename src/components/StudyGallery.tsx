@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
+import { coverSize } from '../lib/imageSize'
 
 type Shot = { src: string; alt: string }
 
@@ -37,6 +38,8 @@ export function StudyGallery({ images }: { images: Shot[] }) {
             <img
               src={image.src}
               alt={image.alt}
+              width={coverSize(image.src)?.width}
+              height={coverSize(image.src)?.height}
               loading={index === 0 ? 'eager' : 'lazy'}
               decoding="async"
               {...(index === 0 ? { fetchPriority: 'high' as const } : {})}
@@ -50,7 +53,12 @@ export function StudyGallery({ images }: { images: Shot[] }) {
         <div className="study-lightbox" role="dialog" aria-modal="true" aria-label={current.alt}>
           <button type="button" className="study-lightbox-backdrop" aria-label="Close image" onClick={() => setOpen(null)} />
           <figure>
-            <img src={current.src} alt={current.alt} />
+            <img
+              src={current.src}
+              alt={current.alt}
+              width={coverSize(current.src)?.width}
+              height={coverSize(current.src)?.height}
+            />
             <figcaption>{current.alt}</figcaption>
           </figure>
           <button type="button" className="study-lightbox-close" aria-label="Close" onClick={() => setOpen(null)}>

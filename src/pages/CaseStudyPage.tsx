@@ -3,6 +3,7 @@ import { Seo } from '../components/Seo'
 import { StudyGallery } from '../components/StudyGallery'
 import { CaseStudyForm } from '../components/CaseStudyForm'
 import { getCaseStudy, CASE_STUDIES } from '../data/caseStudies'
+import { coverCardSize, coverCardSrc, coverSrcSet } from '../lib/imageSize'
 import { SITE, absoluteUrl } from '../data/site'
 import { ROUTES } from '../lib/routes'
 import { breadcrumbJsonLd } from '../lib/jsonld'
@@ -157,7 +158,16 @@ export function CaseStudyPage() {
           <div className="study-card-grid">
             {others.map((item) => (
               <Link key={item.slug} to={ROUTES.caseStudy(item.slug)} className="study-card glass-panel">
-                <img src={item.cover} alt={`${item.name}: ${item.headline}`} loading="lazy" decoding="async" />
+                <img
+                  src={coverCardSrc(item.cover)}
+                  srcSet={coverSrcSet(item.cover)}
+                  sizes="(max-width: 600px) 92vw, 400px"
+                  alt={`${item.name}: ${item.headline}`}
+                  width={coverCardSize(item.cover).width}
+                  height={coverCardSize(item.cover).height}
+                  loading="lazy"
+                  decoding="async"
+                />
                 <div>
                   <strong>{item.name}</strong>
                   <span>{item.headline}</span>

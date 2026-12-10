@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import { CASE_STUDIES, caseStudiesForService } from '../data/caseStudies'
+import { coverCardSize, coverCardSrc, coverSrcSet } from '../lib/imageSize'
 import { ROUTES } from '../lib/routes'
 import '../pages/CaseStudies.css'
 
@@ -14,7 +15,16 @@ export function RelatedCaseStudies({ serviceSlug, limit = 2 }: { serviceSlug: st
       <div className="study-card-grid">
         {studies.map((study) => (
           <Link key={study.slug} to={ROUTES.caseStudy(study.slug)} className="study-card glass-panel">
-            <img src={study.cover} alt={`${study.name}: ${study.headline}`} loading="lazy" decoding="async" />
+            <img
+              src={coverCardSrc(study.cover)}
+              srcSet={coverSrcSet(study.cover)}
+              sizes="(max-width: 600px) 92vw, 400px"
+              alt={`${study.name}: ${study.headline}`}
+              width={coverCardSize(study.cover).width}
+              height={coverCardSize(study.cover).height}
+              loading="lazy"
+              decoding="async"
+            />
             <div>
               <strong>{study.name}</strong>
               <span>{study.headline}</span>
@@ -32,7 +42,16 @@ export function CaseStudyCards() {
     <div className="study-card-grid">
       {CASE_STUDIES.map((study) => (
         <Link key={study.slug} to={ROUTES.caseStudy(study.slug)} className="study-card glass-panel">
-          <img src={study.cover} alt={`${study.name}: ${study.headline}`} loading="lazy" decoding="async" />
+          <img
+            src={coverCardSrc(study.cover)}
+            srcSet={coverSrcSet(study.cover)}
+            sizes="(max-width: 600px) 92vw, 400px"
+            alt={`${study.name}: ${study.headline}`}
+            width={coverCardSize(study.cover).width}
+            height={coverCardSize(study.cover).height}
+            loading="lazy"
+            decoding="async"
+          />
           <div>
             <strong>{study.name}</strong>
             <span>{study.headline}</span>
